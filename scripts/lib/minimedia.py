@@ -46,3 +46,15 @@ def silent_mp3(frames: int = 125) -> bytes:
     decoders play as silence.
     """
     return (b"\xff\xfb\x54\xc0" + b"\x00" * 188) * frames
+
+
+def silent_mp3_vbr(frames: int = 125) -> bytes:
+    """Silent MPEG-1 Layer III audio with a variable bitrate (125 frames = 3 s).
+
+    The frames alternate between 64 kbit/s (192 bytes) and 128 kbit/s
+    (384 bytes), both 48 kHz mono with no CRC and no Xing header. Like
+    `silent_mp3()`, all-zero side information codes no samples.
+    """
+    low = b"\xff\xfb\x54\xc0" + b"\x00" * 188     # bitrate index 5: 64 kbit/s
+    high = b"\xff\xfb\x94\xc0" + b"\x00" * 380    # bitrate index 9: 128 kbit/s
+    return b"".join(high if i % 2 else low for i in range(frames))
