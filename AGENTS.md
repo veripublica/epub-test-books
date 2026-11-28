@@ -96,6 +96,8 @@ scripts/                        AGPL-3.0-only
                                 outside encoders, kept as bytes
   check.py                      runs both verifiers, keeps their outputs
   release.py                    index, release check, download bundle
+  spec-quotes.py                checks every Clause quote against its live
+                                specification page (needs the network)
   templates/<template>/build.py builds a template; package() for sets
   <same path as the set>/build.py
 ```

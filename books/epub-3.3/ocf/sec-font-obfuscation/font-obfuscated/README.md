@@ -36,6 +36,8 @@ The three sentences are from §4.4.3 and §4.4.5, under [`sec-font-obfuscation`]
 
 Valid. This is the obfuscation the specification defines, done as it says: the key comes from the unique identifier, and encryption.xml has an entry for the font.
 
+The entry has no `EncryptedKey`, as in EPUB 3.3's own example of an obfuscated font. EPUB 3.3's content model for `encryption` reads "EncryptedKey [1 or more]"; read alone, that would make this book invalid. The EPUB 3.4 draft fixes the content model to "EncryptedKey [0 or more]" (w3c/epub-specs#3112), and both verifiers follow the fix. Whether the fix is an erratum of EPUB 3.3 too is asked in [w3c/epub-specs#3130](https://github.com/w3c/epub-specs/issues/3130); the set `ocf/sec-encryption.xml-encryption/aes-no-encrypted-key` rests on the same question.
+
 ## Verifier results
 
 | Verifier | Command | Result | Output |

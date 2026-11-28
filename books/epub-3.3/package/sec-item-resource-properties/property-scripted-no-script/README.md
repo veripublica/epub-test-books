@@ -29,7 +29,7 @@ EPUB 3.3, [`sec-item-resource-properties`](https://www.w3.org/TR/epub-33/#sec-it
 
 EPUB 3.3, [`sec-scripted`](https://www.w3.org/TR/epub-33/#sec-scripted) (D.6.5 scripted):
 
-> The scripted property indicates that the described publication resource is a scripted content document (i.e., contains scripting and/or HTML form elements).
+> The scripted property indicates that the described publication resource is a scripted content document (i.e., contains scripting and/or [html] form elements).
 
 ## Expected result
 
