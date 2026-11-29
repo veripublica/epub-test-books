@@ -47,7 +47,7 @@ EPUB 3.4 names WebAssembly modules as an example of this exemption, and its chan
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.0 | `epubveri -i exempt-wasm-module.epub -u --advisory` | USAGE OPF-097; VALID | `exempt-wasm-module.epubveri-0.51.0.txt` |
+| epubveri 0.51.2 | `epubveri -i exempt-wasm-module.epub -u --advisory` | USAGE OPF-097; VALID | `exempt-wasm-module.epubveri-0.51.2.txt` |
 | epubcheck 5.4.0 | `epubcheck exempt-wasm-module.epub -u` | USAGE OPF-097; VALID | `exempt-wasm-module.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

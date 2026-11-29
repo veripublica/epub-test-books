@@ -41,7 +41,7 @@ EPUB 3.3's exemption covers resources "not embedded directly in EPUB content doc
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.0 | `epubveri -i css-foreign-image.epub -u --advisory` | ERROR RSC-032; INVALID | `css-foreign-image.epubveri-0.51.0.txt` |
+| epubveri 0.51.2 | `epubveri -i css-foreign-image.epub -u --advisory` | ERROR RSC-032; INVALID | `css-foreign-image.epubveri-0.51.2.txt` |
 | epubcheck 5.4.0 | `epubcheck css-foreign-image.epub -u` | ERROR RSC-032; INVALID | `css-foreign-image.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

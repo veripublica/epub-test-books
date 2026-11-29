@@ -42,7 +42,7 @@ Invalid. In a roll each spine item must be a fixed-layout document whose dimensi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.0 | `epubveri -i roll-no-viewport.epub -u --advisory` | ERROR HTM-046; INVALID | `roll-no-viewport.epubveri-0.51.0.txt` |
+| epubveri 0.51.2 | `epubveri -i roll-no-viewport.epub -u --advisory` | ERROR HTM-046; INVALID | `roll-no-viewport.epubveri-0.51.2.txt` |
 | epubcheck 5.4.0 | `epubcheck roll-no-viewport.epub -u` | ERROR HTM-046; INVALID | `roll-no-viewport.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

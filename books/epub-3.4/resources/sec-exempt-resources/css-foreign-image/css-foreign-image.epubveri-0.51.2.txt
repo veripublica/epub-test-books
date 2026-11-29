@@ -1,0 +1,3 @@
+ERROR RSC-032: URL 'image.bmp' targets a foreign resource with no fallback [OEBPS/style.css]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

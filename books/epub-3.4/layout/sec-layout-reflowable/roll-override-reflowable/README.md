@@ -39,7 +39,7 @@ Invalid. `rendition:layout-reflowable` is on a spine itemref of a roll publicati
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.0 | `epubveri -i roll-override-reflowable.epub -u --advisory` | ERROR RSC-005, USAGE HTM_060b; INVALID | `roll-override-reflowable.epubveri-0.51.0.txt` |
+| epubveri 0.51.2 | `epubveri -i roll-override-reflowable.epub -u --advisory` | ERROR RSC-005, USAGE HTM_060b; INVALID | `roll-override-reflowable.epubveri-0.51.2.txt` |
 | epubcheck 5.4.0 | `epubcheck roll-override-reflowable.epub -u` | ERROR RSC-005; INVALID | `roll-override-reflowable.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.
