@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: the maintainer, from the EPUB 3.4 change log (w3c/epub-specs#3067)
-- Issue: pending
+- Issue: [#717](https://github.com/veripublica/epub-test-books/issues/717)
 - Other clauses: EPUB 3.4 `sec-obs-conform`
 
 ## About this book

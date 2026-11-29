@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: the maintainer, from the EPUB 3.4 change log (w3c/epub-specs#2649)
-- Issue: pending
+- Issue: [#718](https://github.com/veripublica/epub-test-books/issues/718)
 - Other clauses: EPUB 3.4 `sec-exempt-resources`
 
 ## About this book

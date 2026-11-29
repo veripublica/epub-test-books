@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: the maintainer, from the EPUB 3.4 exempt resources
-- Issue: pending
+- Issue: [#719](https://github.com/veripublica/epub-test-books/issues/719)
 - Other clauses: EPUB 3.4 `sec-foreign-resources`
 
 ## About this book
