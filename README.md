@@ -14,11 +14,12 @@ it. Where either of them disagrees with the specification, the book's
 README says so and why. None of the books
 contain commercial content.
 
-The latest release, v0.10.0, holds the two templates, one for EPUB 3 and one
-for EPUB 2, and 696 sets: the EPUB container, the package document, the
+The latest release, v0.11.0, holds the two templates, one for EPUB 3 and one
+for EPUB 2, and 714 sets: the EPUB container, the package document, the
 navigation document, publication resources, content documents, fixed layout
 and media overlays in EPUB 3; the container, content documents, and the
-package and NCX in EPUB 2; and the CSS that EPUB style sheets use. Every book
+package and NCX in EPUB 2; the CSS that EPUB style sheets use; and 14 sets
+for rules that are settled in the EPUB 3.4 draft. Every book
 is listed on one page, [`books/INDEX.md`](./books/INDEX.md), with what it
 should give and what each validator says. Each release also has every book
 as a download, one by one or all together in a single zip.
@@ -29,7 +30,7 @@ To use the books in CI, check out a release tag and read them in place:
 - uses: actions/checkout@v4
   with:
     repository: veripublica/epub-test-books
-    ref: v0.10.0
+    ref: v0.11.0
     path: epub-test-books
 ```
 
