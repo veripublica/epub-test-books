@@ -36,7 +36,7 @@ The three sentences are from §4.4.3 and §4.4.5, under [`sec-font-obfuscation`]
 
 Valid. This is the obfuscation the specification defines, done as it says: the key comes from the unique identifier, and encryption.xml has an entry for the font.
 
-The entry has no `EncryptedKey`, as in EPUB 3.3's own example of an obfuscated font. EPUB 3.3's content model for `encryption` reads "EncryptedKey [1 or more]"; read alone, that would make this book invalid. The EPUB 3.4 draft fixes the content model to "EncryptedKey [0 or more]" (w3c/epub-specs#3112), and both verifiers follow the fix. Whether the fix is an erratum of EPUB 3.3 too is asked in [w3c/epub-specs#3130](https://github.com/w3c/epub-specs/issues/3130); the set `ocf/sec-encryption.xml-encryption/aes-no-encrypted-key` rests on the same question.
+The entry has no `EncryptedKey`, as in EPUB 3.3's own example of an obfuscated font. EPUB 3.3's content model for `encryption` reads "EncryptedKey [1 or more]"; read alone, that would make this book invalid. But 4.4.5 says an obfuscated font is "not technically encrypted data" and asks only for an `EncryptedData` with the obfuscation algorithm and a `CipherReference`, and its Example 10 has no `EncryptedKey`. This set follows that section and its example, so it is valid under EPUB 3.3. EPUB 3.4 changes the content model to "EncryptedKey [0 or more]" (w3c/epub-specs#3112), so the verdict is the same there. The Working Group answered that the 3.4 change does not apply to EPUB 3.3 ([w3c/epub-specs#3130](https://github.com/w3c/epub-specs/issues/3130)); for real encryption, where 3.3 gives no such exception, the set `ocf/sec-encryption.xml-encryption/aes-no-encrypted-key` is invalid.
 
 ## Verifier results
 
