@@ -52,7 +52,7 @@ Font obfuscation is a different case: EPUB 3.3 4.4.5 calls an obfuscated font "n
 
 Neither agrees with the expected result. epubveri: it accepts an `encryption.xml` with no `EncryptedKey`, as EPUB 3.4 allows. epubcheck: the same; its output begins "Validating using EPUB version 3.4 rules.", as it does for every EPUB 3 book.
 
-- **epubveri: missed.** No upstream issue yet.
+- **epubveri: missed.** epubveri waits for EPUB 3.4, so no upstream issue. It applies one rule set to every EPUB 3 book, because nothing in a package tells EPUB 3.3 from EPUB 3.4: this book and its EPUB 3.4 twin both declare `version="3.0"`. Once EPUB 3.4 is published, its rule becomes epubveri's rule, and this set stays a difference.
 - **epubcheck: missed.** No upstream issue.
 
 INFO RSC-004 says the encrypted document is not checked. That does not change the verdict.
@@ -67,3 +67,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 - 2026-11-20: First version.
 - 2026-11-30: Expected result changed from valid to invalid. The set had followed the EPUB 3.4 fix for EPUB 3.3 too; the Working Group answered that the fix applies to EPUB 3.4 only (w3c/epub-specs#3130). The EPUB 3.4 reading moved to its own set.
+- 2026-11-30: epubveri mark explained: epubveri waits for EPUB 3.4.
