@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, from its reading of EPUB 3.3 `sec-foreign-resources` and `sec-exempt-resources`
-- Issue: pending
+- Issue: [#722](https://github.com/veripublica/epub-test-books/issues/722)
 - Other clauses: EPUB 3.4 `sec-exempt-resources` (the twin set `epub-3.4/resources/sec-exempt-resources/css-foreign-image`)
 
 ## About this book

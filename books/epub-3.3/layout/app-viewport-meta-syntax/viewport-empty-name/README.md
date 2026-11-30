@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: the maintainer, after the viewport syntax sets and w3c/epub-specs#3131
-- Issue: pending
+- Issue: [#724](https://github.com/veripublica/epub-test-books/issues/724)
 
 ## About this book
 
