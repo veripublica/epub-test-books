@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: the maintainer, after w3c/epub-specs#3112 and #3130
-- Issue: pending
+- Issue: [#721](https://github.com/veripublica/epub-test-books/issues/721)
 - Other clauses: EPUB 3.3 `elemdef-encryption` (the twin set `epub-3.3/ocf/sec-encryption.xml-encryption/aes-no-encrypted-key`)
 
 ## About this book
