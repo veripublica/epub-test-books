@@ -7,7 +7,7 @@
 - Marks: none
 - Asked for by: the maintainer, from the EPUB 3.4 exempt resources
 - Issue: [#719](https://github.com/veripublica/epub-test-books/issues/719)
-- Other clauses: EPUB 3.4 `sec-foreign-resources`
+- Other clauses: EPUB 3.4 `sec-foreign-resources`; EPUB 3.3 `sec-exempt-resources` (the twin set `epub-3.3/resources/sec-exempt-resources/css-foreign-image`)
 
 ## About this book
 
@@ -35,7 +35,7 @@ EPUB 3.4, [`sec-exempt-resources`](https://www.w3.org/TR/epub-34/#sec-exempt-res
 
 Invalid. `image/bmp` is not a core media type, so `image.bmp` is a foreign resource. EPUB 3.4 says a foreign image used from a CSS `url()` is not exempt, so it needs a fallback, and there is none.
 
-EPUB 3.3's exemption covers resources "not embedded directly in EPUB content documents (e.g., via [html] embedded content and [svg] image and foreignObject elements)", and it does not name CSS. So this set follows EPUB 3.4 and has no EPUB 3.3 twin.
+EPUB 3.3 does not name CSS, but its list of ways to embed a resource is introduced by "e.g.", and none of its exemptions covers an image displayed in a content document. So the same book is invalid under EPUB 3.3 too: see the twin set `epub-3.3/resources/sec-exempt-resources/css-foreign-image`.
 
 ## Verifier results
 
@@ -55,3 +55,4 @@ The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.cs
 ## History
 
 - 2026-11-28: First version.
+- 2026-11-30: EPUB 3.3 twin added. The earlier note said EPUB 3.3 was unclear here; read in full, its exemptions do not cover this case.
