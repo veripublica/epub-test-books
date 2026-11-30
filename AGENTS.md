@@ -6,7 +6,7 @@ kept true at every release. The rules for adding a set are in
 
 ## Status
 
-Latest release: v0.11.0 (2026-11-30). It holds the two templates and 714
+Latest release: v0.11.1 (2026-11-30). It holds the two templates and 714
 sets under `books/epub-3.3/<area>/<anchor>/<set>/`,
 `books/epub-3.4/<area>/<anchor>/<set>/`,
 `books/epub-2.0.1/<area>/<anchor>/<set>/` and `books/<css-spec>/<anchor>/<set>/`:
@@ -174,7 +174,7 @@ are hidden by both.
 Read them in place; do not copy them into your repository.
 
 - **In CI:** check out a release tag (`repository: veripublica/epub-test-books`,
-  `ref: v0.11.0`). Pin a tag, never `main`: a new set changes what your tests
+  `ref: v0.11.1`). Pin a tag, never `main`: a new set changes what your tests
   see.
 - **Locally:** one clone, read-only. Write your tool's outputs into your own
   project.
@@ -203,10 +203,30 @@ pass `release.py check <tag> --full`, tag, then publish every book as
 and on a tag also checks that the index was made for that tag.
 
 Index fields per book (`index.json`): `path`, `book`, `asset`, `sha256`,
-`title`, `question`, `expected`, `marks`, `asked_by`, `issue`, and for
-`epubveri` and `epubcheck` each: `version`, `verdict`, `messages`, `output`.
-They come from the set README's header lines (`- Expected:`, `- Marks:`,
-`- Asked for by:`, `- Issue:`) and the newest verifier output files.
+`title`, `question`, `epub`, `expected_verdict`, `expected`, `marks`,
+`marked`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
+`version`, `verdict`, `messages`, `output`. They come from the set README's
+header lines (`- Expected:`, `- Marks:`, `- Asked for by:`, `- Issue:`) and
+the newest verifier output files.
+
+The fields meant for programs:
+
+- `epub`: the EPUB version whose rules give the expected result, `2.0.1`,
+  `3.3` or `3.4` (the tree for `books/epub-*/`, the package document for the
+  CSS trees and the templates). A checker that does not implement EPUB 3.4
+  skips `3.4`.
+- `expected_verdict`: `valid` or `invalid`. `expected` is the README's
+  wording, which can add a note ("valid, with a warning for the space").
+- `marked`: `{"epubveri": [...], "epubcheck": [...]}`, each list holding
+  `missed`, `wrong error` or nothing.
+- `messages`: `"LEVEL ID"` strings, ids as each tool writes them
+  (`HTM_058`, `OPF-007b`).
+
+To test a checker against a release: for each book whose `epub` it
+implements, run it on `book` and compare its verdict with
+`expected_verdict`. `release.py` refuses an index where a tool's verdict
+differs from `expected_verdict` without the matching mark, or where the
+verdict read from the messages differs from the run's exit code.
 
 ## Workflow
 

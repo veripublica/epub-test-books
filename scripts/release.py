@@ -65,15 +65,19 @@ def verifier(folder: Path, stem: str, tool: str) -> dict | None:
     f = files[-1]
     text = f.read_text(encoding="utf-8")
     if tool == "epubveri":
-        codes = re.findall(rf"^({'|'.join(LEVELS)}) ([A-Z]+-\d+)", text, re.M)
+        codes = re.findall(rf"^({'|'.join(LEVELS)}) ([A-Z]+[-_]\d+[a-z]?)", text, re.M)
     else:
-        codes = re.findall(rf"^({'|'.join(LEVELS)})\(([A-Z]+-\d+)\)", text, re.M)
+        codes = re.findall(rf"^({'|'.join(LEVELS)})\(([A-Z]+[-_]\d+[a-z]?)\)", text, re.M)
     valid = not any(level in ("FATAL", "ERROR") for level, _ in codes)
+    # The exit code the run recorded: problems() checks that it agrees with the
+    # verdict read from the messages, so a message id the pattern misses shows.
+    m = re.search(r"\[exit (\d+)\]\s*$", text)
     return {
         "version": f.name[len(stem) + len(tool) + 2:-4],
         "verdict": "valid" if valid else "invalid",
         "messages": [f"{level} {code}" for level, code in codes],
         "output": f.relative_to(ROOT).as_posix(),
+        "exit": int(m.group(1)) if m else None,
     }
 
 
@@ -81,6 +85,34 @@ def verdict_word(expected: str | None) -> str:
     """'valid' or 'invalid', from the README's Expected line."""
     word = (expected or "").split(",")[0].split()[0:1]
     return word[0].lower() if word and word[0].lower() in ("valid", "invalid") else "unknown"
+
+
+TREE_EPUB = {"epub-2.0.1": "2.0.1", "epub-3.3": "3.3", "epub-3.4": "3.4"}
+
+
+def epub_version(book: Path) -> str:
+    """The EPUB version whose rules give the book's expected result: the tree's
+    for books/epub-*/ (some of those books are broken on purpose and cannot be
+    read), else the package document's (EPUB 2 or 3.3) for the CSS trees and
+    the templates."""
+    tree = book.relative_to(BOOKS).parts[0]
+    if tree in TREE_EPUB:
+        return TREE_EPUB[tree]
+    with zipfile.ZipFile(book) as z:
+        container = z.read("META-INF/container.xml").decode("utf-8")
+        opf = re.search(r'full-path="([^"]+)"', container).group(1)
+        version = re.search(r'<package\b[^>]*\bversion="([^"]+)"', z.read(opf).decode("utf-8")).group(1)
+    return "2.0.1" if version.startswith("2") else "3.3"
+
+
+def marked(marks: str | None) -> dict:
+    """'epubcheck: missed, wrong error' -> {'epubveri': [], 'epubcheck': ['missed', 'wrong error']}."""
+    out = {"epubveri": [], "epubcheck": []}
+    for part in (marks or "").split(";"):
+        tool, _, words = part.partition(":")
+        if tool.strip() in out:
+            out[tool.strip()] = [w.strip() for w in words.split(",") if w.strip()]
+    return out
 
 
 def asset_name(book: Path, expected: str | None) -> str:
@@ -117,8 +149,11 @@ def library() -> list[dict]:
                 "title": title,
                 "question": section_first_paragraph(text, "Question")
                             or section_first_paragraph(text, "Expected result"),
+                "epub": epub_version(book),
+                "expected_verdict": verdict_word(expected),
                 "expected": expected,
                 "marks": field(text, "Marks"),
+                "marked": marked(field(text, "Marks")),
                 "asked_by": field(text, "Asked for by"),
                 "issue": m.group(1) if m else None,
                 "issue_field": issue,
@@ -131,7 +166,8 @@ def library() -> list[dict]:
 # --- index -------------------------------------------------------------------
 
 def render(version: str, entries: list[dict]) -> tuple[str, str]:
-    books = [{k: v for k, v in e.items() if k != "issue_field"} for e in entries]
+    books = [{k: ({kk: vv for kk, vv in v.items() if kk != "exit"} if isinstance(v, dict) else v)
+              for k, v in e.items() if k != "issue_field"} for e in entries]
     data = {"release": version, "repository": REPO, "credit": CREDIT,
             "books": books}
     js = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
@@ -188,6 +224,19 @@ def problems(entries: list[dict], release: bool = False) -> list[str]:
         for t in ("epubveri", "epubcheck"):
             if not e[t]:
                 out.append(f"{e['book']}: no {t} output")
+            elif e[t]["exit"] is not None and (e[t]["exit"] != 0) != (e[t]["verdict"] == "invalid"):
+                out.append(f"{e[t]['output']}: messages read as {e[t]['verdict']}, "
+                           f"but the run exited {e[t]['exit']} (a message id the pattern missed?)")
+            else:
+                # A verdict that differs from the expected one needs its mark.
+                # (A mark with the same verdict is fine: a missed warning.)
+                need = {("invalid", "valid"): "missed",
+                        ("valid", "invalid"): "wrong error"}.get((e["expected_verdict"], e[t]["verdict"]))
+                if need and need not in e["marked"][t]:
+                    out.append(f"{e['path']}: {t} says {e[t]['verdict']}, expected "
+                               f"{e['expected_verdict']}, but '- Marks:' has no '{t}: {need}'")
+        if e["marks"] and e["marks"] != "none" and not any(e["marked"].values()):
+            out.append(f"{e['path']}: cannot read '- Marks: {e['marks']}' (want 'tool: mark, mark; tool: mark')")
         if e["path"].split("/")[1] != "templates" and not e["issue"]:
             if release or (e.get("issue_field") or "").strip() != "pending":
                 out.append(f"{e['path']}: README has no issue link")
