@@ -35,7 +35,7 @@ EPUB 3.3, [`sec-scripted`](https://www.w3.org/TR/epub-33/#sec-scripted) (D.6.5 s
 
 Invalid. `content.xhtml` has no scripting and no form, so it is not a scripted content document, and `scripted` says that it is.
 
-The requirement is worded in one direction only: it asks for `scripted` where the document has scripting, and does not say that the property must not be set elsewhere. The question went to [w3c/epub-specs#3126](https://github.com/w3c/epub-specs/issues/3126). The [first answer](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7240601454) there: per the definition of a scripted content document, "an html resource without a `script` element is not one of those". The [second](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7241168844): "if a property can be used when a resource doesn't match its definition then why have the properties at all?" It proposes "only when" for "whenever" in EPUB 3.4.
+The requirement is worded in one direction only: it asks for `scripted` where the document has scripting, and does not say that the property must not be set elsewhere. The question went to [w3c/epub-specs#3126](https://github.com/w3c/epub-specs/issues/3126). The [first answer](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7240601454) there: per the definition of a scripted content document, "an html resource without a `script` element is not one of those". The [second](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7241168844): "if a property can be used when a resource doesn't match its definition then why have the properties at all?" It proposed "only when" for "whenever" in EPUB 3.4. The issue was closed on 2 December 2026 with no change to the text. One editor noted there that the rule was explicit up to EPUB 3.2 ("if and only if") and was lost by accident when EPUB 3.3 was rewritten. Another participant saw "only when" as a new requirement and did not want it. This set follows the definitions, as the first answer does.
 
 ## Verifier results
 
@@ -55,3 +55,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-11-28: First version.
+- 2026-12-02: w3c/epub-specs#3126 closed with no change to the text; the expected result stays invalid.

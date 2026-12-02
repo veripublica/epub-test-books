@@ -39,7 +39,7 @@ EPUB 3.3, [`sec-scripted`](https://www.w3.org/TR/epub-33/#sec-scripted) (D.6.5 s
 
 Invalid. A `script` element with `type="application/json"` holds a data block, and EPUB 3.3 says such an element does not represent scripted content. The document has no other scripting and no form, so it is not a scripted content document, and `scripted` says that it is.
 
-A property may be set only where the resource matches its definition. The question went to [w3c/epub-specs#3126](https://github.com/w3c/epub-specs/issues/3126), where the [answer](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7241168844) was: "if a property can be used when a resource doesn't match its definition then why have the properties at all?" The same comment points to the data-block sentence, which EPUB 3.4 keeps in 7.4.2.1.
+A property may be set only where the resource matches its definition. The question went to [w3c/epub-specs#3126](https://github.com/w3c/epub-specs/issues/3126), where the [answer](https://github.com/w3c/epub-specs/issues/3126#issuecomment-7241168844) was: "if a property can be used when a resource doesn't match its definition then why have the properties at all?" The same comment points to the data-block sentence, which EPUB 3.4 keeps in 7.4.2.1. The issue was closed on 2 December 2026 with no change to the text; `property-scripted-no-script` has the details.
 
 ## Verifier results
 
@@ -59,3 +59,4 @@ A `script` element with `type="application/json"` and `{"a": 1}` is added to `co
 ## History
 
 - 2026-11-28: First version.
+- 2026-12-02: w3c/epub-specs#3126 closed with no change to the text; the expected result stays invalid.

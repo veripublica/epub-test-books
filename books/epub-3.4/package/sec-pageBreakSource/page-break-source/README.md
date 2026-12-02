@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 The navigation document has a page list with one entry. The package has one meta with the property pageBreakSource and the value none. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Valid. EPUB 3.4 asks for exactly one pageBreakSource when the publication has a page list, and none when the page break markers belong to this publication only.
+Expected result: Valid. EPUB 3.4 allows zero or one pageBreakSource, and asks for the value none when the page break markers belong to this publication only.
 
 ## Question
 
@@ -23,15 +23,15 @@ The navigation document has a page list, and the package has one `pageBreakSourc
 
 ## Clause
 
-EPUB 3.4, [`sec-pageBreakSource`](https://www.w3.org/TR/epub-34/#sec-pageBreakSource) (D.2.9 pageBreakSource; Candidate Recommendation Draft, 25 November 2026):
+EPUB 3.4, [`sec-pageBreakSource`](https://www.w3.org/TR/epub-34/#sec-pageBreakSource) (D.2.9 pageBreakSource; Candidate Recommendation Draft, 1 December 2026):
 
 > If the page break markers are unique to the EPUB publication (e.g., for a digital-only edition), the value "none" MUST be specified.
 
-> Cardinality: Exactly one when the publication includes a page list and/or page break markers, otherwise 0.
+> Cardinality: zero or one
 
 ## Expected result
 
-Valid. The book has a page list, so it needs exactly one `pageBreakSource`. Its page list is not drawn from another edition, so the value is `none`.
+Valid. The book has one `pageBreakSource`, and EPUB 3.4 allows zero or one. Its page list is not drawn from another edition, so the value is `none`.
 
 In EPUB 3.3 `pageBreakSource` is not a term of the meta properties vocabulary.
 
@@ -53,3 +53,4 @@ The EPUB 3 template, with a `page-list` nav of one entry (`content.xhtml#content
 ## History
 
 - 2026-11-28: First version.
+- 2026-12-02: The cardinality quoted is now "zero or one", as EPUB 3.4 changed it (w3c/epub-specs#3128). The expected result stays valid.
