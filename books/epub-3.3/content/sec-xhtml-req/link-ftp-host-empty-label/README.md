@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#918](https://github.com/veripublica/epub-test-books/issues/918)
 - Other clauses: URL Standard `host-writing`
 
 ## About this book
