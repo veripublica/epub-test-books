@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-020): link-path-space.epub/OEBPS/content.xhtml(11,46): "http://example.org/a b.html" is not a valid URL (Illegal character in path segment: space is not allowed)
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

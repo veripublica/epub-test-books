@@ -38,13 +38,14 @@ def run(cmd: list[str], cwd: Path) -> str:
     return text.rstrip("\n") + f"\n[exit {p.returncode}]\n"
 
 
-ALTERNATIVES = re.compile(r"must be a string matching the regular expression .*$")
+ALTERNATIVES = re.compile(r"must be .*$")
 SPLIT = re.compile(r", (?=must be )| or (?=must be )")
 
 
 def same_but_order(a: str, b: str) -> bool:
-    """True if a and b differ only in the order epubcheck lists the patterns
-    of a "must be a string matching the regular expression ..." message.
+    """True if a and b differ only in the order epubcheck lists the
+    alternatives of a "must be a URI or must be a string matching the regular
+    expression ..." message.
     epubcheck 5.4.0 does not list them in a fixed order from run to run."""
     def norm(text: str) -> str:
         return ALTERNATIVES.sub(

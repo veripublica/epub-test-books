@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-020): link-host-empty-label.epub/OEBPS/content.xhtml(11,45): "http://example..org/a.html" is not a valid URL (Invalid host: A non-final domain name label (or the whole domain name) is empty.)
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

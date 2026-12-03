@@ -1,0 +1,11 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): item-id-twice.epub/OEBPS/package.opf(27,66): Error while parsing file: The "id" attribute does not have a unique value
+ERROR(RSC-005): item-id-twice.epub/OEBPS/package.opf(28,66): Error while parsing file: The "id" attribute does not have a unique value
+ERROR(RSC-008): item-id-twice.epub/OEBPS/content.xhtml(11,59): Referenced resource "OEBPS/image-1.jpg" is not declared in the OPF manifest.
+USAGE(OPF-003): item-id-twice.epub/./item-id-twice.epub(-1,-1): Item "OEBPS/image-1.jpg" exists in the EPUB, but is not declared in the OPF manifest.
+
+Check finished with errors
+Messages: 0 fatals / 3 errors / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 1]

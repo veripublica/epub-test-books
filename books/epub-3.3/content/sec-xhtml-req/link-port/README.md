@@ -1,0 +1,63 @@
+# A link with a port (valid)
+
+- Book: `link-port.epub`, built from the EPUB 3 template
+- Built by: `scripts/epub-3.3/content/sec-xhtml-req/link-port/build.py`
+- Origin: built here
+- Expected: valid
+- Marks: none
+- Asked for by: epubveri, after the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
+- Issue: pending
+- Other clauses: URL Standard `url-writing`
+
+## About this book
+
+This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
+
+In content.xhtml, a link has href="http://example.org:8080/a.html". Everything else is the EPUB 3 template, which raises no finding.
+
+Expected result: Valid. 8080 is a decimal number that fits in 16 bits.
+
+## Question
+
+In `content.xhtml`, a link has `href="http://example.org:8080/a.html"`. Does a validator accept it?
+
+## Clause
+
+EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
+
+> MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
+
+HTML Living Standard, [`links-created-by-a-and-area-elements`](https://html.spec.whatwg.org/multipage/links.html#links-created-by-a-and-area-elements) (4.6.2 Links created by a and area elements; checked 2026-12-03):
+
+> The href attribute on a and area elements must have a value that is a valid URL potentially surrounded by spaces.
+
+URL Standard, [`url-writing`](https://url.spec.whatwg.org/#url-writing) (4.3. URL writing; checked 2026-12-03):
+
+> A URL-port string must be one of the following:
+
+> the empty string
+
+> one or more ASCII digits representing a decimal number that is a 16-bit unsigned integer.
+
+## Expected result
+
+Valid. 8080 is a decimal number that fits in 16 bits.
+
+## Verifier results
+
+| Verifier | Command | Result | Output |
+|----------|---------|--------|--------|
+| epubveri 0.54.0 | `epubveri -i link-port.epub -u --advisory` | no findings; VALID | `link-port.epubveri-0.54.0.txt` |
+| epubcheck 5.4.0 | `epubcheck link-port.epub -u` | no findings; VALID | `link-port.epubcheck-5.4.0.txt` |
+
+Both agree with the expected result, so there is nothing to mark. They report the same messages.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+## Build
+
+`content.xhtml` holds `<p><a href="http://example.org:8080/a.html">An example</a></p>`.
+
+## History
+
+- 2026-12-03: First version.

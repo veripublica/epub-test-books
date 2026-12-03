@@ -1,0 +1,4 @@
+ERROR RSC-020: URL 'http://example.org/a[1].html' is not conforming [OEBPS/content.xhtml:11:8]
+ERROR RSC-005: value of attribute "href" is invalid: "http://example.org/a[1].html"; it must be a valid URL [OEBPS/content.xhtml:11:11]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

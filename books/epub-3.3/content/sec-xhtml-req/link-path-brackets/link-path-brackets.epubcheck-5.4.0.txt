@@ -1,0 +1,9 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-020): link-path-brackets.epub/OEBPS/content.xhtml(11,47): "http://example.org/a[1].html" is not a valid URL (Illegal character in path segment: “[” is not allowed)
+ERROR(RSC-005): link-path-brackets.epub/OEBPS/content.xhtml(11,47): Error while parsing file: value of attribute "href" is invalid; must be a string matching the regular expression "[ - ]*" or must be a URI
+
+Check finished with errors
+Messages: 0 fatals / 2 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]
