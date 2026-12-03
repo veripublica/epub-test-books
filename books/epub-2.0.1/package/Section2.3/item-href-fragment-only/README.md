@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubcheck: missed
 - Asked for by: epubveri, for manifest items that name the package document
-- Issue: pending
+- Issue: [#811](https://github.com/veripublica/epub-test-books/issues/811)
 
 ## About this book
 

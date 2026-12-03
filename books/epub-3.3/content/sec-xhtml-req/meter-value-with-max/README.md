@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, for the HTML form markup it checks since 0.54.0
-- Issue: pending
+- Issue: [#782](https://github.com/veripublica/epub-test-books/issues/782)
 
 ## About this book
 

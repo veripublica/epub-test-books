@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: epubcheck: wrong error
 - Asked for by: epubveri, for the HTML attributes outside forms it checks since 0.54.0
-- Issue: pending
+- Issue: [#824](https://github.com/veripublica/epub-test-books/issues/824)
 
 ## About this book
 

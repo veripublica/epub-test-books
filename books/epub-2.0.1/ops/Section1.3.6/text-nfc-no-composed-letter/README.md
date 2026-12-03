@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, for the EPUB 2 rules new in its 0.54.0
-- Issue: pending
+- Issue: [#750](https://github.com/veripublica/epub-test-books/issues/750)
 - Other clauses: OPS 2.0.1 `Section1.4`
 
 ## About this book

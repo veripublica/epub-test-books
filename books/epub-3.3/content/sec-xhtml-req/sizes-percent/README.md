@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubcheck: missed
 - Asked for by: epubveri, for the HTML attributes with a syntax of their own that it reads since 0.54.0
-- Issue: pending
+- Issue: [#855](https://github.com/veripublica/epub-test-books/issues/855)
 
 ## About this book
 

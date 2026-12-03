@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, for the HTML attributes with a syntax of their own that it reads since 0.54.0
-- Issue: pending
+- Issue: [#862](https://github.com/veripublica/epub-test-books/issues/862)
 - Other clauses: Permissions Policy `ascii-serialization`
 
 ## About this book

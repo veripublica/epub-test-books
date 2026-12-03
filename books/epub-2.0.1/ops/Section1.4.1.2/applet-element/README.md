@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubcheck: missed
 - Asked for by: epubveri, for the EPUB 2 rules new in its 0.54.0
-- Issue: pending
+- Issue: [#759](https://github.com/veripublica/epub-test-books/issues/759)
 - Other clauses: XHTML Modularization 1.1 `s_appletmodule`
 
 ## About this book

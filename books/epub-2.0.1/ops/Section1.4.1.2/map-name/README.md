@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, for the HTML and XHTML 1.1 content models it checks since 0.54.0
-- Issue: pending
+- Issue: [#885](https://github.com/veripublica/epub-test-books/issues/885)
 - Other clauses: XHTML Modularization 1.1 `s_imapmodule`
 
 ## About this book

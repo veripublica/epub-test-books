@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubcheck: missed
 - Asked for by: epubveri, for the EPUB 2 rules new in its 0.54.0
-- Issue: pending
+- Issue: [#755](https://github.com/veripublica/epub-test-books/issues/755)
 - Other clauses: OPF 2.0.1 `Section1.4`
 
 ## About this book
