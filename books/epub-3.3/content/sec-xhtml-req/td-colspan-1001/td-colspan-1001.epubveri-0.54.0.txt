@@ -1,0 +1,3 @@
+ERROR RSC-005: value of attribute "colspan" is invalid: "1001"; it must be a whole number from 1 to 1000, in digits only [OEBPS/content.xhtml:12:15]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

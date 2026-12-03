@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): input-week-value.epub/OEBPS/content.xhtml(11,63): Error while parsing file: value of attribute "value" is invalid; must be a string matching the regular expression "([0-9]{4,})-W([0-9]{2})" or must be equal to ""
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

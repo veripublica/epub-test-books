@@ -35,6 +35,7 @@ import html
 import re
 import sys
 import tempfile
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -142,7 +143,8 @@ def clauses(readme: Path):
             # source. Failing both, nothing, and the quotes after it are skipped.
             links = LINK.findall(line)
             named = [l for l in links if l[0].startswith("`")] or links
-            url, anchor = (named[-1][1], named[-1][2] or None) if named else (None, None)
+            # "the-time-state-(type=time)" is written with %28 and %29 in a link.
+            url, anchor = (named[-1][1], urllib.parse.unquote(named[-1][2]) or None) if named else (None, None)
 
 
 def main() -> int:

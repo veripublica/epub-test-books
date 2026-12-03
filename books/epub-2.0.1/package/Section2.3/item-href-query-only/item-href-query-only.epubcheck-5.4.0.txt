@@ -1,0 +1,9 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-033): item-href-query-only.epub/OEBPS/package.opf(27,76): Relative URL strings must not have a query component, but found one in "?x".
+ERROR(OPF-099): item-href-query-only.epub/OEBPS/package.opf(27,76): The manifest must not list the package document.
+
+Check finished with errors
+Messages: 0 fatals / 2 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]
