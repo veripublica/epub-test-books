@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, after the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#888](https://github.com/veripublica/epub-test-books/issues/888)
 
 ## About this book
 

@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, after the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#894](https://github.com/veripublica/epub-test-books/issues/894)
 - Other clauses: XML 1.0 `nmtok`
 
 ## About this book

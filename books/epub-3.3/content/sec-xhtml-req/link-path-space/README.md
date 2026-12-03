@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, after the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#908](https://github.com/veripublica/epub-test-books/issues/908)
 - Other clauses: URL Standard `url-writing`
 
 ## About this book

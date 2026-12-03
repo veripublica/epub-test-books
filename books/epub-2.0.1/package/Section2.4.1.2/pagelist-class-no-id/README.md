@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: epubcheck: wrong error
 - Asked for by: epubveri, after the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#886](https://github.com/veripublica/epub-test-books/issues/886)
 - Other clauses: XML 1.0 `attdecls`
 
 ## About this book
