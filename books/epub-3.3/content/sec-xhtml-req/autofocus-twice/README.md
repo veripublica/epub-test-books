@@ -43,7 +43,7 @@ Invalid. Neither button is in a dialog or a popover, so both have the same scopi
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubcheck: missed.** Upstream issue pending.
+- **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

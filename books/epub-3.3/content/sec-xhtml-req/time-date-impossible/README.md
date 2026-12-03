@@ -47,7 +47,7 @@ Invalid. The value has the form of a date, but February 2026 has 28 days, and it
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubcheck: missed.** Upstream issue pending.
+- **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

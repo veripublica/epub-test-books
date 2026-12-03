@@ -45,7 +45,7 @@ Invalid. A placeholder label option is a first option with an empty value, and t
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubcheck: missed.** Upstream issue pending.
+- **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

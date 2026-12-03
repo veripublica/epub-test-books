@@ -47,7 +47,7 @@ Valid. `Z` alone is a valid time-zone offset string.
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.
 
-- **epubcheck: wrong error.** Upstream issue pending.
+- **epubcheck: wrong error.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

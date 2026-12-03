@@ -43,7 +43,7 @@ Valid. The sentence on `sizes` names this keyword.
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.
 
-- **epubcheck: wrong error.** Upstream issue pending.
+- **epubcheck: wrong error.** No upstream issue.
 
 USAGE OPF-097 from both tools says that no content document refers to the image. They do not count an icon link as a reference. It is a remark and does not change the verdict.
 

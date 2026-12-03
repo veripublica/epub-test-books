@@ -94,9 +94,9 @@ keep it in its smallest form and say why in the README.
    - **spec unclear, followed epubcheck:** with the W3C issue, where one is
      worth filing;
    - **missed:** a defect in the verifier that missed it, with that
-     verifier's issue;
+     verifier's issue if one exists;
    - **wrong error:** a defect in the verifier that reports an error the
-     specification rules out, with that verifier's issue.
+     specification rules out, with that verifier's issue if one exists.
 4. The README records, for each epubveri finding, whether it is in the
    default output or under `--advisory`.
 5. **Review by the project or person who asked for the set.** The

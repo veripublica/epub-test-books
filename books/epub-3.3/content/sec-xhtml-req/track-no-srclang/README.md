@@ -43,7 +43,7 @@ Invalid. The `track` is in the subtitles state, so `srclang` is required.
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubcheck: missed.** Upstream issue pending.
+- **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

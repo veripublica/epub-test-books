@@ -47,7 +47,7 @@ Invalid. `icon` is not a body-ok keyword, so this `link` belongs in the `head`.
 
 epubveri agrees with the expected result. epubcheck does not: it reports no error.
 
-- **epubcheck: missed.** Upstream issue pending.
+- **epubcheck: missed.** No upstream issue.
 
 USAGE OPF-097 says that no content document refers to the image. The tools do not count an icon link as a reference. It is a remark on the same link, not a second defect.
 

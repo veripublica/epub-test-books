@@ -47,7 +47,7 @@ Valid. A valid duration string may be a list of components, each a number and a 
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.
 
-- **epubcheck: wrong error.** Upstream issue pending.
+- **epubcheck: wrong error.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
