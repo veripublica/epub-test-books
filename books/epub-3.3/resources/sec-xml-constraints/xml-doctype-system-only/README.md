@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#734](https://github.com/veripublica/epub-test-books/issues/734)
 - Other clauses: EPUB 3.3 `app-identifiers-allowed`
 
 ## About this book

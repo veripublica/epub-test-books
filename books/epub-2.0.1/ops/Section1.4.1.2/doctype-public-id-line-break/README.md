@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#733](https://github.com/veripublica/epub-test-books/issues/733)
 - Other clauses: XML 1.0 `sec-external-ent`
 
 ## About this book

@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubcheck: missed
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#728](https://github.com/veripublica/epub-test-books/issues/728)
 - Other clauses: XML 1.0 `idref`
 
 ## About this book

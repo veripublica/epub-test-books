@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#746](https://github.com/veripublica/epub-test-books/issues/746)
 - Other clauses: OPF 2.0.1 `Section1.4.1.2`
 
 ## About this book

@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: epubcheck: wrong error
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#745](https://github.com/veripublica/epub-test-books/issues/745)
 - Other clauses: EPUB 3.3 `sec-item-elem`
 
 ## About this book

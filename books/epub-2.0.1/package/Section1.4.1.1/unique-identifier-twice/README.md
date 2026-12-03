@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
-- Issue: pending
+- Issue: [#739](https://github.com/veripublica/epub-test-books/issues/739)
 - Other clauses: XML 1.0 `uniqattspec`
 
 ## About this book
