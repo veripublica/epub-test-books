@@ -1,0 +1,9 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(CSS-008): css-unclosed-string.epub/OEBPS/style.css(1,18): An error occurred while parsing the CSS: Premature end of file.
+ERROR(CSS-008): css-unclosed-string.epub/OEBPS/style.css(1,9): An error occurred while parsing the CSS: Premature end of grammar (expecting: ';' or '{').
+
+Check finished with errors
+Messages: 0 fatals / 2 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

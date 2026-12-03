@@ -1,0 +1,10 @@
+Validating using EPUB version 3.4 rules.
+ERROR(OPF-091): item-href-number-sign.epub/OEBPS/package.opf(29,79): The item href URL must not have a fragment identifier.
+ERROR(RSC-001): item-href-number-sign.epub/OEBPS/extra#1.xhtml(-1,-1): File "OEBPS/extra" could not be found.
+USAGE(OPF-003): item-href-number-sign.epub/./item-href-number-sign.epub(-1,-1): Item "OEBPS/extra%231.xhtml" exists in the EPUB, but is not declared in the OPF manifest.
+
+Check finished with errors
+Messages: 0 fatals / 2 errors / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 1]

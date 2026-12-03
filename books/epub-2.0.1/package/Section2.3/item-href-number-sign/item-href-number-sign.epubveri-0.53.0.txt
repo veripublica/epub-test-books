@@ -1,0 +1,4 @@
+ERROR RSC-001: manifest item 'extra' points to 'extra#1.xhtml', which is not in the container [OEBPS/package.opf:27:5]
+USAGE OPF-003: file 'OEBPS/extra#1.xhtml' is in the container but not listed in the manifest [OEBPS/package.opf]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

@@ -1,0 +1,9 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-007): link-fragment-not-in-manifest.epub/OEBPS/content.xhtml(11,36): Referenced resource "OEBPS/extra.xhtml" could not be found in the EPUB.
+USAGE(OPF-003): link-fragment-not-in-manifest.epub/./link-fragment-not-in-manifest.epub(-1,-1): Item "OEBPS/extra.xhtml" exists in the EPUB, but is not declared in the OPF manifest.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 1]

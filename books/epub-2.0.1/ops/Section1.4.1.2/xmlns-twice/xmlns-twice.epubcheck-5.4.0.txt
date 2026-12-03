@@ -1,0 +1,8 @@
+Validating using EPUB version 2.0.1 rules.
+FATAL(RSC-016): xmlns-twice.epub/OEBPS/content.xhtml(3,50): Fatal Error while parsing file: Attribute "xmlns" was already specified for element "html".
+
+Check finished with errors
+Messages: 1 fatal / 0 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

@@ -59,6 +59,11 @@ def unique_identifier_missing(files: Files) -> Files:
     return _replace(files, ' unique-identifier="uid"', "")
 
 
+def unique_identifier_twice(files: Files) -> Files:
+    """The attribute repeated in the package start tag: not well-formed XML."""
+    return _replace(files, ' unique-identifier="uid"', ' unique-identifier="uid" unique-identifier="uid"')
+
+
 def version_missing(files: Files) -> Files:
     return _replace(files, ' version="3.0"', "")
 
