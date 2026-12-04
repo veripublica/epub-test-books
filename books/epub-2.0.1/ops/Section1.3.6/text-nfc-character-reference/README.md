@@ -39,7 +39,7 @@ Valid. The characters in the file are `e`, `&`, `#`, `x`, `3`, `0`, `1` and `;`,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i text-nfc-character-reference.epub -u --advisory` | no findings; VALID | `text-nfc-character-reference.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i text-nfc-character-reference.epub -u --advisory` | no findings; VALID | `text-nfc-character-reference.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck text-nfc-character-reference.epub -u` | no findings; VALID | `text-nfc-character-reference.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

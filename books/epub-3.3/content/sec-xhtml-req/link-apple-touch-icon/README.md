@@ -38,7 +38,7 @@ Valid. The sentence on `sizes` names this keyword.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i link-apple-touch-icon.epub -u --advisory` | USAGE OPF-097; VALID | `link-apple-touch-icon.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i link-apple-touch-icon.epub -u --advisory` | USAGE OPF-097; VALID | `link-apple-touch-icon.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-apple-touch-icon.epub -u` | ERROR RSC-005, USAGE OPF-097; INVALID | `link-apple-touch-icon.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

@@ -38,7 +38,7 @@ EPUB 3.3 lists only `font/ttf` and `application/font-sfnt`. Fonts need no fallba
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i core-font-x-font-ttf.epub -u --advisory` | USAGE OPF-090, USAGE CSS-028; VALID | `core-font-x-font-ttf.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i core-font-x-font-ttf.epub -u --advisory` | USAGE OPF-090, USAGE CSS-028; VALID | `core-font-x-font-ttf.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck core-font-x-font-ttf.epub -u` | USAGE OPF-090, USAGE CSS-028, USAGE CSS-028; VALID | `core-font-x-font-ttf.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

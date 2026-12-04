@@ -1,0 +1,5 @@
+ERROR OPF-099: manifest item 'extra' href '?x' references the package document itself [OEBPS/package.opf:27:5]
+ERROR RSC-033: manifest item 'extra' href '?x' must not have a query string [OEBPS/package.opf:27:22]
+USAGE ADV-010: '?x' is declared in the manifest, but no document draws, applies or loads it [OEBPS/package.opf:27:5]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

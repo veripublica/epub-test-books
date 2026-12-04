@@ -38,7 +38,7 @@ Invalid. The label must be provided in `value`. The sentence allows an empty val
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-button-no-value.epub -u --advisory` | ERROR RSC-005; INVALID | `input-button-no-value.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-button-no-value.epub -u --advisory` | ERROR RSC-005; INVALID | `input-button-no-value.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-button-no-value.epub -u` | no findings; VALID | `input-button-no-value.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

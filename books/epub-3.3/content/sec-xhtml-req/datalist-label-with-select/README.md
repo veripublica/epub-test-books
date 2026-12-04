@@ -40,7 +40,7 @@ Valid. `label` is phrasing content, so the first content model fits, and the opt
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i datalist-label-with-select.epub -u --advisory` | no findings; VALID | `datalist-label-with-select.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i datalist-label-with-select.epub -u --advisory` | no findings; VALID | `datalist-label-with-select.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck datalist-label-with-select.epub -u` | no findings; VALID | `datalist-label-with-select.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

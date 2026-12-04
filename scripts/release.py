@@ -37,6 +37,8 @@ BOOKS = ROOT / "books"
 REPO = "https://github.com/veripublica/epub-test-books"
 CREDIT = ("EPUB test books © veripublica contributors, CC BY 4.0, " + REPO)
 ZIP_TIME = (1980, 1, 1, 0, 0, 0)
+SECTIONS = ROOT / "scripts/lib/spec-sections.json"     # written by spec-sections.py
+RULES = ROOT / "scripts/lib/epubveri-rules.json"         # written by epubveri-rules.py
 LEVELS = ("FATAL", "ERROR", "WARNING", "INFO", "USAGE")
 
 
@@ -55,6 +57,38 @@ def section_first_paragraph(text: str, heading: str) -> str:
     m = re.search(rf"^## {re.escape(heading)}\s*$\n+(.*?)(?:\n\s*\n|\Z)", text,
                   re.M | re.S)
     return " ".join(m.group(1).split()) if m else ""
+
+
+CLAUSE_LINK = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)(?: \(((?:[^;()]|\([^)]*\))+)|,\s+(\d+(?:\.\d+)+))?")
+
+
+def clause_links(text: str) -> list[tuple[str, str, str, str]]:
+    """(link text, URL, what the parentheses after it say, the section number
+    after it) for each specification section that the README's Clause section
+    links, in order, each once."""
+    m = re.search(r"^## Clause\s*$\n(.*?)(?=^## )", text, re.M | re.S)
+    prose = re.sub(r"^>.*$", "", m.group(1), flags=re.M) if m else ""
+    out: dict = {}
+    for link in CLAUSE_LINK.findall(re.sub(r"(?<!\n)\n(?!\n)", " ", prose)):
+        if not link[1].startswith("https://github.com/"):
+            out.setdefault(link[1] if "#" in link[1] else link, link)
+    return list(out.values())
+
+
+def clauses(text: str, sections: dict) -> list[dict]:
+    """{"url", "section", "title"} for each of clause_links. A link with no
+    anchor says its section in its own text ("section 3.1")."""
+    out = []
+    for label, url, after, number in clause_links(text):
+        known = sections.get(url)
+        if known is None and "#" in url:
+            known = {"section": None, "title": None}        # release check reports it
+        elif known is None:
+            m = re.match(r"(?:section )?(\d+(?:\.\d+)*)(?: (.+))?$", label)
+            known = ({"section": m.group(1), "title": m.group(2) or after or None} if m
+                     else {"section": number or None, "title": label})
+        out.append({"url": url, **known})
+    return out
 
 
 def verifier(folder: Path, stem: str, tool: str) -> dict | None:
@@ -127,8 +161,28 @@ def asset_name(book: Path, expected: str | None) -> str:
     return "--".join(base) + ".epub"
 
 
+def with_rules(t: dict | None, book: str, rules: dict) -> dict | None:
+    """epubveri's entry with `findings`: each message as level, id and, where
+    epubveri names one, rule. None when the rules are not from this output."""
+    if t is None:
+        return None
+    keys = rules.get("rules", {}).get(book, [])
+    if rules.get("version") != t["version"] or len(keys) != len(t["messages"]):
+        return {**t, "findings": None}
+    out = []
+    for message, rule in zip(t["messages"], keys):
+        level, code = message.split(" ")
+        out.append({"level": level, "id": code, **({"rule": rule} if rule else {})})
+    return {**t, "findings": out}
+
+
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def library() -> list[dict]:
     entries = []
+    sections, rules = load(SECTIONS), load(RULES)
     readmes = sorted(BOOKS.rglob("README.md"),
                      key=lambda r: (r.parent.parts[len(BOOKS.parts)] != "templates", r))
     for readme in readmes:
@@ -141,6 +195,7 @@ def library() -> list[dict]:
             issue = field(text, "Issue")
             m = re.search(r"\((https://[^)]+)\)", issue or "")
             expected = field(text, "Expected")
+            cited = clauses(text, sections)
             entries.append({
                 "path": folder.relative_to(ROOT).as_posix(),
                 "book": book.relative_to(ROOT).as_posix(),
@@ -149,6 +204,8 @@ def library() -> list[dict]:
                 "title": title,
                 "question": section_first_paragraph(text, "Question")
                             or section_first_paragraph(text, "Expected result"),
+                "clause": cited[0] if cited else None,
+                "other_clauses": cited[1:],
                 "epub": epub_version(book),
                 "expected_verdict": verdict_word(expected),
                 "expected": expected,
@@ -157,7 +214,8 @@ def library() -> list[dict]:
                 "asked_by": field(text, "Asked for by"),
                 "issue": m.group(1) if m else None,
                 "issue_field": issue,
-                "epubveri": verifier(folder, book.stem, "epubveri"),
+                "epubveri": with_rules(verifier(folder, book.stem, "epubveri"),
+                                       book.relative_to(ROOT).as_posix(), rules),
                 "epubcheck": verifier(folder, book.stem, "epubcheck"),
             })
     return entries
@@ -232,20 +290,28 @@ def problems(entries: list[dict], release: bool = False) -> list[str]:
                 # (A mark with the same verdict is fine: a missed warning.)
                 need = {("invalid", "valid"): "missed",
                         ("valid", "invalid"): "wrong error"}.get((e["expected_verdict"], e[t]["verdict"]))
-                if need and need not in e["marked"][t]:
+                if need and not {need, "intended", "spec unclear"} & set(e["marked"][t]):
                     out.append(f"{e['path']}: {t} says {e[t]['verdict']}, expected "
-                               f"{e['expected_verdict']}, but '- Marks:' has no '{t}: {need}'")
+                               f"{e['expected_verdict']}, but '- Marks:' has no '{t}: {need}' (or intended, or spec unclear)")
         if e["marks"] and e["marks"] != "none" and not any(e["marked"].values()):
             out.append(f"{e['path']}: cannot read '- Marks: {e['marks']}' (want 'tool: mark, mark; tool: mark')")
         if e["path"].split("/")[1] != "templates" and not e["issue"]:
             if release or (e.get("issue_field") or "").strip() != "pending":
                 out.append(f"{e['path']}: README has no issue link")
+        if release:
+            if e["epubveri"] and e["epubveri"]["findings"] is None:
+                out.append(f"{e['book']}: no epubveri rules for {e['epubveri']['version']}: run scripts/epubveri-rules.py")
+            for c in [e["clause"], *e["other_clauses"]]:
+                if c and "#" in c["url"] and not c["title"]:
+                    out.append(f"{e['path']}: no section for {c['url']}: run scripts/spec-sections.py")
+        if e["path"].split("/")[1] != "templates" and not e["clause"]:
+            out.append(f"{e['path']}: the Clause section links no specification")
     return out
 
 
 def cmd_index(version: str) -> None:
     entries = library()
-    bad = problems(entries)
+    bad = problems(entries, release=True)
     if bad:
         raise SystemExit("\n".join(bad))
     md, js = render(version, entries)

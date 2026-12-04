@@ -36,7 +36,7 @@ In EPUB 3.3 these attributes are neither HTML nor custom attributes, so the same
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i its-loc-note.epub -u --advisory` | no findings; VALID | `its-loc-note.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i its-loc-note.epub -u --advisory` | no findings; VALID | `its-loc-note.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck its-loc-note.epub -u` | no findings; VALID | `its-loc-note.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

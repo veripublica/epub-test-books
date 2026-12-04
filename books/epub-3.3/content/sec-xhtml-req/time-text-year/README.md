@@ -42,7 +42,7 @@ Valid. Four digits are one of the syntaxes, a year. This is the valid twin of `t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i time-text-year.epub -u --advisory` | no findings; VALID | `time-text-year.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i time-text-year.epub -u --advisory` | no findings; VALID | `time-text-year.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck time-text-year.epub -u` | no findings; VALID | `time-text-year.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -42,7 +42,7 @@ Invalid. The keywords of `scope` are `row`, `col`, `rowgroup` and `colgroup`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i th-scope-unknown.epub -u --advisory` | ERROR RSC-005; INVALID | `th-scope-unknown.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i th-scope-unknown.epub -u --advisory` | ERROR RSC-005; INVALID | `th-scope-unknown.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck th-scope-unknown.epub -u` | ERROR RSC-005; INVALID | `th-scope-unknown.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

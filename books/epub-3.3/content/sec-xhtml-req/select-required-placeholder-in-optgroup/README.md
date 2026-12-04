@@ -40,7 +40,7 @@ Invalid. An option inside an `optgroup` is not a placeholder label option.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i select-required-placeholder-in-optgroup.epub -u --advisory` | ERROR RSC-005; INVALID | `select-required-placeholder-in-optgroup.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i select-required-placeholder-in-optgroup.epub -u --advisory` | ERROR RSC-005; INVALID | `select-required-placeholder-in-optgroup.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-required-placeholder-in-optgroup.epub -u` | no findings; VALID | `select-required-placeholder-in-optgroup.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -39,7 +39,7 @@ Invalid. “Required” is the specification's key word for MUST, and the text o
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i text-angle-brackets-not-nfc.epub -u --advisory` | ERROR SPEC-009; INVALID | `text-angle-brackets-not-nfc.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i text-angle-brackets-not-nfc.epub -u --advisory` | ERROR SPEC-009; INVALID | `text-angle-brackets-not-nfc.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck text-angle-brackets-not-nfc.epub -u` | no findings; VALID | `text-angle-brackets-not-nfc.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

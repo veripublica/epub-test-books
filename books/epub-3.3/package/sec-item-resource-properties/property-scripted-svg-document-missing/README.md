@@ -38,7 +38,7 @@ Invalid. The SVG content document contains scripting, so its manifest item must 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i property-scripted-svg-document-missing.epub -u --advisory` | ERROR OPF-014; INVALID | `property-scripted-svg-document-missing.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i property-scripted-svg-document-missing.epub -u --advisory` | ERROR OPF-014; INVALID | `property-scripted-svg-document-missing.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck property-scripted-svg-document-missing.epub -u` | ERROR OPF-014; INVALID | `property-scripted-svg-document-missing.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

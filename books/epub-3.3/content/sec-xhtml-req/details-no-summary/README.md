@@ -38,7 +38,7 @@ Invalid. The content model begins with one `summary`. Browsers show a label of t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i details-no-summary.epub -u --advisory` | ERROR RSC-005; INVALID | `details-no-summary.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i details-no-summary.epub -u --advisory` | ERROR RSC-005; INVALID | `details-no-summary.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck details-no-summary.epub -u` | ERROR RSC-005; INVALID | `details-no-summary.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

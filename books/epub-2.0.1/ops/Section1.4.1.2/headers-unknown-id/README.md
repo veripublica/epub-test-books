@@ -43,7 +43,7 @@ Invalid. The value of `headers` must be the `id` of an element in the document, 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.53.0 | `epubveri -i headers-unknown-id.epub -u --advisory` | ERROR RSC-005; INVALID | `headers-unknown-id.epubveri-0.53.0.txt` |
+| epubveri 0.55.0 | `epubveri -i headers-unknown-id.epub -u --advisory` | ERROR RSC-005; INVALID | `headers-unknown-id.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck headers-unknown-id.epub -u` | no findings; VALID | `headers-unknown-id.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

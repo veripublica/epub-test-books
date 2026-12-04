@@ -34,7 +34,7 @@ Invalid. An empty URL is resolved to the document it stands in, so this item nam
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i item-href-empty.epub -u --advisory` | ERROR OPF-099; INVALID | `item-href-empty.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i item-href-empty.epub -u --advisory` | ERROR OPF-099; INVALID | `item-href-empty.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-empty.epub -u` | ERROR OPF-099; INVALID | `item-href-empty.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

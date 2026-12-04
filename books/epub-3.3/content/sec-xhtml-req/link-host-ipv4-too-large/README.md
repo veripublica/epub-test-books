@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/link-host-ipv4-too-large/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
 - Issue: [#915](https://github.com/veripublica/epub-test-books/issues/915)
 - Other clauses: URL Standard `host-writing`
@@ -45,12 +45,11 @@ Invalid. The last part of the host is a number, so the host is not a domain. It 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.1 | `epubveri -i link-host-ipv4-too-large.epub -u --advisory` | no findings; VALID | `link-host-ipv4-too-large.epubveri-0.54.1.txt` |
+| epubveri 0.55.0 | `epubveri -i link-host-ipv4-too-large.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-ipv4-too-large.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-ipv4-too-large.epub -u` | no findings; VALID | `link-host-ipv4-too-large.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. epubveri: it reports nothing. epubcheck: it reports nothing.
+epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.

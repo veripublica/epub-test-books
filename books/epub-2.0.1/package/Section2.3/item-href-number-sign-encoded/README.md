@@ -34,7 +34,7 @@ Valid. `%23` is a `#` that does not start a fragment, so the `href` names the fi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.53.0 | `epubveri -i item-href-number-sign-encoded.epub -u --advisory` | no findings; VALID | `item-href-number-sign-encoded.epubveri-0.53.0.txt` |
+| epubveri 0.55.0 | `epubveri -i item-href-number-sign-encoded.epub -u --advisory` | no findings; VALID | `item-href-number-sign-encoded.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-number-sign-encoded.epub -u` | no findings; VALID | `item-href-number-sign-encoded.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

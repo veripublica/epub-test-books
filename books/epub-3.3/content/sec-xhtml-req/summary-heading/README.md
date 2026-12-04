@@ -38,7 +38,7 @@ Valid. `h2` is heading content, and `summary` may hold it.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i summary-heading.epub -u --advisory` | no findings; VALID | `summary-heading.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i summary-heading.epub -u --advisory` | no findings; VALID | `summary-heading.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck summary-heading.epub -u` | no findings; VALID | `summary-heading.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

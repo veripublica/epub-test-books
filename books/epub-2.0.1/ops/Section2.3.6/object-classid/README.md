@@ -41,7 +41,7 @@ Valid. XHTML 1.1 defines both attributes on `object`, and OPS 2.0.1 asks only fo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i object-classid.epub -u --advisory` | no findings; VALID | `object-classid.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i object-classid.epub -u --advisory` | no findings; VALID | `object-classid.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck object-classid.epub -u` | no findings; VALID | `object-classid.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

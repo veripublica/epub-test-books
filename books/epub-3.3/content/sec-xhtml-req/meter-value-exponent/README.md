@@ -42,7 +42,7 @@ Valid. A valid floating-point number may end in `e` and an exponent. `1e-1` is 0
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i meter-value-exponent.epub -u --advisory` | no findings; VALID | `meter-value-exponent.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i meter-value-exponent.epub -u --advisory` | no findings; VALID | `meter-value-exponent.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck meter-value-exponent.epub -u` | no findings; VALID | `meter-value-exponent.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

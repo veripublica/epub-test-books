@@ -38,7 +38,7 @@ In EPUB 3.3 JPEG XL is a foreign resource, so the same book needs a fallback the
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i core-image-jxl.epub -u --advisory` | no findings; VALID | `core-image-jxl.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i core-image-jxl.epub -u --advisory` | no findings; VALID | `core-image-jxl.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck core-image-jxl.epub -u` | no findings; VALID | `core-image-jxl.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

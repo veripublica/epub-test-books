@@ -6,7 +6,7 @@ kept true at every release. The rules for adding a set are in
 
 ## Status
 
-Latest release: v0.11.1 (2026-11-30). It holds the two templates and 714
+Latest release: v0.12.0 (2026-12-04). It holds the two templates and 912
 sets under `books/epub-3.3/<area>/<anchor>/<set>/`,
 `books/epub-3.4/<area>/<anchor>/<set>/`,
 `books/epub-2.0.1/<area>/<anchor>/<set>/` and `books/<css-spec>/<anchor>/<set>/`:
@@ -97,6 +97,10 @@ scripts/                        AGPL-3.0-only
                                 outside encoders, kept as bytes
   check.py                      runs both verifiers, keeps their outputs
   release.py                    index, release check, download bundle
+  spec-sections.py              looks up the section number and title of every
+                                linked clause (lib/spec-sections.json)
+  epubveri-rules.py             records epubveri's rule key per message
+                                (lib/epubveri-rules.json)
   spec-quotes.py                checks every Clause quote against its live
                                 specification page (needs the network)
   templates/<template>/build.py builds a template; package() for sets
@@ -152,6 +156,8 @@ python3 scripts/check.py books/<set path>                  # run both verifiers
 
 ```sh
 python3 scripts/release.py lint                            # what CI runs on every PR
+python3 scripts/spec-sections.py                           # clause sections, needs the network
+python3 scripts/epubveri-rules.py                          # epubveri's rule per message
 python3 scripts/release.py index vX.Y.Z                    # regenerate the index
 python3 scripts/release.py check vX.Y.Z --full             # the gate before a tag
 python3 scripts/release.py bundle vX.Y.Z <outdir>          # the release assets
@@ -174,7 +180,7 @@ are hidden by both.
 Read them in place; do not copy them into your repository.
 
 - **In CI:** check out a release tag (`repository: veripublica/epub-test-books`,
-  `ref: v0.11.1`). Pin a tag, never `main`: a new set changes what your tests
+  `ref: v0.12.0`). Pin a tag, never `main`: a new set changes what your tests
   see.
 - **Locally:** one clone, read-only. Write your tool's outputs into your own
   project.
@@ -203,11 +209,13 @@ pass `release.py check <tag> --full`, tag, then publish every book as
 and on a tag also checks that the index was made for that tag.
 
 Index fields per book (`index.json`): `path`, `book`, `asset`, `sha256`,
-`title`, `question`, `epub`, `expected_verdict`, `expected`, `marks`,
+`title`, `question`, `clause`, `other_clauses`, `epub`, `expected_verdict`, `expected`, `marks`,
 `marked`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
-`version`, `verdict`, `messages`, `output`. They come from the set README's
+`version`, `verdict`, `messages`, `output`, and for `epubveri` also
+`findings`. They come from the set README's
 header lines (`- Expected:`, `- Marks:`, `- Asked for by:`, `- Issue:`) and
-the newest verifier output files.
+the newest verifier output files; `clause` and `other_clauses` come from the
+links in its Clause section.
 
 The fields meant for programs:
 
@@ -218,9 +226,21 @@ The fields meant for programs:
 - `expected_verdict`: `valid` or `invalid`. `expected` is the README's
   wording, which can add a note ("valid, with a warning for the space").
 - `marked`: `{"epubveri": [...], "epubcheck": [...]}`, each list holding
-  `missed`, `wrong error` or nothing.
+  `missed`, `wrong error`, `intended` (the tool differs on purpose),
+  `spec unclear` or nothing.
+- `clause`: the first specification section the README quotes, as `url` (with
+  its anchor), `section` (the specification's own number, a string, or `null`)
+  and `title`. The templates have `null`. Many sets need more than one section
+  for their result: `other_clauses` lists the rest in README order, in the same
+  form. An HTML set's `clause` is EPUB's sentence that HTML's rules apply, and
+  the HTML rule itself is in `other_clauses`. Section numbers of living
+  standards are those of the release day.
 - `messages`: `"LEVEL ID"` strings, ids as each tool writes them
   (`HTM_058`, `OPF-007b`).
+- `findings` (epubveri only): the same messages in the same order, as `level`,
+  `id` and `rule`, epubveri's own key for the rule
+  (`opf.content_document.malformed_absolute_url`). A message with no key has no
+  `rule`.
 
 To test a checker against a release: for each book whose `epub` it
 implements, run it on `book` and compare its verdict with

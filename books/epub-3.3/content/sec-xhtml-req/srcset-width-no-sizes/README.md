@@ -38,7 +38,7 @@ Invalid. `8w` is a width descriptor, so `sizes` is required.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i srcset-width-no-sizes.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-width-no-sizes.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i srcset-width-no-sizes.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-width-no-sizes.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-width-no-sizes.epub -u` | no findings; VALID | `srcset-width-no-sizes.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

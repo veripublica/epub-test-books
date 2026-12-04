@@ -26,7 +26,7 @@ EPUB 3.3, [`sec-xhtml-epub-trigger`](https://www.w3.org/TR/epub-33/#sec-xhtml-ep
 
 > Use of the element is deprecated. Refer to the epub:trigger element definition in [epubcontentdocs-301] for more information.
 
-EPUB Content Documents 3.0.1, [2.1.3.4 The epub:trigger Element](https://idpf.org/epub/301/spec/epub-contentdocs.html) (Recommended Specification, 26 June 2014):
+EPUB Content Documents 3.0.1, [2.1.3.4 The epub:trigger Element](https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-trigger) (Recommended Specification, 26 June 2014):
 
 > action [required] The action to perform for this event. Allowed values: show | hide | play | pause | resume | mute | unmute
 
@@ -38,7 +38,7 @@ Invalid. action takes one of seven values, and explode is not one of them.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i trigger-unknown-action.epub -u --advisory` | ERROR RSC-005, WARNING RSC-017; INVALID | `trigger-unknown-action.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i trigger-unknown-action.epub -u --advisory` | ERROR RSC-005, WARNING RSC-017; INVALID | `trigger-unknown-action.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck trigger-unknown-action.epub -u` | ERROR RSC-005, WARNING RSC-017; INVALID | `trigger-unknown-action.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

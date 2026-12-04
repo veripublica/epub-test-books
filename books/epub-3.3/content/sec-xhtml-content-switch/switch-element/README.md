@@ -30,7 +30,7 @@ EPUB 3.3, [`deprecated`](https://www.w3.org/TR/epub-33/#deprecated):
 
 > If this specification designates a feature as deprecated, EPUB creators SHOULD NOT use the feature in their EPUB publications.
 
-EPUB Content Documents 3.0.1, [2.1.3.3.2.1 The epub:switch Element](https://idpf.org/epub/301/spec/epub-contentdocs.html) (Recommended Specification, 26 June 2014):
+EPUB Content Documents 3.0.1, [2.1.3.3.2.1 The epub:switch Element](https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-switch) (Recommended Specification, 26 June 2014):
 
 > Content Model In this order: case [1 or more], default [exactly 1].
 
@@ -42,7 +42,7 @@ Valid. The element is deprecated, which is a SHOULD NOT, and this one follows th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i switch-element.epub -u --advisory` | WARNING RSC-017, USAGE ACC-009; VALID | `switch-element.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i switch-element.epub -u --advisory` | WARNING RSC-017, USAGE ACC-009; VALID | `switch-element.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck switch-element.epub -u` | USAGE ACC-009, WARNING RSC-017; VALID | `switch-element.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

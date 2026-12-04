@@ -57,7 +57,7 @@ CSS result: One rule is kept, `p { margin: 0; }`. The `@import` comes after a st
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i import-after-rule-missing.epub -u --advisory` | USAGE ADV-021; VALID | `import-after-rule-missing.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i import-after-rule-missing.epub -u --advisory` | USAGE ADV-021; VALID | `import-after-rule-missing.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck import-after-rule-missing.epub -u` | ERROR RSC-007; INVALID | `import-after-rule-missing.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: its USAGE ADV-021 says that browsers ignore the `@import`. epubcheck does not: it reports the URL of the dropped `@import` as a missing resource (RSC-007).

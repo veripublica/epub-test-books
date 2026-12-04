@@ -47,7 +47,7 @@ Invalid. A `text/css` file must conform to CSS 2.0, and a valid CSS2 style sheet
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.53.0 | `epubveri -i css-unclosed-comment.epub -u --advisory` | ERROR CSS-008; INVALID | `css-unclosed-comment.epubveri-0.53.0.txt` |
+| epubveri 0.55.0 | `epubveri -i css-unclosed-comment.epub -u --advisory` | ERROR CSS-008; INVALID | `css-unclosed-comment.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-unclosed-comment.epub -u` | ERROR CSS-008; INVALID | `css-unclosed-comment.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

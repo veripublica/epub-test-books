@@ -41,7 +41,7 @@ EPUB 3.3 gives no URL for this vocabulary, so it does not say whether this prefi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i ssv-prefix-declared.epub -u --advisory` | ERROR OPF-007b; INVALID | `ssv-prefix-declared.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i ssv-prefix-declared.epub -u --advisory` | ERROR OPF-007b; INVALID | `ssv-prefix-declared.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck ssv-prefix-declared.epub -u` | no findings; VALID | `ssv-prefix-declared.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

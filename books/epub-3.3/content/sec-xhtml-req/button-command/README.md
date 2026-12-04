@@ -38,7 +38,7 @@ Valid. HTML defines both attributes on `button`, and `commandfor` names an eleme
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i button-command.epub -u --advisory` | no findings; VALID | `button-command.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i button-command.epub -u --advisory` | no findings; VALID | `button-command.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck button-command.epub -u` | no findings; VALID | `button-command.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

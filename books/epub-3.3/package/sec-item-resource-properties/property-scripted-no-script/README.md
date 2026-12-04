@@ -41,7 +41,7 @@ The requirement is worded in one direction only: it asks for `scripted` where th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i property-scripted-no-script.epub -u --advisory` | ERROR OPF-015; INVALID | `property-scripted-no-script.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i property-scripted-no-script.epub -u --advisory` | ERROR OPF-015; INVALID | `property-scripted-no-script.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck property-scripted-no-script.epub -u` | ERROR OPF-015; INVALID | `property-scripted-no-script.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

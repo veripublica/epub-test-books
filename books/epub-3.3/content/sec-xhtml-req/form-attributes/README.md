@@ -40,7 +40,7 @@ Valid. HTML defines all five attributes on `form`, and each has a value its defi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i form-attributes.epub -u --advisory` | no findings; VALID | `form-attributes.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i form-attributes.epub -u --advisory` | no findings; VALID | `form-attributes.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck form-attributes.epub -u` | no findings; VALID | `form-attributes.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -38,7 +38,7 @@ Invalid. A candidate with no descriptor counts as `1x`, so both have the density
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i srcset-same-density.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-same-density.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i srcset-same-density.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-same-density.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-same-density.epub -u` | no findings; VALID | `srcset-same-density.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

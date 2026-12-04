@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/link-host-underscore/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubveri: intended; epubcheck: intended
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
 - Issue: [#912](https://github.com/veripublica/epub-test-books/issues/912)
 - Other clauses: URL Standard `host-writing`
@@ -53,13 +53,15 @@ Invalid. A host that authors write is checked with the strict form of the rules,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.1 | `epubveri -i link-host-underscore.epub -u --advisory` | no findings; VALID | `link-host-underscore.epubveri-0.54.1.txt` |
+| epubveri 0.55.0 | `epubveri -i link-host-underscore.epub -u --advisory` | no findings; VALID | `link-host-underscore.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-underscore.epub -u` | no findings; VALID | `link-host-underscore.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. epubveri: it reports nothing. epubcheck: it reports nothing.
+Neither agrees with the expected result: both accept the underscore, and both do so on purpose.
 
-- **epubveri: missed.** No upstream issue.
-- **epubcheck: missed.** No upstream issue.
+- **epubveri: intended.** It follows epubcheck here, because the URL Standard's own issue on this definition is open: [whatwg/url#245](https://github.com/whatwg/url/issues/245).
+- **epubcheck: intended.** It allows underscores since 4.2.3, because browsers open such a link and the author cannot change the address: [w3c/epubcheck#1079](https://github.com/w3c/epubcheck/issues/1079).
+
+The expected result follows the text as it stands. In whatwg/url#245 the editor says that the definition should account for characters that work in practice, such as `_`. If the URL Standard changes, this set changes.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

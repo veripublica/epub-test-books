@@ -45,7 +45,7 @@ Invalid. XHTML 1.1 declares `rel` as `NMTOKENS`. A name token may hold letters, 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i a-rel-url.epub -u --advisory` | ERROR RSC-005; INVALID | `a-rel-url.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i a-rel-url.epub -u --advisory` | ERROR RSC-005; INVALID | `a-rel-url.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck a-rel-url.epub -u` | ERROR RSC-005; INVALID | `a-rel-url.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -1,0 +1,3 @@
+ERROR RSC-005: attribute "name" is not allowed on "map" in EPUB 2 [OEBPS/content.xhtml:12:22]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

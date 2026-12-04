@@ -1,0 +1,4 @@
+ERROR OPF-091: manifest item href '#x' must not have a fragment identifier [OEBPS/package.opf:29:5]
+ERROR OPF-099: manifest item 'extra' href '#x' references the package document itself [OEBPS/package.opf:29:5]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

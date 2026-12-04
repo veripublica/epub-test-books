@@ -34,7 +34,7 @@ Invalid. `alt` is a required attribute. The “should” is about what the text 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i img-no-alt.epub -u --advisory` | ERROR RSC-005; INVALID | `img-no-alt.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i img-no-alt.epub -u --advisory` | ERROR RSC-005; INVALID | `img-no-alt.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck img-no-alt.epub -u` | ERROR RSC-005; INVALID | `img-no-alt.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

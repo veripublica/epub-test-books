@@ -38,7 +38,7 @@ Valid. The densities are 1 and 2. This is the valid twin of `srcset-same-density
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i srcset-density.epub -u --advisory` | no findings; VALID | `srcset-density.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i srcset-density.epub -u --advisory` | no findings; VALID | `srcset-density.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-density.epub -u` | no findings; VALID | `srcset-density.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

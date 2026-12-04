@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.4/package/sec-pageBreakSource/page-break-source-twice/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: the maintainer, after w3c/epub-specs#3128
 - Issue: [#727](https://github.com/veripublica/epub-test-books/issues/727)
 - Other clauses: none
@@ -37,12 +37,11 @@ The upper limit did not change in [w3c/epub-specs#3128](https://github.com/w3c/e
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i page-break-source-twice.epub -u --advisory` | no findings; VALID | `page-break-source-twice.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i page-break-source-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `page-break-source-twice.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck page-break-source-twice.epub -u` | no findings; VALID | `page-break-source-twice.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both accept two `pageBreakSource` metas.
+epubveri agrees with the expected result. epubcheck does not: it accepts two `pageBreakSource` metas.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue: EPUB 3.4 is still a draft.
 
 ## Build

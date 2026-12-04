@@ -34,7 +34,7 @@ Invalid. The id of an `item` must be unique in the package document. `id-duplica
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i item-id-twice.epub -u --advisory` | ERROR RSC-005, ERROR RSC-005, ERROR RSC-008, USAGE OPF-003; INVALID | `item-id-twice.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i item-id-twice.epub -u --advisory` | ERROR RSC-005, ERROR RSC-005, ERROR RSC-008, USAGE OPF-003; INVALID | `item-id-twice.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-id-twice.epub -u` | ERROR RSC-005, ERROR RSC-005, ERROR RSC-008, USAGE OPF-003; INVALID | `item-id-twice.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

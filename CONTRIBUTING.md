@@ -143,14 +143,18 @@ and its notes say so.
 
 Every release, in this order:
 
-1. `python3 scripts/release.py index vX.Y.Z` writes `books/INDEX.md` and
+1. With every book measured on the latest verifiers,
+   `python3 scripts/epubveri-rules.py` records epubveri's rule for each
+   message, and `python3 scripts/spec-sections.py` the section number of each
+   linked clause.
+2. `python3 scripts/release.py index vX.Y.Z` writes `books/INDEX.md` and
    `books/index.json` for that release: one line per book, with its expected
    result, both verifiers' results, its marks, its issue and its download.
-2. `python3 scripts/release.py check vX.Y.Z --full` passes. It fails if the
+3. `python3 scripts/release.py check vX.Y.Z --full` passes. It fails if the
    index was made for another release or does not match the books, if a
    rebuild changes a book's bytes, or if a verifier output is not current.
-3. The tag goes on that commit. CI checks the index against the tag again.
-4. The GitHub release carries every book as its own file, named
+4. The tag goes on that commit. CI checks the index against the tag again.
+5. The GitHub release carries every book as its own file, named
    `<spec>--<anchor>--<set>--<valid|invalid>.epub` (the expected verdict
    last), and all of them in one
    `epub-test-books-vX.Y.Z.zip` (`python3 scripts/release.py bundle`).

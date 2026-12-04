@@ -55,7 +55,7 @@ EPUB 3.4 states this case directly: a foreign image referenced from a CSS `url()
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i css-foreign-image.epub -u --advisory` | ERROR RSC-032; INVALID | `css-foreign-image.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i css-foreign-image.epub -u --advisory` | ERROR RSC-032; INVALID | `css-foreign-image.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-foreign-image.epub -u` | ERROR RSC-032; INVALID | `css-foreign-image.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages. epubcheck says "Validating using EPUB version 3.4 rules.", as it does for every EPUB 3 book.

@@ -42,7 +42,7 @@ Valid. A valid local date and time string has a `T` or a space between the date 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-datetime-local-value.epub -u --advisory` | no findings; VALID | `input-datetime-local-value.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-datetime-local-value.epub -u --advisory` | no findings; VALID | `input-datetime-local-value.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-datetime-local-value.epub -u` | ERROR RSC-005; INVALID | `input-datetime-local-value.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

@@ -44,7 +44,7 @@ Valid. The table allows `defer` on an external classic script, and a boolean att
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i script-defer.epub -u --advisory` | no findings; VALID | `script-defer.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i script-defer.epub -u --advisory` | no findings; VALID | `script-defer.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck script-defer.epub -u` | no findings; VALID | `script-defer.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

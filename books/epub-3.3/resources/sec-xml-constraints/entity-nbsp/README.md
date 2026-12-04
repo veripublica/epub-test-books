@@ -39,7 +39,7 @@ Invalid. `<!DOCTYPE html>` names no DTD and declares nothing, and XML itself has
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i entity-nbsp.epub -u --advisory` | FATAL RSC-016; INVALID | `entity-nbsp.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i entity-nbsp.epub -u --advisory` | FATAL RSC-016; INVALID | `entity-nbsp.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck entity-nbsp.epub -u` | FATAL RSC-016; INVALID | `entity-nbsp.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

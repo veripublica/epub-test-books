@@ -40,7 +40,7 @@ Valid. The rule is for a display size of 1, and the display size is 2. This is a
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i select-required-size-2.epub -u --advisory` | no findings; VALID | `select-required-size-2.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i select-required-size-2.epub -u --advisory` | no findings; VALID | `select-required-size-2.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-required-size-2.epub -u` | no findings; VALID | `select-required-size-2.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

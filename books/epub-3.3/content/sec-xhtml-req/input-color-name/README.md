@@ -38,7 +38,7 @@ Valid. `red` is a CSS color. HTML once asked for seven characters such as `#ff00
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-color-name.epub -u --advisory` | no findings; VALID | `input-color-name.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-color-name.epub -u --advisory` | no findings; VALID | `input-color-name.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-color-name.epub -u` | ERROR RSC-005; INVALID | `input-color-name.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

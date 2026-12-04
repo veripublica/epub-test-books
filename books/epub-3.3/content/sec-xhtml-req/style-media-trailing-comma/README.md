@@ -47,7 +47,7 @@ Invalid. After the comma there is an empty entry, and an empty entry is not a me
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-trailing-comma.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-trailing-comma.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-trailing-comma.epub -u` | no findings; VALID | `style-media-trailing-comma.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

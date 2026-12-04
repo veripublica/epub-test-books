@@ -42,7 +42,7 @@ Valid. `translate` has an empty value default, so it may be empty.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i translate-empty.epub -u --advisory` | no findings; VALID | `translate-empty.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i translate-empty.epub -u --advisory` | no findings; VALID | `translate-empty.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck translate-empty.epub -u` | no findings; VALID | `translate-empty.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

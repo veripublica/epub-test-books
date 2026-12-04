@@ -38,7 +38,7 @@ Valid. The clause says that the label may be the empty string. This is the valid
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-button-empty-value.epub -u --advisory` | no findings; VALID | `input-button-empty-value.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-button-empty-value.epub -u --advisory` | no findings; VALID | `input-button-empty-value.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-button-empty-value.epub -u` | no findings; VALID | `input-button-empty-value.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

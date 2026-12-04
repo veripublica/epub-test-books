@@ -39,7 +39,7 @@ The EPUB 3.3 set `nav/sec-nav-pagelist/page-list` is the same case under EPUB 3.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i page-list-no-page-break-source.epub -u --advisory` | no findings; VALID | `page-list-no-page-break-source.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i page-list-no-page-break-source.epub -u --advisory` | no findings; VALID | `page-list-no-page-break-source.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck page-list-no-page-break-source.epub -u` | no findings; VALID | `page-list-no-page-break-source.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

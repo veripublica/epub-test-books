@@ -38,7 +38,7 @@ Invalid. `src` is required.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-image-no-src.epub -u --advisory` | ERROR RSC-005; INVALID | `input-image-no-src.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-image-no-src.epub -u --advisory` | ERROR RSC-005; INVALID | `input-image-no-src.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-image-no-src.epub -u` | no findings; VALID | `input-image-no-src.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -38,7 +38,7 @@ Valid. HTML allows attributes on `embed` beyond its own, since they are for the 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i embed-plugin-attribute.epub -u --advisory` | USAGE HTM_055; VALID | `embed-plugin-attribute.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i embed-plugin-attribute.epub -u --advisory` | USAGE HTM_055; VALID | `embed-plugin-attribute.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck embed-plugin-attribute.epub -u` | USAGE HTM_055; VALID | `embed-plugin-attribute.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

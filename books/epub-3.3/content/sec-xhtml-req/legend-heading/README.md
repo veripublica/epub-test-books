@@ -38,7 +38,7 @@ Valid. `h2` is heading content, and `legend` may hold it.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i legend-heading.epub -u --advisory` | no findings; VALID | `legend-heading.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i legend-heading.epub -u --advisory` | no findings; VALID | `legend-heading.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck legend-heading.epub -u` | no findings; VALID | `legend-heading.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

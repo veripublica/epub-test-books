@@ -43,7 +43,7 @@ Valid. The navigation document is an XHTML content document, so HTML's rules app
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i toc-aria-labelledby.epub -u --advisory` | no findings; VALID | `toc-aria-labelledby.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i toc-aria-labelledby.epub -u --advisory` | no findings; VALID | `toc-aria-labelledby.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck toc-aria-labelledby.epub -u` | ERROR RSC-005; INVALID | `toc-aria-labelledby.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

@@ -37,7 +37,7 @@ The Candidate Recommendation Draft of 25 November 2026 still said "Exactly one w
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i page-break-source-no-page-list.epub -u --advisory` | no findings; VALID | `page-break-source-no-page-list.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i page-break-source-no-page-list.epub -u --advisory` | no findings; VALID | `page-break-source-no-page-list.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck page-break-source-no-page-list.epub -u` | no findings; VALID | `page-break-source-no-page-list.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

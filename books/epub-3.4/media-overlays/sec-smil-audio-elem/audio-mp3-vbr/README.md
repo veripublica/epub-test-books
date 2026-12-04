@@ -38,7 +38,7 @@ EPUB 3.3 has no such recommendation, and the book is valid there too. The set is
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i audio-mp3-vbr.epub -u --advisory` | no findings; VALID | `audio-mp3-vbr.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i audio-mp3-vbr.epub -u --advisory` | no findings; VALID | `audio-mp3-vbr.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck audio-mp3-vbr.epub -u` | no findings; VALID | `audio-mp3-vbr.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

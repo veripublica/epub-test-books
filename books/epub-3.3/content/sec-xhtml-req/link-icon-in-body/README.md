@@ -42,7 +42,7 @@ Invalid. `icon` is not a body-ok keyword, so this `link` belongs in the `head`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i link-icon-in-body.epub -u --advisory` | ERROR RSC-005, USAGE OPF-097; INVALID | `link-icon-in-body.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i link-icon-in-body.epub -u --advisory` | ERROR RSC-005, USAGE OPF-097; INVALID | `link-icon-in-body.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-icon-in-body.epub -u` | USAGE OPF-097; VALID | `link-icon-in-body.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports no error.

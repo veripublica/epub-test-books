@@ -43,7 +43,7 @@ Invalid. A value of type `IDREFS` is a list of XML names, and an XML name does n
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.53.0 | `epubveri -i headers-not-a-name.epub -u --advisory` | ERROR RSC-005; INVALID | `headers-not-a-name.epubveri-0.53.0.txt` |
+| epubveri 0.55.0 | `epubveri -i headers-not-a-name.epub -u --advisory` | ERROR RSC-005; INVALID | `headers-not-a-name.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck headers-not-a-name.epub -u` | ERROR RSC-005; INVALID | `headers-not-a-name.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

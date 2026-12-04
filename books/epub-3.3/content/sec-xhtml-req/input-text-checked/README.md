@@ -38,7 +38,7 @@ Invalid. `checked` is for checkboxes and radio buttons. The text state lists it 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i input-text-checked.epub -u --advisory` | ERROR RSC-005; INVALID | `input-text-checked.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i input-text-checked.epub -u --advisory` | ERROR RSC-005; INVALID | `input-text-checked.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-text-checked.epub -u` | ERROR RSC-005; INVALID | `input-text-checked.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

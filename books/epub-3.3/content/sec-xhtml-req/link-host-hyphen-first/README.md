@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/link-host-hyphen-first/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
 - Issue: [#914](https://github.com/veripublica/epub-test-books/issues/914)
 - Other clauses: URL Standard `host-writing`
@@ -53,12 +53,11 @@ Invalid. A host that authors write is checked with the strict form of the rules,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.1 | `epubveri -i link-host-hyphen-first.epub -u --advisory` | no findings; VALID | `link-host-hyphen-first.epubveri-0.54.1.txt` |
+| epubveri 0.55.0 | `epubveri -i link-host-hyphen-first.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-hyphen-first.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-hyphen-first.epub -u` | no findings; VALID | `link-host-hyphen-first.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. epubveri: it reports nothing. epubcheck: it reports nothing.
+epubveri agrees with the expected result. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.

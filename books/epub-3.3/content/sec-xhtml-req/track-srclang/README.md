@@ -38,7 +38,7 @@ Valid. The language is there. This is the valid twin of `track-no-srclang`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i track-srclang.epub -u --advisory` | no findings; VALID | `track-srclang.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i track-srclang.epub -u --advisory` | no findings; VALID | `track-srclang.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck track-srclang.epub -u` | no findings; VALID | `track-srclang.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

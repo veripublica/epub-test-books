@@ -49,7 +49,7 @@ CSS result: One rule with one declaration, `content`, whose value is the string 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i direction-in-continued-string.epub -u --advisory` | no findings; VALID | `direction-in-continued-string.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i direction-in-continued-string.epub -u --advisory` | no findings; VALID | `direction-in-continued-string.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck direction-in-continued-string.epub -u` | no findings; VALID | `direction-in-continued-string.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

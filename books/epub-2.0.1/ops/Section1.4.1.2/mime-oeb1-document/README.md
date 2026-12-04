@@ -36,12 +36,12 @@ Valid. The type is deprecated but still one of the two allowed. A warning would 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i mime-oeb1-document.epub -u --advisory` | no findings; VALID | `mime-oeb1-document.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i mime-oeb1-document.epub -u --advisory` | WARNING OPF-037; VALID | `mime-oeb1-document.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck mime-oeb1-document.epub -u` | WARNING OPF-037; VALID | `mime-oeb1-document.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.
+Both agree with the expected result, so there is nothing to mark. They report the same messages.
 
-epubcheck gives WARNING OPF-037 for the deprecated media type; epubveri gives nothing. A warning does not change the verdict, and OPS 2.0.1 does not ask checkers to report deprecated features.
+Both give WARNING OPF-037 for the deprecated media type. A warning does not change the verdict, and OPS 2.0.1 does not ask checkers to report deprecated features.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

@@ -47,7 +47,7 @@ Font obfuscation is a different case: EPUB 3.3 4.4.5 calls an obfuscated font "n
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i aes-no-encrypted-key.epub -u --advisory` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i aes-no-encrypted-key.epub -u --advisory` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck aes-no-encrypted-key.epub -u` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result. epubveri: it accepts an `encryption.xml` with no `EncryptedKey`, as EPUB 3.4 allows. epubcheck: the same; its output begins "Validating using EPUB version 3.4 rules.", as it does for every EPUB 3 book.

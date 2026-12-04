@@ -42,7 +42,7 @@ Valid. `lazy` is a keyword of `loading`, and keywords are matched without regard
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i iframe-loading-uppercase.epub -u --advisory` | no findings; VALID | `iframe-loading-uppercase.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i iframe-loading-uppercase.epub -u --advisory` | no findings; VALID | `iframe-loading-uppercase.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck iframe-loading-uppercase.epub -u` | ERROR RSC-005; INVALID | `iframe-loading-uppercase.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

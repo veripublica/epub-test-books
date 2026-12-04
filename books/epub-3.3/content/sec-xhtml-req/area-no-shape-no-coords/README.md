@@ -40,7 +40,7 @@ Invalid. Without `shape` the area is a rectangle, and a rectangle must have `coo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i area-no-shape-no-coords.epub -u --advisory` | ERROR RSC-005; INVALID | `area-no-shape-no-coords.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i area-no-shape-no-coords.epub -u --advisory` | ERROR RSC-005; INVALID | `area-no-shape-no-coords.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck area-no-shape-no-coords.epub -u` | no findings; VALID | `area-no-shape-no-coords.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

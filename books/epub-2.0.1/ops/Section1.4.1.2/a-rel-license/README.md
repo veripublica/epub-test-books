@@ -45,7 +45,7 @@ Valid. XHTML 1.1 declares `rel` as `NMTOKENS`, and `license` is a name token. XH
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i a-rel-license.epub -u --advisory` | no findings; VALID | `a-rel-license.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i a-rel-license.epub -u --advisory` | no findings; VALID | `a-rel-license.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck a-rel-license.epub -u` | no findings; VALID | `a-rel-license.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -43,7 +43,7 @@ Invalid. A space is not a URL code point. It has to be written as `%20`. HTML al
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i link-path-space.epub -u --advisory` | ERROR RSC-020; INVALID | `link-path-space.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i link-path-space.epub -u --advisory` | ERROR RSC-020; INVALID | `link-path-space.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-path-space.epub -u` | ERROR RSC-020; INVALID | `link-path-space.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -42,7 +42,7 @@ Invalid. The value has the form of a date, but February 2026 has 28 days, and it
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i time-date-impossible.epub -u --advisory` | ERROR RSC-005; INVALID | `time-date-impossible.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i time-date-impossible.epub -u --advisory` | ERROR RSC-005; INVALID | `time-date-impossible.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck time-date-impossible.epub -u` | no findings; VALID | `time-date-impossible.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -40,7 +40,7 @@ Invalid. The table's column for `defer` has no “Yes” for an inline classic s
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i script-defer-no-src.epub -u --advisory` | ERROR RSC-005; INVALID | `script-defer-no-src.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i script-defer-no-src.epub -u --advisory` | ERROR RSC-005; INVALID | `script-defer-no-src.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck script-defer-no-src.epub -u` | no findings; VALID | `script-defer-no-src.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

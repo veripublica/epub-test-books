@@ -40,7 +40,7 @@ Invalid. Text fits only the first content model and an `option` child only the s
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i datalist-text-and-option.epub -u --advisory` | ERROR RSC-005; INVALID | `datalist-text-and-option.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i datalist-text-and-option.epub -u --advisory` | ERROR RSC-005; INVALID | `datalist-text-and-option.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck datalist-text-and-option.epub -u` | no findings; VALID | `datalist-text-and-option.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -39,7 +39,7 @@ Invalid. `rendition:layout-pre-paginated` is on a spine itemref of a roll public
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.51.2 | `epubveri -i roll-override-pre-paginated.epub -u --advisory` | ERROR RSC-005; INVALID | `roll-override-pre-paginated.epubveri-0.51.2.txt` |
+| epubveri 0.55.0 | `epubveri -i roll-override-pre-paginated.epub -u --advisory` | ERROR RSC-005; INVALID | `roll-override-pre-paginated.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck roll-override-pre-paginated.epub -u` | ERROR RSC-005; INVALID | `roll-override-pre-paginated.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

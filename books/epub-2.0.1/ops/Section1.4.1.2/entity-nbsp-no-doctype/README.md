@@ -41,7 +41,7 @@ Invalid. Without a DTD nothing declares `nbsp`, and XML itself has only `amp`, `
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.54.0 | `epubveri -i entity-nbsp-no-doctype.epub -u --advisory` | FATAL RSC-016; INVALID | `entity-nbsp-no-doctype.epubveri-0.54.0.txt` |
+| epubveri 0.55.0 | `epubveri -i entity-nbsp-no-doctype.epub -u --advisory` | FATAL RSC-016; INVALID | `entity-nbsp-no-doctype.epubveri-0.55.0.txt` |
 | epubcheck 5.4.0 | `epubcheck entity-nbsp-no-doctype.epub -u` | FATAL RSC-016; INVALID | `entity-nbsp-no-doctype.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

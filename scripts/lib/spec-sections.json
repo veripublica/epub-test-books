@@ -1,0 +1,1374 @@
+{
+ "https://encoding.spec.whatwg.org/#concept-encoding-get": {
+  "section": "4.2",
+  "title": "Names and labels"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#boolean-attributes": {
+  "section": "2.3.2",
+  "title": "Boolean attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#dates": {
+  "section": "2.3.5.2",
+  "title": "Dates"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#durations": {
+  "section": "2.3.5.9",
+  "title": "Durations"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#floating-point-numbers": {
+  "section": "2.3.4.3",
+  "title": "Floating-point numbers"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#keywords-and-enumerated-attributes": {
+  "section": "2.3.3",
+  "title": "Keywords and enumerated attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#local-dates-and-times": {
+  "section": "2.3.5.5",
+  "title": "Local dates and times"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#mq": {
+  "section": "2.3.10",
+  "title": "Media queries"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#non-negative-integers": {
+  "section": "2.3.4.2",
+  "title": "Non-negative integers"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#time-zones": {
+  "section": "2.3.5.6",
+  "title": "Time zones"
+ },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#weeks": {
+  "section": "2.3.5.8",
+  "title": "Weeks"
+ },
+ "https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements-core-concepts": {
+  "section": "4.13.3",
+  "title": "Core concepts"
+ },
+ "https://html.spec.whatwg.org/multipage/document-sequences.html#navigable-target-names": {
+  "section": "7.3.1.7",
+  "title": "Navigable target names"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#metadata-content": {
+  "section": "3.2.5.2.1",
+  "title": "Metadata content"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#the-dir-attribute": {
+  "section": "3.2.6.4",
+  "title": "The dir attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#the-translate-attribute": {
+  "section": "3.2.6.3",
+  "title": "The translate attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#wai-aria": {
+  "section": "3.2.9",
+  "title": "Requirements related to ARIA and to platform accessibility APIs"
+ },
+ "https://html.spec.whatwg.org/multipage/embedded-content.html#the-img-element": {
+  "section": "4.8.3",
+  "title": "The img element"
+ },
+ "https://html.spec.whatwg.org/multipage/embedded-content.html#the-picture-element": {
+  "section": "4.8.1",
+  "title": "The picture element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofilling-form-controls:-the-autocomplete-attribute": {
+  "section": "4.10.19.7.1",
+  "title": "Autofilling form controls: the autocomplete attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#form-submission-attributes": {
+  "section": "4.10.19.6",
+  "title": "Form submission attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#limiting-user-input-length:-the-maxlength-attribute": {
+  "section": "4.10.19.3",
+  "title": "Limiting user input length: the maxlength attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#setting-minimum-input-length-requirements:-the-minlength-attribute": {
+  "section": "4.10.19.4",
+  "title": "Setting minimum input length requirements: the minlength attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-button-element": {
+  "section": "4.10.6",
+  "title": "The button element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-datalist-element": {
+  "section": "4.10.8",
+  "title": "The datalist element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-legend-element": {
+  "section": "4.10.16",
+  "title": "The legend element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-meter-element": {
+  "section": "4.10.14",
+  "title": "The meter element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-optgroup-element": {
+  "section": "4.10.9",
+  "title": "The optgroup element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-option-element": {
+  "section": "4.10.10",
+  "title": "The option element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element": {
+  "section": "4.10.7",
+  "title": "The select element"
+ },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-textarea-element": {
+  "section": "4.10.11",
+  "title": "The textarea element"
+ },
+ "https://html.spec.whatwg.org/multipage/forms.html#the-form-element": {
+  "section": "4.10.3",
+  "title": "The form element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-dl-element": {
+  "section": "4.4.9",
+  "title": "The dl element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-figure-element": {
+  "section": "4.4.12",
+  "title": "The figure element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-li-element": {
+  "section": "4.4.8",
+  "title": "The li element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-ol-element": {
+  "section": "4.4.5",
+  "title": "The ol element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-p-element": {
+  "section": "4.4.1",
+  "title": "The p element"
+ },
+ "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-embed-element": {
+  "section": "4.8.6",
+  "title": "The embed element"
+ },
+ "https://html.spec.whatwg.org/multipage/iframe-embed-object.html#the-iframe-element": {
+  "section": "4.8.5",
+  "title": "The iframe element"
+ },
+ "https://html.spec.whatwg.org/multipage/image-maps.html#the-area-element": {
+  "section": "4.8.13",
+  "title": "The area element"
+ },
+ "https://html.spec.whatwg.org/multipage/images.html#sizes-attributes": {
+  "section": "4.8.4.2.2",
+  "title": "Sizes attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/images.html#srcset-attributes": {
+  "section": "4.8.4.2.1",
+  "title": "Srcset attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#button-state-%28type=button%29": {
+  "section": "4.10.5.1.21",
+  "title": "Button state (type=button)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#checkbox-state-%28type=checkbox%29": {
+  "section": "4.10.5.1.15",
+  "title": "Checkbox state (type=checkbox)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#color-state-%28type=color%29": {
+  "section": "4.10.5.1.14",
+  "title": "Color state (type=color)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#date-state-%28type=date%29": {
+  "section": "4.10.5.1.7",
+  "title": "Date state (type=date)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#image-button-state-%28type=image%29": {
+  "section": "4.10.5.1.19",
+  "title": "Image Button state (type=image)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#local-date-and-time-state-%28type=datetime-local%29": {
+  "section": "4.10.5.1.11",
+  "title": "Local Date and Time state (type=datetime-local)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#text-%28type=text%29-state-and-search-state-%28type=search%29": {
+  "section": "4.10.5.1.2",
+  "title": "Text (type=text) state and Search state (type=search)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#the-input-element": {
+  "section": "4.10.5",
+  "title": "The input element"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#the-min-and-max-attributes": {
+  "section": "4.10.5.3.7",
+  "title": "The min and max attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#time-state-%28type=time%29": {
+  "section": "4.10.5.1.10",
+  "title": "Time state (type=time)"
+ },
+ "https://html.spec.whatwg.org/multipage/input.html#week-state-%28type=week%29": {
+  "section": "4.10.5.1.9",
+  "title": "Week state (type=week)"
+ },
+ "https://html.spec.whatwg.org/multipage/interaction.html#the-autofocus-attribute": {
+  "section": "6.6.7",
+  "title": "The autofocus attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/interaction.html#the-hidden-attribute": {
+  "section": "6.1",
+  "title": "The hidden attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/interaction.html#the-inert-attribute": {
+  "section": "6.3.2",
+  "title": "The inert attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element": {
+  "section": "4.11.1",
+  "title": "The details element"
+ },
+ "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-dialog-element": {
+  "section": "4.11.4",
+  "title": "The dialog element"
+ },
+ "https://html.spec.whatwg.org/multipage/interactive-elements.html#the-summary-element": {
+  "section": "4.11.2",
+  "title": "The summary element"
+ },
+ "https://html.spec.whatwg.org/multipage/links.html#linkTypes": {
+  "section": "4.6.8",
+  "title": "Link types"
+ },
+ "https://html.spec.whatwg.org/multipage/links.html#links-created-by-a-and-area-elements": {
+  "section": "4.6.2",
+  "title": "Links created by a and area elements"
+ },
+ "https://html.spec.whatwg.org/multipage/links.html#rel-icon": {
+  "section": "4.6.8.9",
+  "title": "Link type \"icon\""
+ },
+ "https://html.spec.whatwg.org/multipage/media.html#loading-the-media-resource": {
+  "section": "4.8.11.5",
+  "title": "Loading the media resource"
+ },
+ "https://html.spec.whatwg.org/multipage/media.html#media-elements": {
+  "section": "4.8.11",
+  "title": "Media elements"
+ },
+ "https://html.spec.whatwg.org/multipage/media.html#the-track-element": {
+  "section": "4.8.10",
+  "title": "The track element"
+ },
+ "https://html.spec.whatwg.org/multipage/media.html#user-interface": {
+  "section": "4.8.11.13",
+  "title": "User interface"
+ },
+ "https://html.spec.whatwg.org/multipage/microdata.html#items": {
+  "section": "5.2.2",
+  "title": "Items"
+ },
+ "https://html.spec.whatwg.org/multipage/microdata.html#names:-the-itemprop-attribute": {
+  "section": "5.2.3",
+  "title": "Names: the itemprop attribute"
+ },
+ "https://html.spec.whatwg.org/multipage/popover.html#the-popover-target-attributes": {
+  "section": "6.12.1",
+  "title": "The popover target attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/rendering.html#the-select-element-2": {
+  "section": "15.5.16",
+  "title": "The select element"
+ },
+ "https://html.spec.whatwg.org/multipage/scripting.html#attr-script-type": {
+  "section": "4.12.1",
+  "title": "The script element"
+ },
+ "https://html.spec.whatwg.org/multipage/scripting.html#the-noscript-element": {
+  "section": "4.12.2",
+  "title": "The noscript element"
+ },
+ "https://html.spec.whatwg.org/multipage/scripting.html#the-script-element": {
+  "section": "4.12.1",
+  "title": "The script element"
+ },
+ "https://html.spec.whatwg.org/multipage/scripting.html#the-slot-element": {
+  "section": "4.12.4",
+  "title": "The slot element"
+ },
+ "https://html.spec.whatwg.org/multipage/scripting.html#the-template-element": {
+  "section": "4.12.3",
+  "title": "The template element"
+ },
+ "https://html.spec.whatwg.org/multipage/semantics.html#the-link-element": {
+  "section": "4.2.4",
+  "title": "The link element"
+ },
+ "https://html.spec.whatwg.org/multipage/semantics.html#the-meta-element": {
+  "section": "4.2.5",
+  "title": "The meta element"
+ },
+ "https://html.spec.whatwg.org/multipage/semantics.html#the-style-element": {
+  "section": "4.2.6",
+  "title": "The style element"
+ },
+ "https://html.spec.whatwg.org/multipage/tables.html#attributes-common-to-td-and-th-elements": {
+  "section": "4.9.11",
+  "title": "Attributes common to td and th elements"
+ },
+ "https://html.spec.whatwg.org/multipage/tables.html#the-th-element": {
+  "section": "4.9.10",
+  "title": "The th element"
+ },
+ "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element": {
+  "section": "4.5.1",
+  "title": "The a element"
+ },
+ "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-bdo-element": {
+  "section": "4.5.25",
+  "title": "The bdo element"
+ },
+ "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-time-element": {
+  "section": "4.5.14",
+  "title": "The time element"
+ },
+ "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fetch-priority-attributes": {
+  "section": "2.5.9",
+  "title": "Fetch priority attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#lazy-loading-attributes": {
+  "section": "2.5.7",
+  "title": "Lazy loading attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/webappapis.html#event-handler-content-attributes": {
+  "section": "8.1.8.1",
+  "title": "Event handlers"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.3.2": {
+  "section": "1.3.2",
+  "title": "Relationship to XML Namespaces"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.3.4": {
+  "section": "1.3.4",
+  "title": "Relationship to Unicode"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.4": {
+  "section": "1.4",
+  "title": "Conformance"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.4.1.1": {
+  "section": "1.4.1.1",
+  "title": "Package Conformance"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.4.1.2": {
+  "section": "1.4.1.2",
+  "title": "Publication Conformance"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.0": {
+  "section": "2.0",
+  "title": "The OPF Package Document"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.1": {
+  "section": "2.1",
+  "title": "Package Identity"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2": {
+  "section": "2.2",
+  "title": "Publication Metadata"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2.12": {
+  "section": "2.2.12",
+  "title": "<language> </language>"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2.6": {
+  "section": "2.2.6",
+  "title": "<contributor> </contributor>"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.3": {
+  "section": "2.3",
+  "title": "Manifest"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.3.1.1": {
+  "section": "2.3.1.1",
+  "title": "Items That Are Not OPS Core Media Types"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.4": {
+  "section": "2.4",
+  "title": "Spine"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.4.1.2": {
+  "section": "2.4.1.2",
+  "title": "Key NCX Requirements"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.4.2": {
+  "section": "2.4.2",
+  "title": "NCX Exceptions in Usage for Publications"
+ },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.6": {
+  "section": "2.6",
+  "title": "Guide"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#AppendixB": {
+  "section": "B",
+  "title": "The OPS Schema"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.2": {
+  "section": "1.2",
+  "title": "Definitions"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.1": {
+  "section": "1.3.1",
+  "title": "Relationship to XML"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.2": {
+  "section": "1.3.2",
+  "title": "Relationship to XML Namespaces"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.5": {
+  "section": "1.3.5",
+  "title": "Relationship to CSS"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.6": {
+  "section": "1.3.6",
+  "title": "Relationship to Unicode"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.7": {
+  "section": "1.3.7",
+  "title": "MIME Media Types"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.4": {
+  "section": "1.4",
+  "title": "Conformance"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.4.1.2": {
+  "section": "1.4.1.2",
+  "title": "XHTML Content Document Requirements"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.4.1.5": {
+  "section": "1.4.1.5",
+  "title": "CSS Requirements"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.4": {
+  "section": "2.3.4",
+  "title": "img Element"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.6": {
+  "section": "2.3.6",
+  "title": "object and param Elements"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.7": {
+  "section": "2.3.7",
+  "title": "script and noscript Elements"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.8": {
+  "section": "2.3.8",
+  "title": "type attribute of the style element"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.9": {
+  "section": "2.3.9",
+  "title": "Value of align attribute"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.5.1": {
+  "section": "2.5.1",
+  "title": "General Notes on SVG Usage"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.5.3": {
+  "section": "2.5.3",
+  "title": "Mixing SVG and XHTML Mark-up in the Same Document"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1": {
+  "section": "2.6.3.1",
+  "title": "The switch Element and Contained Elements"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1.1": {
+  "section": "2.6.3.1.1",
+  "title": "switch Element"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1.2": {
+  "section": "2.6.3.1.2",
+  "title": "case Element"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1.2.1": {
+  "section": "2.6.3.1.2.1",
+  "title": "required-namespace Attribute"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1.2.2": {
+  "section": "2.6.3.1.2.2",
+  "title": "required-modules attribute"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.6.3.1.3": {
+  "section": "2.6.3.1.3",
+  "title": "default Element"
+ },
+ "https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-case": {
+  "section": "2.1.3.3.2.2",
+  "title": "The epub:case Element"
+ },
+ "https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-switch": {
+  "section": "2.1.3.3.2.1",
+  "title": "The epub:switch Element"
+ },
+ "https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-trigger": {
+  "section": "2.1.3.4",
+  "title": "The epub:trigger Element"
+ },
+ "https://url.spec.whatwg.org/#host-writing": {
+  "section": "3.4",
+  "title": "Host writing"
+ },
+ "https://url.spec.whatwg.org/#idna": {
+  "section": "3.3",
+  "title": "IDNA"
+ },
+ "https://url.spec.whatwg.org/#url-writing": {
+  "section": "4.3",
+  "title": "URL writing"
+ },
+ "https://www.unicode.org/reports/tr46/#ToASCII": {
+  "section": "4.2",
+  "title": "ToASCII"
+ },
+ "https://www.unicode.org/reports/tr46/#Validity_Criteria": {
+  "section": "4.1",
+  "title": "Validity Criteria"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/conform.html#valid-style-sheet": {
+  "section": "3.1",
+  "title": "Definitions"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#comments": {
+  "section": "4.1.9",
+  "title": "Comments"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#strings": {
+  "section": "4.3.10",
+  "title": "Strings"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#value-def-uri": {
+  "section": "4.3.4",
+  "title": "URL + URN = URI"
+ },
+ "https://www.w3.org/TR/2006/REC-xml-20060816/#sec-prolog-dtd": {
+  "section": "2.8",
+  "title": "Prolog and Document Type Declaration"
+ },
+ "https://www.w3.org/TR/CSS2/syndata.html#numbers": {
+  "section": "4.3.1",
+  "title": "Integers and real numbers"
+ },
+ "https://www.w3.org/TR/CSS22/cascade.html#specificity": {
+  "section": "6.4.3",
+  "title": "Calculating a selector's specificity"
+ },
+ "https://www.w3.org/TR/SMIL3/smil-timing.html#Timing-ClockValueSyntax": {
+  "section": "5.4.3",
+  "title": "Attributes"
+ },
+ "https://www.w3.org/TR/SVG2/conform.html#ConformingSVGStandAloneFiles": {
+  "section": "2.4.5",
+  "title": "Conforming SVG Stand-Alone Files"
+ },
+ "https://www.w3.org/TR/SVG2/struct.html#IDAttribute": {
+  "section": "5.11.2",
+  "title": "Attributes common to all elements: ‘id’"
+ },
+ "https://www.w3.org/TR/css-animations-1/#keyframes": {
+  "section": "3",
+  "title": "Keyframes"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#all-shorthand": {
+  "section": "3.2",
+  "title": "Resetting All Properties: the all property"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#at-import": {
+  "section": "2",
+  "title": "Importing Style Sheets: the @import rule"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#importance": {
+  "section": "6.3",
+  "title": "Important Declarations: the !important annotation"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#inherit": {
+  "section": "7.3.2",
+  "title": "Explicit Inheritance: the inherit keyword"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#initial": {
+  "section": "7.3.1",
+  "title": "Resetting a Property: the initial keyword"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#layer-block": {
+  "section": "6.4.4.1",
+  "title": "Assigning Styles Inline: the @layer block at-rule"
+ },
+ "https://www.w3.org/TR/css-cascade-5/#layer-empty": {
+  "section": "6.4.4.2",
+  "title": "Declaring Without Styles: the @layer statement at-rule"
+ },
+ "https://www.w3.org/TR/css-conditional-3/#at-supports": {
+  "section": "6",
+  "title": "Feature queries: the @supports rule"
+ },
+ "https://www.w3.org/TR/css-conditional-3/#processing": {
+  "section": "2",
+  "title": "Processing of conditional group rules"
+ },
+ "https://www.w3.org/TR/css-fonts-4/#font-face-rule": {
+  "section": "4.1",
+  "title": "The @font-face rule"
+ },
+ "https://www.w3.org/TR/css-fonts-4/#font-family-desc": {
+  "section": "4.2",
+  "title": "Font family: the font-family descriptor"
+ },
+ "https://www.w3.org/TR/css-fonts-4/#font-family-name-syntax": {
+  "section": "2.1.1",
+  "title": "Syntax of <font-family-name>"
+ },
+ "https://www.w3.org/TR/css-fonts-4/#generic-family-name-syntax": {
+  "section": "2.1.2",
+  "title": "Syntax of <generic-font-family>"
+ },
+ "https://www.w3.org/TR/css-namespaces-3/#syntax": {
+  "section": "3.1",
+  "title": "Syntax"
+ },
+ "https://www.w3.org/TR/css-page-3/#at-page-rule": {
+  "section": "4.1",
+  "title": "The @page Rule"
+ },
+ "https://www.w3.org/TR/css-page-3/#margin-property-list": {
+  "section": "A",
+  "title": "Applicable CSS2.1 Properties"
+ },
+ "https://www.w3.org/TR/css-page-3/#page-properties": {
+  "section": "6",
+  "title": "Page Properties"
+ },
+ "https://www.w3.org/TR/css-page-3/#page-property-list": {
+  "section": "A",
+  "title": "Applicable CSS2.1 Properties"
+ },
+ "https://www.w3.org/TR/css-pseudo-4/#element-like": {
+  "section": "5",
+  "title": "Element-backed Pseudo-Elements"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-at-rule": {
+  "section": "5.5.2",
+  "title": "Consume an at-rule"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-block-contents": {
+  "section": "5.5.5",
+  "title": "Consume a block’s contents"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-comment": {
+  "section": "4.3.2",
+  "title": "Consume comments"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-declaration": {
+  "section": "5.5.6",
+  "title": "Consume a declaration"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-escaped-code-point": {
+  "section": "4.3.7",
+  "title": "Consume an escaped code point"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-qualified-rule": {
+  "section": "5.5.3",
+  "title": "Consume a qualified rule"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-remnants-of-bad-url": {
+  "section": "4.3.15",
+  "title": "Consume the remnants of a bad url"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-simple-block": {
+  "section": "5.5.9",
+  "title": "Consume a simple block"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-string-token": {
+  "section": "4.3.5",
+  "title": "Consume a string token"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-stylesheet-contents": {
+  "section": "5.5.1",
+  "title": "Consume a stylesheet’s contents"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#consume-url-token": {
+  "section": "4.3.6",
+  "title": "Consume a url token"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#css-stylesheets": {
+  "section": "8",
+  "title": "CSS stylesheets"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#error-handling": {
+  "section": "2.2",
+  "title": "Error Handling"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#input-byte-stream": {
+  "section": "3.2",
+  "title": "The input byte stream"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#input-preprocessing": {
+  "section": "3.3",
+  "title": "Preprocessing the input stream"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#starts-with-a-valid-escape": {
+  "section": "4.3.8",
+  "title": "Check if two code points are a valid escape"
+ },
+ "https://www.w3.org/TR/css-syntax-3/#style-rules": {
+  "section": "8.1",
+  "title": "Style rules"
+ },
+ "https://www.w3.org/TR/css-writing-modes-3/#direction": {
+  "section": "2.1",
+  "title": "Specifying Directionality: the direction property"
+ },
+ "https://www.w3.org/TR/epub-33/#align-x-center": {
+  "section": "8.3.2",
+  "title": "The rendition:align-x-center property"
+ },
+ "https://www.w3.org/TR/epub-33/#app-identifiers-allowed": {
+  "section": "B",
+  "title": "Allowed external identifiers"
+ },
+ "https://www.w3.org/TR/epub-33/#app-media-type": {
+  "section": "I.2",
+  "title": "The application/epub+zip media type"
+ },
+ "https://www.w3.org/TR/epub-33/#app-viewport-meta-syntax": {
+  "section": "F.2",
+  "title": "Syntax"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-dir": {
+  "section": "5.3.1",
+  "title": "The dir attribute (under-implemented)"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-href": {
+  "section": "5.3.2",
+  "title": "The href attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-id": {
+  "section": "5.3.3",
+  "title": "The id attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-refines": {
+  "section": "5.3.6",
+  "title": "The refines attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-spine-page-progression-direction": {
+  "section": "5.7.1",
+  "title": "The spine element"
+ },
+ "https://www.w3.org/TR/epub-33/#attrdef-xml-lang": {
+  "section": "5.3.7",
+  "title": "The xml:lang attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#conformance": {
+  "section": "1.5",
+  "title": "Conformance"
+ },
+ "https://www.w3.org/TR/epub-33/#deprecated": {
+  "section": "A.2",
+  "title": "Deprecated features"
+ },
+ "https://www.w3.org/TR/epub-33/#elemdef-encryption": {
+  "section": "4.2.6.3.2.1",
+  "title": "The encryption element"
+ },
+ "https://www.w3.org/TR/epub-33/#encryption-restrictions": {
+  "section": "4.2.6.3.2.1",
+  "title": "The encryption element"
+ },
+ "https://www.w3.org/TR/epub-33/#flow": {
+  "section": "8.3.1",
+  "title": "The rendition:flow property"
+ },
+ "https://www.w3.org/TR/epub-33/#flow-overrides": {
+  "section": "8.3.1.1",
+  "title": "Spine overrides"
+ },
+ "https://www.w3.org/TR/epub-33/#layout": {
+  "section": "8.2.2.1",
+  "title": "Layout"
+ },
+ "https://www.w3.org/TR/epub-33/#layout-overrides": {
+  "section": "8.2.2.1.1",
+  "title": "Layout overrides"
+ },
+ "https://www.w3.org/TR/epub-33/#obfus-specifying": {
+  "section": "4.4.5",
+  "title": "Specifying obfuscated fonts"
+ },
+ "https://www.w3.org/TR/epub-33/#orientation": {
+  "section": "8.2.2.2",
+  "title": "Orientation"
+ },
+ "https://www.w3.org/TR/epub-33/#orientation-overrides": {
+  "section": "8.2.2.2.1",
+  "title": "Orientation overrides"
+ },
+ "https://www.w3.org/TR/epub-33/#page-spread": {
+  "section": "8.2.2.4",
+  "title": "Spread placement"
+ },
+ "https://www.w3.org/TR/epub-33/#scripted": {
+  "section": "D.6.5",
+  "title": "scripted"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-active-class": {
+  "section": "D.8.1",
+  "title": "active-class"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-file-and-dir-structure": {
+  "section": "4.2.2",
+  "title": "File and directory structure"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-filenames": {
+  "section": "4.2.3",
+  "title": "File paths and file names"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-iri": {
+  "section": "4.2.5",
+  "title": "URLs in the OCF abstract container"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-metainf-container.xml": {
+  "section": "4.2.6.3.1",
+  "title": "Container file (container.xml)"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-metainf-encryption.xml": {
+  "section": "4.2.6.3.2",
+  "title": "Encryption file (encryption.xml)"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container.xml-container-elem": {
+  "section": "4.2.6.3.1.1",
+  "title": "The container element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container.xml-rootfile-elem": {
+  "section": "4.2.6.3.1.3",
+  "title": "The rootfile element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container.xml-rootfiles-elem": {
+  "section": "4.2.6.3.1.2",
+  "title": "The rootfiles element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-core-media-types": {
+  "section": "3.2",
+  "title": "Core media types"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-css-prefixed": {
+  "section": "6.3.1.3",
+  "title": "Prefixed properties"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-css-req": {
+  "section": "6.3.1.2",
+  "title": "CSS requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-data-urls": {
+  "section": "3.7",
+  "title": "Data URLs"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-docs-assoc-style": {
+  "section": "9.3.4",
+  "title": "Associating style information"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-docs-package": {
+  "section": "9.3.5",
+  "title": "Media overlays packaging"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-duration": {
+  "section": "D.8.2",
+  "title": "duration"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-enc-compression": {
+  "section": "4.2.6.3.2.2",
+  "title": "Order of compression and encryption"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-encryption.xml-encryption": {
+  "section": "4.2.6.3.2.1",
+  "title": "The encryption element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-epub-conf": {
+  "section": "2",
+  "title": "EPUB publication conformance"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-epub-type-attribute": {
+  "section": "C.2",
+  "title": "The epub:type attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-exempt-resources": {
+  "section": "3.4",
+  "title": "Exempt resources"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-fallbacks-audio": {
+  "section": "3.5.2.1",
+  "title": "HTML audio and video fallbacks"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-fallbacks-img": {
+  "section": "3.5.2.2",
+  "title": "HTML img fallbacks"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-file-urls": {
+  "section": "3.8",
+  "title": "File URLs"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-font-obfuscation": {
+  "section": "4.4",
+  "title": "Font obfuscation"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-foreign-resources": {
+  "section": "3.3",
+  "title": "Foreign resources"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-fxl-icb-html": {
+  "section": "8.2.2.6",
+  "title": "Content document dimensions"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-fxl-icb-svg": {
+  "section": "8.2.2.6",
+  "title": "Content document dimensions"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-item-elem": {
+  "section": "5.6.2",
+  "title": "The item element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-item-resource-properties": {
+  "section": "5.6.2.1",
+  "title": "Resource properties"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-itemref-elem": {
+  "section": "5.7.2",
+  "title": "The itemref element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-link-elem": {
+  "section": "5.5.6",
+  "title": "The link element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-manifest-elem": {
+  "section": "5.6.1",
+  "title": "The manifest element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-manifest-fallbacks": {
+  "section": "3.5.1",
+  "title": "Manifest fallbacks"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-media-overlays-structure": {
+  "section": "9.3.2.1",
+  "title": "Overlay structure"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-meta-elem": {
+  "section": "5.5.4",
+  "title": "The meta element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-metadata-elem": {
+  "section": "5.5.1",
+  "title": "The metadata element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-metadata-last-modified": {
+  "section": "5.5.5",
+  "title": "Last modified date"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-metadata-values": {
+  "section": "5.5.2",
+  "title": "Metadata values"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-mo-package-metadata": {
+  "section": "9.3.5.2",
+  "title": "Overlays package metadata"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-content-req": {
+  "section": "7.2",
+  "title": "Navigation document requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-def-model": {
+  "section": "7.3",
+  "title": "The nav element: restrictions"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-def-types-other": {
+  "section": "7.4.5",
+  "title": "Other nav elements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-landmarks": {
+  "section": "7.4.4",
+  "title": "The landmarks nav element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-pagelist": {
+  "section": "7.4.3",
+  "title": "The page-list nav element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-opf-dcdate": {
+  "section": "5.5.3.2.4",
+  "title": "The dc:date element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-opf-dcidentifier": {
+  "section": "5.5.3.1.1",
+  "title": "The dc:identifier element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-opf-dclanguage": {
+  "section": "5.5.3.1.3",
+  "title": "The dc:language element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-opf-dcsubject": {
+  "section": "5.5.3.2.5",
+  "title": "The dc:subject element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-overlay-req": {
+  "section": "9.2.1",
+  "title": "Media overlay document requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-package-elem": {
+  "section": "5.4",
+  "title": "The package element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-prefix-attr": {
+  "section": "D.1.4",
+  "title": "The prefix attribute"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-property-datatype": {
+  "section": "D.1.2",
+  "title": "The property data type"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-property-field-definitions": {
+  "section": "D.2",
+  "title": "Property field definitions"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-reserved-prefixes": {
+  "section": "D.1.5",
+  "title": "Reserved prefixes"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-resource-locations": {
+  "section": "3.6",
+  "title": "Resource locations"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-scripted": {
+  "section": "D.6.5",
+  "title": "scripted"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-scripted-content": {
+  "section": "6.3.2",
+  "title": "Scripting"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-scripted-support": {
+  "section": "6.3.2.1",
+  "title": "Script inclusion"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-audio-elem": {
+  "section": "9.2.2.8",
+  "title": "The audio element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-body-elem": {
+  "section": "9.2.2.4",
+  "title": "The body element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-head-elem": {
+  "section": "9.2.2.2",
+  "title": "The head element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-par-elem": {
+  "section": "9.2.2.6",
+  "title": "The par element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-seq-elem": {
+  "section": "9.2.2.5",
+  "title": "The seq element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-smil-elem": {
+  "section": "9.2.2.1",
+  "title": "The smil element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-smil-text-elem": {
+  "section": "9.2.2.7",
+  "title": "The text element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-source-of": {
+  "section": "D.3.11",
+  "title": "source-of"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-spine-elem": {
+  "section": "5.7.1",
+  "title": "The spine element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-svg-req": {
+  "section": "6.2.2",
+  "title": "SVG requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-svg-restrictions": {
+  "section": "6.2.3",
+  "title": "Restrictions on SVG"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-content-switch": {
+  "section": "6.1.3.3",
+  "title": "Content switching (deprecated)"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-custom-attributes": {
+  "section": "6.1.3.5",
+  "title": "Custom attributes"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-deviations-discouraged": {
+  "section": "6.1.4.3",
+  "title": "Discouraged constructs"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-epub-trigger": {
+  "section": "6.1.3.4",
+  "title": "The epub:trigger element (deprecated)"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-mathml": {
+  "section": "6.1.4.1",
+  "title": "Embedded MathML"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-rdfa": {
+  "section": "6.1.3.2",
+  "title": "RDFa"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-req": {
+  "section": "6.1.2",
+  "title": "XHTML requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xhtml-structural-semantics": {
+  "section": "6.1.3.1",
+  "title": "Structural semantics"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-xml-constraints": {
+  "section": "3.9",
+  "title": "XML conformance"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-zip-container-mime": {
+  "section": "4.3.3",
+  "title": "OCF ZIP container media type identification"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-zip-container-zipreqs": {
+  "section": "4.3.2",
+  "title": "ZIP file requirements"
+ },
+ "https://www.w3.org/TR/epub-33/#spread": {
+  "section": "8.2.2.3",
+  "title": "Synthetic spreads"
+ },
+ "https://www.w3.org/TR/epub-33/#spread-overrides": {
+  "section": "8.2.2.3.1",
+  "title": "Synthetic spread overrides"
+ },
+ "https://www.w3.org/TR/epub-33/#switch": {
+  "section": "D.6.7",
+  "title": "switch"
+ },
+ "https://www.w3.org/TR/epub-33/#viewport": {
+  "section": "8.2.2.5",
+  "title": "Viewport dimensions (deprecated)"
+ },
+ "https://www.w3.org/TR/epub-34/#elemdef-encryption": {
+  "section": "4.2.6.3.2.1",
+  "title": "The encryption element"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-core-media-types": {
+  "section": "3.2",
+  "title": "Core media types"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-default-vocab": {
+  "section": "5.3.3",
+  "title": "Default vocabularies"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-exempt-resources": {
+  "section": "3.4",
+  "title": "Exempt resources"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-foreign-resources": {
+  "section": "3.3",
+  "title": "Foreign resources"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-fxl-icb-html": {
+  "section": "7.3.2",
+  "title": "Fixed-layout document dimensions"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-layout-pre-paginated": {
+  "section": "D.4.1.2.1",
+  "title": "rendition:layout-pre-paginated"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-layout-reflowable": {
+  "section": "D.4.1.2.2",
+  "title": "rendition:layout-reflowable"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-obs-conform": {
+  "section": "E.1",
+  "title": "Outdated features"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-pageBreakSource": {
+  "section": "D.2.9",
+  "title": "pageBreakSource"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-roll": {
+  "section": "6.3.2",
+  "title": "Roll"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-smil-audio-elem": {
+  "section": "9.3.2.2.8",
+  "title": "The audio element"
+ },
+ "https://www.w3.org/TR/epub-34/#sec-xhtml-its": {
+  "section": "7.1.3.3",
+  "title": "Internationalization tag set (ITS)"
+ },
+ "https://www.w3.org/TR/epub-34/#type-attr-syntax": {
+  "section": "7.4.3.2",
+  "title": "Syntax"
+ },
+ "https://www.w3.org/TR/html-aria/#el-br": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-nav": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-rdfa/#extensions-to-the-html5-syntax": {
+  "section": "4",
+  "title": "Extensions to the HTML5 Syntax"
+ },
+ "https://www.w3.org/TR/mediaqueries-4/#mq-syntax": {
+  "section": "3",
+  "title": "Syntax"
+ },
+ "https://www.w3.org/TR/permissions-policy/#ascii-serialization": {
+  "section": "5.1",
+  "title": "HTML attribute serialization"
+ },
+ "https://www.w3.org/TR/rdfa-core/#s_syntax": {
+  "section": "5",
+  "title": "Attributes and Syntax"
+ },
+ "https://www.w3.org/TR/rdfa-core/#white_space": {
+  "section": "5.2",
+  "title": "White space within attribute values"
+ },
+ "https://www.w3.org/TR/selectors-4/#attribute-case": {
+  "section": "6.3",
+  "title": "Case-sensitivity"
+ },
+ "https://www.w3.org/TR/selectors-4/#attrnmsp": {
+  "section": "6.4",
+  "title": "Attribute selectors and namespaces"
+ },
+ "https://www.w3.org/TR/selectors-4/#forgiving-selector": {
+  "section": "16.1",
+  "title": "<forgiving-selector-list> and <forgiving-relative-selector-list>"
+ },
+ "https://www.w3.org/TR/selectors-4/#invalid": {
+  "section": "3.9",
+  "title": "Invalid Selectors and Error Handling"
+ },
+ "https://www.w3.org/TR/selectors-4/#logical-combination": {
+  "section": "4",
+  "title": "Logical Combinations"
+ },
+ "https://www.w3.org/TR/selectors-4/#matches": {
+  "section": "4.2",
+  "title": "The Matches-Any Pseudo-class: :is()"
+ },
+ "https://www.w3.org/TR/selectors-4/#negation": {
+  "section": "4.3",
+  "title": "The Negation (Matches-None) Pseudo-class: :not()"
+ },
+ "https://www.w3.org/TR/selectors-4/#pseudo-element-states": {
+  "section": "3.6.3",
+  "title": "Pseudo-classing Pseudo-elements"
+ },
+ "https://www.w3.org/TR/selectors-4/#relational": {
+  "section": "4.5",
+  "title": "The Relational Pseudo-class: :has()"
+ },
+ "https://www.w3.org/TR/selectors-4/#sub-pseudo-elements": {
+  "section": "3.6.4",
+  "title": "Sub-pseudo-elements"
+ },
+ "https://www.w3.org/TR/selectors-4/#the-dir-pseudo": {
+  "section": "7.1",
+  "title": "The Directionality Pseudo-class: :dir()"
+ },
+ "https://www.w3.org/TR/selectors-4/#useraction-pseudos": {
+  "section": "9",
+  "title": "User Action Pseudo-classes"
+ },
+ "https://www.w3.org/TR/selectors-4/#zero-matches": {
+  "section": "4.4",
+  "title": "The Specificity-adjustment Pseudo-class: :where()"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_appletmodule": {
+  "section": "5.3",
+  "title": "Applet Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_iframemodule": {
+  "section": "5.13",
+  "title": "Iframe Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_imapmodule": {
+  "section": "5.8",
+  "title": "Client-side Image Map Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_metamodule": {
+  "section": "5.15",
+  "title": "Metainformation Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_objectmodule": {
+  "section": "5.10",
+  "title": "Object Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_tablemodule": {
+  "section": "5.6.2",
+  "title": "Tables Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_targetmodule": {
+  "section": "5.12",
+  "title": "Target Module"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/abstraction.html#sec_4.1.": {
+  "section": "4.1",
+  "title": "Syntactic Conventions"
+ },
+ "https://www.w3.org/TR/xhtml-modularization/dtd_module_defs.html#a_module_XHTML_Datatypes": {
+  "section": "F.2.3",
+  "title": "XHTML Datatypes"
+ },
+ "https://www.w3.org/TR/xhtml11/changes.html#a_changes": {
+  "section": "A",
+  "title": "Changes from XHTML 1.0 Strict"
+ },
+ "https://www.w3.org/TR/xml/#attdecls": {
+  "section": "3.3",
+  "title": "Attribute-List Declarations"
+ },
+ "https://www.w3.org/TR/xml/#charencoding": {
+  "section": "4.3.3",
+  "title": "Character Encoding in Entities"
+ },
+ "https://www.w3.org/TR/xml/#id": {
+  "section": "3.3.1",
+  "title": "Attribute Types"
+ },
+ "https://www.w3.org/TR/xml/#idref": {
+  "section": "3.3.1",
+  "title": "Attribute Types"
+ },
+ "https://www.w3.org/TR/xml/#nmtok": {
+  "section": "3.3.1",
+  "title": "Attribute Types"
+ },
+ "https://www.w3.org/TR/xml/#sec-comments": {
+  "section": "2.5",
+  "title": "Comments"
+ },
+ "https://www.w3.org/TR/xml/#sec-external-ent": {
+  "section": "4.2.2",
+  "title": "External Entities"
+ },
+ "https://www.w3.org/TR/xml/#uniqattspec": {
+  "section": "3.1",
+  "title": "Start-Tags, End-Tags, and Empty-Element Tags"
+ },
+ "https://www.w3.org/TR/xml/#wf-entdeclared": {
+  "section": "4.1",
+  "title": "Character and Entity References"
+ },
+ "https://www.w3.org/TR/xmlenc-core1/#sec-CipherData": {
+  "section": "3.3",
+  "title": "The CipherData Element"
+ }
+}
