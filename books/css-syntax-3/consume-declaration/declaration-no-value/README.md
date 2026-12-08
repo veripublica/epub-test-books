@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: epubcheck: wrong error
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#922](https://github.com/veripublica/epub-test-books/issues/922)
 - Other clauses: EPUB 3.3 `sec-css-req`
 
 ## About this book

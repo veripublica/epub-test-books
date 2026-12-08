@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, in the follow-up to the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#925](https://github.com/veripublica/epub-test-books/issues/925)
 - Other clauses: EPUB 3.3 `sec-exempt-resources`
 
 ## About this book
