@@ -39,6 +39,8 @@ EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 
 > It MUST NOT include the direction property [css-writing-modes-3].
 
+> It MUST NOT include the unicode-bidi property [css-writing-modes-3].
+
 ## Expected result
 
 Invalid. `:where()` takes a forgiving list, so `:foo` is left out and the selector `:where()` is valid but matches nothing. CSS keeps the rule, with its `direction` declaration. The parsed style sheet holds a `direction` property, which EPUB 3.3 forbids.

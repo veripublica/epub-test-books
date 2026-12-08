@@ -32,6 +32,8 @@ EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 
 > It MUST NOT include the direction property [css-writing-modes-3].
 
+> It MUST NOT include the unicode-bidi property [css-writing-modes-3].
+
 ## Expected result
 
 Invalid. The `style` attribute holds style sheet rules, and they declare `direction`, which EPUB 3.3 forbids.
