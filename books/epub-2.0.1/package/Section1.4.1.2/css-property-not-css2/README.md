@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubveri: missed; epubcheck: missed
 - Asked for by: the maintainer, after epubveri's review of the shapes from the library census in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#930](https://github.com/veripublica/epub-test-books/issues/930)
 - Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `parsing-errors`; OPS 2.0.1 `Section1.3.5`
 
 ## About this book
