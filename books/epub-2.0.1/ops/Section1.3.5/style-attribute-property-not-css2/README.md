@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epubveri, before its release of the EPUB 2 CSS2 grammar findings (note of 2026-12-09)
-- Issue: pending
+- Issue: [#950](https://github.com/veripublica/epub-test-books/issues/950)
 - Other clauses: OPS 2.0.1 `Section3.0`
 
 ## About this book
