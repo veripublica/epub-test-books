@@ -1,0 +1,9 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): void-element-unclosed.epub/OEBPS/content.xhtml(9,14): Error while parsing file: text not allowed here; expected the element end-tag
+FATAL(RSC-016): void-element-unclosed.epub/OEBPS/content.xhtml(9,16): Fatal Error while parsing file: The element type "br" must be terminated by the matching end-tag "</br>".
+
+Check finished with errors
+Messages: 1 fatal / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

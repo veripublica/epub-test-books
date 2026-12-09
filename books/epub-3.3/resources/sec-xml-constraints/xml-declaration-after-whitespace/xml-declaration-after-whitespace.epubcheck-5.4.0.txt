@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+FATAL(RSC-016): xml-declaration-after-whitespace.epub/OEBPS/content.xhtml(2,6): Fatal Error while parsing file: The processing instruction target matching "[xX][mM][lL]" is not allowed.
+
+Check finished with errors
+Messages: 1 fatal / 0 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

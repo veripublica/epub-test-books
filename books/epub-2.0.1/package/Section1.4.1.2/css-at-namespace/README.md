@@ -1,0 +1,66 @@
+# An EPUB 2 stylesheet with an `@namespace` rule
+
+- Book: `css-at-namespace.epub`, built from the EPUB 2 template
+- Built by: `scripts/epub-2.0.1/package/Section1.4.1.2/css-at-namespace/build.py`
+- Origin: built here
+- Expected: invalid
+- Marks: epubveri: missed; epubcheck: missed
+- Asked for by: epubveri, in its review of the EPUB 2 Appendix D sets ([#928](https://github.com/veripublica/epub-test-books/issues/928)–[#930](https://github.com/veripublica/epub-test-books/issues/930))
+- Issue: pending
+- Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `q1`
+
+## About this book
+
+This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
+
+style.css begins with @namespace h "http://www.w3.org/1999/xhtml";, the line calibre writes, and uses the prefix h nowhere. Everything else is the EPUB 2 template, which raises no finding.
+
+Expected result: Invalid. A text/css file must conform to CSS 2.0, and a valid CSS2 style sheet follows the grammar of CSS2 and holds only at-rules that CSS2 defines. The grammar's style sheet holds rule sets and the at-rules @charset, @import, @media, @page and @font-face. @namespace came later, in CSS Namespaces 3, and is not one of them. That the prefix is never used does not matter: the rule itself is outside the grammar. CSS2's rules for parsing errors do not make the style sheet valid. They tell a user agent what to ignore in an illegal style sheet, so that a reader written for CSS2 can skip what later CSS adds. In EPUB 3, @namespace is part of CSS and the book would be valid.
+
+## Question
+
+`style.css` begins with `@namespace h "http://www.w3.org/1999/xhtml";`, the line calibre writes, and uses the prefix `h` nowhere. Does a validator reject the book?
+
+## Clause
+
+OPF 2.0.1, [`Section1.4.1.2`](https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section1.4.1.2):
+
+> each file whose manifest entry identifies it as being in one of the OPS Core Media Types conforms as defined for those MIME media types; and
+
+OPS 2.0.1, [`Section1.3.7`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.7):
+
+> | text/css | CSS 2.0 | Used for OPS CSS-subset style sheets |
+
+CSS2, [`valid-style-sheet`](https://www.w3.org/TR/1998/REC-CSS2-19980512/conform.html#valid-style-sheet) (3.1 Definitions; Recommendation, 12 May 1998, the edition OPS 2.0.1 names):
+
+> A valid CSS2 style sheet must be written according to the grammar of CSS2. Furthermore, it must contain only at-rules, property names, and property values defined in this specification.
+
+CSS2, [`q1`](https://www.w3.org/TR/1998/REC-CSS2-19980512/grammar.html#q1) (D.1 Grammar, the grammar that the definition above links to):
+
+> stylesheet : [ CHARSET_SYM S* STRING S* ';' ]? [S|CDO|CDC]* [ import [S|CDO|CDC]* ]* [ [ ruleset | media | page | font_face ] [S|CDO|CDC]* ]* ;
+
+## Expected result
+
+Invalid. A `text/css` file must conform to CSS 2.0, and a valid CSS2 style sheet follows the grammar of CSS2 and holds only at-rules that CSS2 defines. The grammar's style sheet holds rule sets and the at-rules `@charset`, `@import`, `@media`, `@page` and `@font-face`. `@namespace` came later, in CSS Namespaces 3, and is not one of them. That the prefix is never used does not matter: the rule itself is outside the grammar. CSS2's rules for parsing errors do not make the style sheet valid. They tell a user agent what to ignore in an illegal style sheet, so that a reader written for CSS2 can skip what later CSS adds. In EPUB 3, `@namespace` is part of CSS and the book would be valid.
+
+## Verifier results
+
+| Verifier | Command | Result | Output |
+|----------|---------|--------|--------|
+| epubveri 0.57.0 | `epubveri -i css-at-namespace.epub -u --advisory` | no findings; VALID | `css-at-namespace.epubveri-0.57.0.txt` |
+| epubcheck 5.4.0 | `epubcheck css-at-namespace.epub -u` | no findings; VALID | `css-at-namespace.epubcheck-5.4.0.txt` |
+
+Neither agrees with the expected result: both accept the `@namespace` rule.
+
+- **epubveri: missed.** No upstream issue. It has said it will report, in EPUB 2, what CSS2's grammar does not allow, once styloria offers that judgment; until then it reads the style sheet by later CSS.
+- **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+## Build
+
+The EPUB 2 template, with `style.css` linked from `content.xhtml`. `style.css` holds `@namespace h "http://www.w3.org/1999/xhtml";` and then `p { margin: 0; }`.
+
+## History
+
+- 2026-12-09: First version.
