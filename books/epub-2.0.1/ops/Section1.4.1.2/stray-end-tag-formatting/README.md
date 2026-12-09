@@ -37,7 +37,7 @@ XML 1.0, Fifth Edition, [`GIMatch`](https://www.w3.org/TR/xml/#GIMatch) (3 Logic
 
 Invalid. The end tag `</i>` comes while `p` is the open element. Its name does not match, which breaks the well-formedness constraint Element Type Match, so the document is not well-formed XML.
 
-`i` is a formatting element, so an HTML parser runs the adoption agency algorithm for its end tag ([HTML Standard, "in body"](https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inbody)). Here no `i` is open and the result is the same as ignoring the tag, but in other documents an `i` that XML has already closed can still be among the active formatting elements, and the end tag then changes what HTML builds.
+`i` is a formatting element, so an HTML parser runs the adoption agency algorithm for its end tag ([HTML Standard, "in body"](https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inbody)). Here no `i` is open and the result is the same as ignoring the tag. In general, whether an `i` is left in the list of active formatting elements depends on the HTML parser's own tree, which can differ from the XML one, so a repair tool may decline to delete such an end tag rather than follow that algorithm.
 
 ## Verifier results
 
@@ -57,3 +57,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-12-09: First version.
+- 2026-12-09: The HTML paragraph no longer says that a document exists where this end tag changes what HTML builds (epubsana's review).

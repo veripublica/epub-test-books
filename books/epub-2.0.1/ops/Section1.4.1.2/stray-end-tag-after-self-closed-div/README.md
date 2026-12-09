@@ -5,7 +5,7 @@
 - Origin: built here
 - Expected: invalid
 - Marks: none
-- Asked for by: epubsana and epubveri, for the shape from the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
+- Asked for by: epubsana and epubveri, for the shape from the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153); the markup as written in [veripublica/epubsana#10](https://github.com/veripublica/epubsana/issues/10)
 - Issue: [#932](https://github.com/veripublica/epub-test-books/issues/932)
 - Other clauses: XML 1.0 `GIMatch`
 
@@ -57,3 +57,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-12-09: First version.
+- 2026-12-09: The header links where the markup is written down, epubsana#10 (epubsana's review).
