@@ -160,6 +160,9 @@ Every release, in this order:
    `<spec>--<anchor>--<set>--<valid|invalid>.epub` (the expected verdict
    last), with the index and the licence files. Single books are not
    release assets; `books/INDEX.md` links each one at the tag.
+   `books/DIFFERENCES.md`, written with the index, lists the books where a
+   verifier differs from the expected result, and
+   `epub-test-books-vX.Y.Z-differences.zip` and `.tar.gz` hold only those.
 
 A release whose index was made for another release does not ship.
 

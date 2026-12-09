@@ -6,7 +6,7 @@ kept true at every release. The rules for adding a set are in
 
 ## Status
 
-Latest release: v0.13.0 (2026-12-09). It holds the two templates and 946
+Latest release: v0.13.1 (2026-12-10). It holds the two templates and 946
 sets under `books/epub-3.3/<area>/<anchor>/<set>/`,
 `books/epub-3.4/<area>/<anchor>/<set>/`,
 `books/epub-2.0.1/<area>/<anchor>/<set>/` and `books/<css-spec>/<anchor>/<set>/`:
@@ -78,6 +78,7 @@ books/                          CC BY 4.0
   css-<module>/<anchor>/<set>/
   bundles/                      generated from verified sets
   INDEX.md, index.json          generated at each release (scripts/release.py)
+  DIFFERENCES.md                the books a verifier differs on, same release
 scripts/                        AGPL-3.0-only
   lib/epubbook.py               shared builder: metadata, about.xhtml, ZIP
   lib/zippatch.py               byte changes made to a finished ZIP
@@ -180,7 +181,7 @@ are hidden by both.
 Read them in place; do not copy them into your repository.
 
 - **In CI:** check out a release tag (`repository: veripublica/epub-test-books`,
-  `ref: v0.13.0`). Pin a tag, never `main`: a new set changes what your tests
+  `ref: v0.13.1`). Pin a tag, never `main`: a new set changes what your tests
   see.
 - **Locally:** one clone, read-only. Write your tool's outputs into your own
   project.
@@ -207,7 +208,11 @@ same files: `epub-test-books-<tag>.zip` and `epub-test-books-<tag>.tar.gz`.
 Each holds one folder with every book, named
 `<spec>--<anchor>--<set>--<valid|invalid>.epub`, the index and the licence
 files. Both are reproducible. Single books are not release assets (since
-v0.13.0): `INDEX.md` links each book at the tag. CI
+v0.13.0): `INDEX.md` links each book at the tag. `DIFFERENCES.md` lists
+only the books where a verifier differs from the expected result, grouped by
+mark and folder, and two more archives,
+`epub-test-books-<tag>-differences.zip` and `.tar.gz`, hold only those books
+(since v0.13.1). CI
 (`.github/workflows/check.yml`) runs `lint` on every pull request and push,
 and on a tag also checks that the index was made for that tag.
 
