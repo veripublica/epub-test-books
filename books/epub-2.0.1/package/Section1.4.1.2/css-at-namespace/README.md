@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: epubveri: missed; epubcheck: missed
 - Asked for by: epubveri, in its review of the EPUB 2 Appendix D sets ([#928](https://github.com/veripublica/epub-test-books/issues/928)–[#930](https://github.com/veripublica/epub-test-books/issues/930))
-- Issue: pending
+- Issue: [#947](https://github.com/veripublica/epub-test-books/issues/947)
 - Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `q1`
 
 ## About this book

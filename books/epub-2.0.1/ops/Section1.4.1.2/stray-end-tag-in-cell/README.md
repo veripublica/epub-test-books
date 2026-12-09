@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubsana, for the rule of its fixer that deletes an end tag which closes no element (note of 2026-12-09)
-- Issue: pending
+- Issue: [#934](https://github.com/veripublica/epub-test-books/issues/934)
 - Other clauses: XML 1.0 `GIMatch`
 
 ## About this book

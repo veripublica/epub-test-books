@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubsana and epubveri, for the shape from the library census that bindery-cli posted in [veripublica/epubveri#153](https://github.com/veripublica/epubveri/issues/153)
-- Issue: pending
+- Issue: [#932](https://github.com/veripublica/epub-test-books/issues/932)
 - Other clauses: XML 1.0 `GIMatch`
 
 ## About this book

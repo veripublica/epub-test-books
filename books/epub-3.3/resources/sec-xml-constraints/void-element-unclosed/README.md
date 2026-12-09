@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epubveri, for the `xml_error` kinds of its 0.57.0 (note of 2026-12-09)
-- Issue: pending
+- Issue: [#945](https://github.com/veripublica/epub-test-books/issues/945)
 - Other clauses: XML 1.0 `GIMatch`
 
 ## About this book
