@@ -43,12 +43,14 @@ Valid. CSS2 has no property `oeb-column-number`, but OPS adds it, and the proper
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i css-oeb-column-number.epub -u --advisory` | USAGE ADV-001; VALID | `css-oeb-column-number.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i css-oeb-column-number.epub -u --advisory` | no findings; VALID | `css-oeb-column-number.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-oeb-column-number.epub -u` | no findings; VALID | `css-oeb-column-number.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.
+Both agree with the expected result, so there is nothing to mark. They report the same messages.
 
-Every epubveri finding here is in its default output, except USAGE ADV-001, which is an `--advisory` finding. It says `oeb-column-number` is not a recognized CSS property; OPS 2.0.1 defines it.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.57.0 gave USAGE ADV-001 here, an `--advisory` finding that called `oeb-column-number` an unrecognized CSS property. 0.58.0 knows the properties and values OPS 2.0.1 adds.
 
 ## Build
 
@@ -57,3 +59,4 @@ The EPUB 2 template, with `style.css` linked from `content.xhtml`. `style.css` h
 ## History
 
 - 2026-12-09: First version.
+- 2026-12-09: Re-measured with epubveri 0.58.0, which no longer gives the advisory ADV-001.

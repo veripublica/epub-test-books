@@ -26,7 +26,7 @@ def main() -> None:
         SET, title='A stylesheet in ISO-8859-1',
         description='A linked stylesheet is encoded in ISO-8859-1 and says so with @charset. Does a validator reject it?',
         subject="EPUB 2.0.1 content documents")
-    files = epub2.package(info, content=ov.doc(epub2, '    <p>x</p>', head=[ov.LINK]), extra=[ov.css('@charset "ISO-8859-1";\np::before { content: "\u00e9"; }\n'.encode('iso-8859-1'))])
+    files = epub2.package(info, content=ov.doc(epub2, '    <p>x</p>', head=[ov.LINK]), extra=[ov.css('@charset "ISO-8859-1";\np:before { content: "\u00e9"; }\n'.encode('iso-8859-1'))])
     out = eb.write_epub(info.book_dir / "css-iso-8859-1.epub", files)
     print(out.relative_to(eb.ROOT))
 

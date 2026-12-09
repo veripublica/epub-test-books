@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section1.4.1.2/css-sibling-combinator/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, in its review of the EPUB 2 Appendix D sets ([#928](https://github.com/veripublica/epub-test-books/issues/928)–[#930](https://github.com/veripublica/epub-test-books/issues/930))
 - Issue: [#948](https://github.com/veripublica/epub-test-books/issues/948)
 - Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `q1`
@@ -47,15 +47,16 @@ Invalid. A `text/css` file must conform to CSS 2.0, and a valid CSS2 style sheet
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i css-sibling-combinator.epub -u --advisory` | no findings; VALID | `css-sibling-combinator.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i css-sibling-combinator.epub -u --advisory` | ERROR CSS-008; INVALID | `css-sibling-combinator.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-sibling-combinator.epub -u` | no findings; VALID | `css-sibling-combinator.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both accept the `~` combinator.
+epubveri agrees with the expected result. epubcheck does not: it accepts the `~` combinator.
 
-- **epubveri: missed.** No upstream issue. It has said it will report, in EPUB 2, what CSS2's grammar does not allow, once styloria offers that judgment; until then it reads the style sheet by later CSS.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.57.0 gave no finding here and called this book VALID. 0.58.0 is the first release with the fix.
 
 ## Build
 
@@ -64,3 +65,4 @@ The EPUB 2 template, with `style.css` linked from `content.xhtml`. `style.css` h
 ## History
 
 - 2026-12-09: First version.
+- 2026-12-09: Re-measured with epubveri 0.58.0, which reports the `~` combinator as CSS-008; its missed mark is gone.

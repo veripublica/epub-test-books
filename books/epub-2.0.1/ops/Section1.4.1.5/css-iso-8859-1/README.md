@@ -34,7 +34,7 @@ Invalid. A stylesheet must be UTF-8 or UTF-16.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i css-iso-8859-1.epub -u --advisory` | ERROR CSS-004; INVALID | `css-iso-8859-1.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i css-iso-8859-1.epub -u --advisory` | ERROR CSS-004; INVALID | `css-iso-8859-1.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-iso-8859-1.epub -u` | ERROR CSS-004; INVALID | `css-iso-8859-1.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.
@@ -48,3 +48,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-11-11: First version.
+- 2026-12-09: The rule is now `p:before`, CSS2's own syntax, instead of `p::before`. CSS2 has no double-colon pseudo-elements, so since EPUB 2 style sheets are held to CSS2 (#928–#930) the old rule was a second defect, which epubveri 0.58.0 reports as CSS-008. The book still asks only about the encoding.
