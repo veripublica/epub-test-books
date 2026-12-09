@@ -1,0 +1,3 @@
+ERROR OPF-030: the package's unique-identifier names 'nope', but no dc:identifier has that id [OEBPS/package.opf:2:1]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

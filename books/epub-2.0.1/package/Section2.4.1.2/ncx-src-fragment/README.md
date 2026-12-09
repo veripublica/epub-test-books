@@ -34,7 +34,7 @@ Valid. The URI resolves to a fragment of an OPS Content Document, which is what 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i ncx-src-fragment.epub -u --advisory` | no findings; VALID | `ncx-src-fragment.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i ncx-src-fragment.epub -u --advisory` | no findings; VALID | `ncx-src-fragment.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck ncx-src-fragment.epub -u` | no findings; VALID | `ncx-src-fragment.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

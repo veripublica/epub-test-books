@@ -41,7 +41,7 @@ An HTML parser does not ignore this end tag: with no `p` open it inserts an empt
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i stray-end-tag-p.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-p.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i stray-end-tag-p.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-p.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stray-end-tag-p.epub -u` | FATAL RSC-016; INVALID | `stray-end-tag-p.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

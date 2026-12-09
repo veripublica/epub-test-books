@@ -51,7 +51,7 @@ Valid. The comment stands between the class name `a` and the space before `{`, w
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.56.0 | `epubveri -i css-comment-in-selector.epub -u --advisory` | no findings; VALID | `css-comment-in-selector.epubveri-0.56.0.txt` |
+| epubveri 0.58.0 | `epubveri -i css-comment-in-selector.epub -u --advisory` | no findings; VALID | `css-comment-in-selector.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-comment-in-selector.epub -u` | ERROR CSS-008; INVALID | `css-comment-in-selector.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports the comment as an error (CSS-008).

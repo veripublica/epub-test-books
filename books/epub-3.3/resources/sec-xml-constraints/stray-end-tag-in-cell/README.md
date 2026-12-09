@@ -41,7 +41,7 @@ An HTML parser ignores this end tag: in a table cell it is handled by the rules 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i stray-end-tag-in-cell.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-in-cell.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i stray-end-tag-in-cell.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-in-cell.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stray-end-tag-in-cell.epub -u` | FATAL RSC-016; INVALID | `stray-end-tag-in-cell.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

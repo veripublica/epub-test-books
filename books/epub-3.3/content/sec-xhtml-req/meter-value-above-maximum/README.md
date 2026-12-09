@@ -42,7 +42,7 @@ Invalid. With no `max`, the maximum is 1.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i meter-value-above-maximum.epub -u --advisory` | ERROR RSC-005; INVALID | `meter-value-above-maximum.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i meter-value-above-maximum.epub -u --advisory` | ERROR RSC-005; INVALID | `meter-value-above-maximum.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck meter-value-above-maximum.epub -u` | no findings; VALID | `meter-value-above-maximum.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

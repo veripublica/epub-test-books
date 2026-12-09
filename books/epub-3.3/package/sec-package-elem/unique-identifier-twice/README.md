@@ -43,7 +43,7 @@ Invalid. An attribute may appear once in a start tag, so the package document is
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i unique-identifier-twice.epub -u --advisory` | FATAL RSC-016, ERROR OPF-001; INVALID | `unique-identifier-twice.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i unique-identifier-twice.epub -u --advisory` | FATAL RSC-016, ERROR OPF-001; INVALID | `unique-identifier-twice.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck unique-identifier-twice.epub -u` | FATAL RSC-016, ERROR OPF-001; INVALID | `unique-identifier-twice.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

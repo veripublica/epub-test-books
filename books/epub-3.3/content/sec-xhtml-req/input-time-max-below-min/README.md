@@ -42,7 +42,7 @@ Valid. Times have a periodic domain, so the range runs from 22:00 over midnight 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-time-max-below-min.epub -u --advisory` | no findings; VALID | `input-time-max-below-min.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-time-max-below-min.epub -u --advisory` | no findings; VALID | `input-time-max-below-min.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-time-max-below-min.epub -u` | no findings; VALID | `input-time-max-below-min.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

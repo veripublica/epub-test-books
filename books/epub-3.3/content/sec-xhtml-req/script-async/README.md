@@ -44,7 +44,7 @@ Valid. The table allows `async` on an external classic script, and a boolean att
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i script-async.epub -u --advisory` | no findings; VALID | `script-async.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i script-async.epub -u --advisory` | no findings; VALID | `script-async.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck script-async.epub -u` | no findings; VALID | `script-async.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -44,7 +44,7 @@ Valid. With a display size of 1 and no `multiple`, the `select` is a drop-down b
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i select-button-size-1.epub -u --advisory` | no findings; VALID | `select-button-size-1.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i select-button-size-1.epub -u --advisory` | no findings; VALID | `select-button-size-1.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-button-size-1.epub -u` | no findings; VALID | `select-button-size-1.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

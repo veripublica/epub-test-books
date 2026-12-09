@@ -45,7 +45,7 @@ EPUB 3.4 lists `source-of` among its outdated features and replaces it with `pag
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i source-of.epub -u --advisory` | USAGE OBS-001; VALID | `source-of.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i source-of.epub -u --advisory` | USAGE OBS-001; VALID | `source-of.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck source-of.epub -u` | USAGE OBS-001; VALID | `source-of.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

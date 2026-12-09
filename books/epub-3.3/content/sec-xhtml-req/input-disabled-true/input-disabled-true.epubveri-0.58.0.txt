@@ -1,0 +1,3 @@
+ERROR RSC-005: value of attribute "disabled" is invalid: "true"; it must be "disabled" or empty [OEBPS/content.xhtml:11:27]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

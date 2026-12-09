@@ -34,7 +34,7 @@ Invalid. The NCX's manifest item must have the media type `application/x-dtbncx+
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.56.0 | `epubveri -i ncx-declared-xhtml.epub -u --advisory` | ERROR OPF-050, ERROR HTM-004, ERROR RSC-005; INVALID | `ncx-declared-xhtml.epubveri-0.56.0.txt` |
+| epubveri 0.58.0 | `epubveri -i ncx-declared-xhtml.epub -u --advisory` | ERROR OPF-050, ERROR HTM-004, ERROR RSC-005; INVALID | `ncx-declared-xhtml.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck ncx-declared-xhtml.epub -u` | ERROR OPF-050, ERROR CHK-008; INVALID | `ncx-declared-xhtml.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

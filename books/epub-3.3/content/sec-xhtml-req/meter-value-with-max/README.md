@@ -40,7 +40,7 @@ Valid. 5 is between 0 and 10. This is the valid twin of `meter-value-above-maxim
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i meter-value-with-max.epub -u --advisory` | no findings; VALID | `meter-value-with-max.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i meter-value-with-max.epub -u --advisory` | no findings; VALID | `meter-value-with-max.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck meter-value-with-max.epub -u` | no findings; VALID | `meter-value-with-max.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -42,7 +42,7 @@ Invalid. `form` is not phrasing content, and a `p` holds nothing else.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i form-in-p.epub -u --advisory` | ERROR RSC-005; INVALID | `form-in-p.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i form-in-p.epub -u --advisory` | ERROR RSC-005; INVALID | `form-in-p.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck form-in-p.epub -u` | ERROR RSC-005; INVALID | `form-in-p.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

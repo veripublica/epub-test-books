@@ -39,7 +39,7 @@ Invalid. The book links to the document, so it is part of the publication, and t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-fragment-not-in-manifest.epub -u --advisory` | ERROR RSC-008, USAGE OPF-003; INVALID | `link-fragment-not-in-manifest.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-fragment-not-in-manifest.epub -u --advisory` | ERROR RSC-008, USAGE OPF-003; INVALID | `link-fragment-not-in-manifest.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-fragment-not-in-manifest.epub -u` | ERROR RSC-007, USAGE OPF-003; INVALID | `link-fragment-not-in-manifest.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

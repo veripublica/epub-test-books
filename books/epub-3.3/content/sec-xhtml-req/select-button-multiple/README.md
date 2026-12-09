@@ -44,7 +44,7 @@ Invalid. With `multiple` and no `size`, the display size is 4. The `select` is a
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i select-button-multiple.epub -u --advisory` | ERROR RSC-005; INVALID | `select-button-multiple.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i select-button-multiple.epub -u --advisory` | ERROR RSC-005; INVALID | `select-button-multiple.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-button-multiple.epub -u` | no findings; VALID | `select-button-multiple.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

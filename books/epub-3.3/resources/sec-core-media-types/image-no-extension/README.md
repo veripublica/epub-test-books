@@ -39,7 +39,7 @@ Valid. The manifest's `media-type` says what the file is, and the file is a soun
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i image-no-extension.epub -u --advisory` | WARNING PKG-022; VALID | `image-no-extension.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i image-no-extension.epub -u --advisory` | WARNING PKG-022; VALID | `image-no-extension.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck image-no-extension.epub -u` | ERROR PKG-021; INVALID | `image-no-extension.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports the sound image as corrupted (PKG-021).

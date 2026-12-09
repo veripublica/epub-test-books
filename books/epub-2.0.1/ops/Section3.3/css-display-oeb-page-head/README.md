@@ -43,7 +43,7 @@ Valid. `oeb-page-head` is not a CSS2 value of `display`, but OPS adds it, and th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i css-display-oeb-page-head.epub -u --advisory` | no findings; VALID | `css-display-oeb-page-head.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i css-display-oeb-page-head.epub -u --advisory` | no findings; VALID | `css-display-oeb-page-head.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-display-oeb-page-head.epub -u` | no findings; VALID | `css-display-oeb-page-head.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

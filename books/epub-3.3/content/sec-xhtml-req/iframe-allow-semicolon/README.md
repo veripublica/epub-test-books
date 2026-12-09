@@ -43,7 +43,7 @@ Valid. A semicolon separates the entries, and each is a feature, the second with
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i iframe-allow-semicolon.epub -u --advisory` | no findings; VALID | `iframe-allow-semicolon.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i iframe-allow-semicolon.epub -u --advisory` | no findings; VALID | `iframe-allow-semicolon.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck iframe-allow-semicolon.epub -u` | no findings; VALID | `iframe-allow-semicolon.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

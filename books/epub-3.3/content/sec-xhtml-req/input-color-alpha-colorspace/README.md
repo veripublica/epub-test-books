@@ -40,7 +40,7 @@ Valid. HTML defines both attributes for the color state, and `display-p3` is a k
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-color-alpha-colorspace.epub -u --advisory` | no findings; VALID | `input-color-alpha-colorspace.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-color-alpha-colorspace.epub -u --advisory` | no findings; VALID | `input-color-alpha-colorspace.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-color-alpha-colorspace.epub -u` | no findings; VALID | `input-color-alpha-colorspace.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -38,7 +38,7 @@ Valid. Both keywords are on the list, and their order does not matter.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i iframe-sandbox-tokens.epub -u --advisory` | no findings; VALID | `iframe-sandbox-tokens.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i iframe-sandbox-tokens.epub -u --advisory` | no findings; VALID | `iframe-sandbox-tokens.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck iframe-sandbox-tokens.epub -u` | ERROR RSC-005; INVALID | `iframe-sandbox-tokens.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

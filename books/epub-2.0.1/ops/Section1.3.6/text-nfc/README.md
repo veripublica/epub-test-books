@@ -39,7 +39,7 @@ Valid. U+00E9 is the NFC form of the letter. This is the valid twin of `text-not
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i text-nfc.epub -u --advisory` | no findings; VALID | `text-nfc.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i text-nfc.epub -u --advisory` | no findings; VALID | `text-nfc.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck text-nfc.epub -u` | no findings; VALID | `text-nfc.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -42,7 +42,7 @@ Invalid. The keywords of `hidden` are `hidden` and `until-found`, and it may be 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i hidden-true.epub -u --advisory` | ERROR RSC-005; INVALID | `hidden-true.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i hidden-true.epub -u --advisory` | ERROR RSC-005; INVALID | `hidden-true.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck hidden-true.epub -u` | ERROR RSC-005; INVALID | `hidden-true.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

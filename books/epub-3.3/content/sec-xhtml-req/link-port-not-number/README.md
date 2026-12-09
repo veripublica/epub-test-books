@@ -47,7 +47,7 @@ Invalid. What follows the colon after the host is the port, and `example.org` is
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-port-not-number.epub -u --advisory` | ERROR RSC-020; INVALID | `link-port-not-number.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-port-not-number.epub -u --advisory` | ERROR RSC-020; INVALID | `link-port-not-number.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-port-not-number.epub -u` | ERROR RSC-020; INVALID | `link-port-not-number.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

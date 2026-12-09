@@ -44,7 +44,7 @@ Invalid. With a display size of 2 the `select` is a list box, and only a drop-do
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i select-button-size-2.epub -u --advisory` | ERROR RSC-005; INVALID | `select-button-size-2.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i select-button-size-2.epub -u --advisory` | ERROR RSC-005; INVALID | `select-button-size-2.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-button-size-2.epub -u` | no findings; VALID | `select-button-size-2.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

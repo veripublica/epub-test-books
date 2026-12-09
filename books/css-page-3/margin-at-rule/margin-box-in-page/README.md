@@ -49,7 +49,7 @@ CSS result: One `@page` rule, kept, with one declaration, `margin: 1em`, and one
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.56.0 | `epubveri -i margin-box-in-page.epub -u --advisory` | no findings; VALID | `margin-box-in-page.epubveri-0.56.0.txt` |
+| epubveri 0.58.0 | `epubveri -i margin-box-in-page.epub -u --advisory` | no findings; VALID | `margin-box-in-page.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck margin-box-in-page.epub -u` | ERROR CSS-008, ERROR CSS-008, ERROR CSS-008; INVALID | `margin-box-in-page.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports the margin at-rule as errors (CSS-008).

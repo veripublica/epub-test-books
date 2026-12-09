@@ -49,7 +49,7 @@ Invalid. A host that authors write is checked with the strict form of the rules,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-host-empty-label.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-empty-label.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-host-empty-label.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-empty-label.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-empty-label.epub -u` | ERROR RSC-020; INVALID | `link-host-empty-label.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

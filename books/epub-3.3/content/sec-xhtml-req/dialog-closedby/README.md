@@ -38,7 +38,7 @@ Valid. `any` is a keyword of `closedby`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i dialog-closedby.epub -u --advisory` | no findings; VALID | `dialog-closedby.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i dialog-closedby.epub -u --advisory` | no findings; VALID | `dialog-closedby.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck dialog-closedby.epub -u` | no findings; VALID | `dialog-closedby.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

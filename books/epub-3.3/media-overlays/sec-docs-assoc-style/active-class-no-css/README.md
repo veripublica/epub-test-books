@@ -43,7 +43,7 @@ Whether the lowercase "must" is meant is asked in [w3c/epub-specs#3125](https://
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i active-class-no-css.epub -u --advisory` | USAGE ADV-026; VALID | `active-class-no-css.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i active-class-no-css.epub -u --advisory` | USAGE ADV-026; VALID | `active-class-no-css.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck active-class-no-css.epub -u` | ERROR CSS-030; INVALID | `active-class-no-css.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: it reports the content document with no CSS at usage level (USAGE ADV-026), which does not change the verdict. epubcheck does not: it reports the content document with no CSS as an error (CSS-030).

@@ -40,7 +40,7 @@ Invalid. Names that start with `_` are reserved, and `_new` is not one of the fo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i a-target-new.epub -u --advisory` | ERROR RSC-005; INVALID | `a-target-new.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i a-target-new.epub -u --advisory` | ERROR RSC-005; INVALID | `a-target-new.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck a-target-new.epub -u` | ERROR RSC-005; INVALID | `a-target-new.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

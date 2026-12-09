@@ -41,7 +41,7 @@ Valid. `font/truetype` is not one of the font core media types (`font/ttf` and `
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.56.0 | `epubveri -i data-url-font-face.epub -u --advisory` | INFO CSS-007, USAGE CSS-028; VALID | `data-url-font-face.epubveri-0.56.0.txt` |
+| epubveri 0.58.0 | `epubveri -i data-url-font-face.epub -u --advisory` | INFO CSS-007, USAGE CSS-028; VALID | `data-url-font-face.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck data-url-font-face.epub -u` | USAGE CSS-028, INFO CSS-007, USAGE CSS-028; VALID | `data-url-font-face.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

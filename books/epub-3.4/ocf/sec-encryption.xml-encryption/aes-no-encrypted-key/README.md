@@ -41,7 +41,7 @@ EPUB 3.3 asks for "EncryptedKey [1 or more]", and the Working Group answered tha
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i aes-no-encrypted-key.epub -u --advisory` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i aes-no-encrypted-key.epub -u --advisory` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck aes-no-encrypted-key.epub -u` | INFO RSC-004; VALID | `aes-no-encrypted-key.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

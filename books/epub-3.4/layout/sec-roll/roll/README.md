@@ -44,7 +44,7 @@ In EPUB 3.3 `roll` is not one of the values of `rendition:layout`, so the same b
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i roll.epub -u --advisory` | no findings; VALID | `roll.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i roll.epub -u --advisory` | no findings; VALID | `roll.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck roll.epub -u` | no findings; VALID | `roll.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

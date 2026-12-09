@@ -38,7 +38,7 @@ Invalid. 8 is not smaller than or equal to 4.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-minlength-above-maxlength.epub -u --advisory` | ERROR RSC-005; INVALID | `input-minlength-above-maxlength.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-minlength-above-maxlength.epub -u --advisory` | ERROR RSC-005; INVALID | `input-minlength-above-maxlength.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-minlength-above-maxlength.epub -u` | no findings; VALID | `input-minlength-above-maxlength.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

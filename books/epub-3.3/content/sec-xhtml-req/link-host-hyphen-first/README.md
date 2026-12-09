@@ -53,7 +53,7 @@ Invalid. A host that authors write is checked with the strict form of the rules,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-host-hyphen-first.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-hyphen-first.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-host-hyphen-first.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-hyphen-first.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-hyphen-first.epub -u` | no findings; VALID | `link-host-hyphen-first.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

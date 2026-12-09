@@ -42,7 +42,7 @@ Valid. A valid week string is a year, a hyphen, `W` and two digits, and 2026 has
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-week-value.epub -u --advisory` | no findings; VALID | `input-week-value.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-week-value.epub -u --advisory` | no findings; VALID | `input-week-value.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-week-value.epub -u` | ERROR RSC-005; INVALID | `input-week-value.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

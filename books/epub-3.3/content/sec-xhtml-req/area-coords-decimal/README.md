@@ -40,7 +40,7 @@ Invalid. A rectangle has four integers, and 5.5 is not one. The general sentence
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i area-coords-decimal.epub -u --advisory` | ERROR RSC-005; INVALID | `area-coords-decimal.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i area-coords-decimal.epub -u --advisory` | ERROR RSC-005; INVALID | `area-coords-decimal.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck area-coords-decimal.epub -u` | ERROR RSC-005; INVALID | `area-coords-decimal.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

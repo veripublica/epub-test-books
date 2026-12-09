@@ -47,7 +47,7 @@ Invalid. `applet` belongs to the Applet module, which is not among the XHTML mod
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i applet-element.epub -u --advisory` | ERROR RSC-005; INVALID | `applet-element.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i applet-element.epub -u --advisory` | ERROR RSC-005; INVALID | `applet-element.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck applet-element.epub -u` | no findings; VALID | `applet-element.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

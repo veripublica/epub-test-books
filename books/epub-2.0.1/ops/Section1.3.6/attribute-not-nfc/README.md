@@ -39,7 +39,7 @@ Invalid. “Required” is the specification's key word for MUST, and the text o
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i attribute-not-nfc.epub -u --advisory` | ERROR SPEC-009; INVALID | `attribute-not-nfc.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i attribute-not-nfc.epub -u --advisory` | ERROR SPEC-009; INVALID | `attribute-not-nfc.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck attribute-not-nfc.epub -u` | no findings; VALID | `attribute-not-nfc.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

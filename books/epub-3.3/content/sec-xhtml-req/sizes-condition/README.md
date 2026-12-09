@@ -40,7 +40,7 @@ Valid. The last size has no condition. This is the valid twin of `sizes-no-defau
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i sizes-condition.epub -u --advisory` | no findings; VALID | `sizes-condition.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i sizes-condition.epub -u --advisory` | no findings; VALID | `sizes-condition.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck sizes-condition.epub -u` | no findings; VALID | `sizes-condition.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

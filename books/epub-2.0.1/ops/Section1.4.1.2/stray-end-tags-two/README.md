@@ -43,7 +43,7 @@ A second end tag, `</section>`, also closes nothing. A verifier that stops at th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i stray-end-tags-two.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tags-two.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i stray-end-tags-two.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tags-two.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stray-end-tags-two.epub -u` | FATAL RSC-016; INVALID | `stray-end-tags-two.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

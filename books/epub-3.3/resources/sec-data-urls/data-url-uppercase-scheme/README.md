@@ -43,7 +43,7 @@ Valid. A scheme may be written in capitals, and the URL parser lowercases it, so
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.56.0 | `epubveri -i data-url-uppercase-scheme.epub -u --advisory` | no findings; VALID | `data-url-uppercase-scheme.epubveri-0.56.0.txt` |
+| epubveri 0.58.0 | `epubveri -i data-url-uppercase-scheme.epub -u --advisory` | no findings; VALID | `data-url-uppercase-scheme.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck data-url-uppercase-scheme.epub -u` | no findings; VALID | `data-url-uppercase-scheme.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

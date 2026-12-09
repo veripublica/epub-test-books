@@ -34,7 +34,7 @@ Invalid. A URL that has only a query is resolved to the document it stands in, s
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i item-href-query-only.epub -u --advisory` | ERROR OPF-099, ERROR RSC-033, USAGE ADV-010; INVALID | `item-href-query-only.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i item-href-query-only.epub -u --advisory` | ERROR OPF-099, ERROR RSC-033, USAGE ADV-010; INVALID | `item-href-query-only.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-query-only.epub -u` | ERROR RSC-033, ERROR OPF-099; INVALID | `item-href-query-only.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

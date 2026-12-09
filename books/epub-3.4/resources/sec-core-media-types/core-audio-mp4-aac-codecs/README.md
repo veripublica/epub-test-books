@@ -38,7 +38,7 @@ EPUB 3.3 lists only `audio/mp4` for this row.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i core-audio-mp4-aac-codecs.epub -u --advisory` | no findings; VALID | `core-audio-mp4-aac-codecs.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i core-audio-mp4-aac-codecs.epub -u --advisory` | no findings; VALID | `core-audio-mp4-aac-codecs.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck core-audio-mp4-aac-codecs.epub -u` | no findings; VALID | `core-audio-mp4-aac-codecs.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

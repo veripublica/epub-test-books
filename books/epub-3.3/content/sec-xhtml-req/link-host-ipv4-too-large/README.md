@@ -45,7 +45,7 @@ Invalid. The last part of the host is a number, so the host is not a domain. It 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-host-ipv4-too-large.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-ipv4-too-large.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-host-ipv4-too-large.epub -u --advisory` | ERROR RSC-020; INVALID | `link-host-ipv4-too-large.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-host-ipv4-too-large.epub -u` | no findings; VALID | `link-host-ipv4-too-large.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -43,7 +43,7 @@ In XML every start tag needs an end tag or the empty-element form, even for an e
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i void-element-unclosed.epub -u --advisory` | FATAL RSC-016, ERROR RSC-005; INVALID | `void-element-unclosed.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i void-element-unclosed.epub -u --advisory` | FATAL RSC-016, ERROR RSC-005; INVALID | `void-element-unclosed.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck void-element-unclosed.epub -u` | ERROR RSC-005, FATAL RSC-016; INVALID | `void-element-unclosed.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages. Both also report RSC-005: before the fatal error, the text `b` is read as content of `br`, which may have none.

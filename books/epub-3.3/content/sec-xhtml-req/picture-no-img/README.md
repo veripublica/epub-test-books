@@ -38,7 +38,7 @@ Invalid. One `img` is required. The `source` elements only offer it other files.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i picture-no-img.epub -u --advisory` | ERROR RSC-005; INVALID | `picture-no-img.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i picture-no-img.epub -u --advisory` | ERROR RSC-005; INVALID | `picture-no-img.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck picture-no-img.epub -u` | ERROR RSC-005; INVALID | `picture-no-img.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

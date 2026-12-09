@@ -42,7 +42,7 @@ Valid. The value is exactly `shortcut icon`, and it holds the `icon` keyword, so
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-shortcut-icon.epub -u --advisory` | USAGE OPF-097; VALID | `link-shortcut-icon.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-shortcut-icon.epub -u --advisory` | USAGE OPF-097; VALID | `link-shortcut-icon.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-shortcut-icon.epub -u` | ERROR RSC-005, USAGE OPF-097; INVALID | `link-shortcut-icon.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

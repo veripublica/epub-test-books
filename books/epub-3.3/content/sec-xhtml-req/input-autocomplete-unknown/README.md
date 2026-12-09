@@ -38,7 +38,7 @@ Invalid. `foo` is neither `on` nor `off`, and no autofill field has that name.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-autocomplete-unknown.epub -u --advisory` | ERROR RSC-005; INVALID | `input-autocomplete-unknown.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-autocomplete-unknown.epub -u --advisory` | ERROR RSC-005; INVALID | `input-autocomplete-unknown.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-autocomplete-unknown.epub -u` | no findings; VALID | `input-autocomplete-unknown.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

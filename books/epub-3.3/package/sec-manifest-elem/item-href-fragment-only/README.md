@@ -39,7 +39,7 @@ Invalid. A URL that has only a fragment names the document it stands in, so this
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i item-href-fragment-only.epub -u --advisory` | ERROR OPF-091, ERROR OPF-099; INVALID | `item-href-fragment-only.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i item-href-fragment-only.epub -u --advisory` | ERROR OPF-091, ERROR OPF-099; INVALID | `item-href-fragment-only.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-fragment-only.epub -u` | ERROR OPF-091, USAGE OPF-097; INVALID | `item-href-fragment-only.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.

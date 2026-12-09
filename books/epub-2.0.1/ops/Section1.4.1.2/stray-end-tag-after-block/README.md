@@ -43,7 +43,7 @@ An HTML parser ignores this end tag ([HTML Standard, "in body"](https://html.spe
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i stray-end-tag-after-block.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-after-block.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i stray-end-tag-after-block.epub -u --advisory` | FATAL RSC-016; INVALID | `stray-end-tag-after-block.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stray-end-tag-after-block.epub -u` | FATAL RSC-016; INVALID | `stray-end-tag-after-block.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

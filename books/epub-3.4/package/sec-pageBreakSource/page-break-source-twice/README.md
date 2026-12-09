@@ -37,7 +37,7 @@ The upper limit did not change in [w3c/epub-specs#3128](https://github.com/w3c/e
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i page-break-source-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `page-break-source-twice.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i page-break-source-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `page-break-source-twice.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck page-break-source-twice.epub -u` | no findings; VALID | `page-break-source-twice.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it accepts two `pageBreakSource` metas.

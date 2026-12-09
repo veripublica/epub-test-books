@@ -42,7 +42,7 @@ Invalid. A valid non-negative integer has digits only, so `1.5` is none.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i select-size-decimal.epub -u --advisory` | ERROR RSC-005; INVALID | `select-size-decimal.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i select-size-decimal.epub -u --advisory` | ERROR RSC-005; INVALID | `select-size-decimal.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck select-size-decimal.epub -u` | ERROR RSC-005; INVALID | `select-size-decimal.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -1,0 +1,3 @@
+ERROR RSC-005: the "headers" attribute refers to "zz", which is not the id of any element in this document [OEBPS/content.xhtml:11:48]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

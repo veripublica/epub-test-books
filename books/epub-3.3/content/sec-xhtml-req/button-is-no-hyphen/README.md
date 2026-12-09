@@ -40,7 +40,7 @@ Invalid. A valid custom element name contains a hyphen, and `x` has none.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i button-is-no-hyphen.epub -u --advisory` | ERROR RSC-005; INVALID | `button-is-no-hyphen.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i button-is-no-hyphen.epub -u --advisory` | ERROR RSC-005; INVALID | `button-is-no-hyphen.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck button-is-no-hyphen.epub -u` | no findings; VALID | `button-is-no-hyphen.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -42,7 +42,7 @@ Valid. A valid duration string may be a list of components, each a number and a 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i time-duration-components.epub -u --advisory` | no findings; VALID | `time-duration-components.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i time-duration-components.epub -u --advisory` | no findings; VALID | `time-duration-components.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck time-duration-components.epub -u` | ERROR RSC-005; INVALID | `time-duration-components.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

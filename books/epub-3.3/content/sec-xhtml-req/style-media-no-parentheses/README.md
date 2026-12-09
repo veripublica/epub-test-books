@@ -47,7 +47,7 @@ Invalid. A media feature stands in parentheses. Without them this is neither a m
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i style-media-no-parentheses.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-no-parentheses.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i style-media-no-parentheses.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-no-parentheses.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-no-parentheses.epub -u` | no findings; VALID | `style-media-no-parentheses.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

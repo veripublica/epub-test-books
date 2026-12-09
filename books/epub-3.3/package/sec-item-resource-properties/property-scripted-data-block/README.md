@@ -45,7 +45,7 @@ A property may be set only where the resource matches its definition. The questi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i property-scripted-data-block.epub -u --advisory` | ERROR OPF-015; INVALID | `property-scripted-data-block.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i property-scripted-data-block.epub -u --advisory` | ERROR OPF-015; INVALID | `property-scripted-data-block.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck property-scripted-data-block.epub -u` | ERROR OPF-015; INVALID | `property-scripted-data-block.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

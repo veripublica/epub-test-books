@@ -43,7 +43,7 @@ Invalid. `[` and `]` are not URL code points. They have to be written as `%5B` a
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i link-path-brackets.epub -u --advisory` | ERROR RSC-020, ERROR RSC-005; INVALID | `link-path-brackets.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i link-path-brackets.epub -u --advisory` | ERROR RSC-020, ERROR RSC-005; INVALID | `link-path-brackets.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-path-brackets.epub -u` | ERROR RSC-020, ERROR RSC-005; INVALID | `link-path-brackets.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

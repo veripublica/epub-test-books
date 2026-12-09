@@ -1,5 +1,5 @@
 {
- "version": "0.55.0",
+ "version": "0.58.0",
  "rules": {
   "books/css-animations-1/keyframes/direction-in-keyframe/direction-in-keyframe.epub": [
    "css.property.direction_or_bidi"
@@ -374,11 +374,36 @@
   "books/epub-2.0.1/ops/Section1.4.1.2/not-well-formed/not-well-formed.epub": [
    "content.malformed_xml"
   ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tag-after-block/stray-end-tag-after-block.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tag-after-self-closed-div/stray-end-tag-after-self-closed-div.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tag-formatting/stray-end-tag-formatting.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tag-in-cell/stray-end-tag-in-cell.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tag-p/stray-end-tag-p.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/stray-end-tags-two/stray-end-tags-two.epub": [
+   "content.malformed_xml"
+  ],
   "books/epub-2.0.1/ops/Section1.4.1.2/target-attribute/target-attribute.epub": [
+   "opf.content_document.schema_violation"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/void-element-unclosed/void-element-unclosed.epub": [
+   "content.malformed_xml",
    "opf.content_document.schema_violation"
   ],
   "books/epub-2.0.1/ops/Section1.4.1.2/xml-1-1/xml-1-1.epub": [
    "htm.xml_declaration.version_1_1"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/xml-declaration-after-whitespace/xml-declaration-after-whitespace.epub": [
+   "content.malformed_xml"
   ],
   "books/epub-2.0.1/ops/Section1.4.1.2/xmlns-twice/xmlns-twice.epub": [
    "content.malformed_xml"
@@ -410,6 +435,9 @@
   ],
   "books/epub-2.0.1/ops/Section2.3.7/script-no-type/script-no-type.epub": [
    "opf.content_document.schema_violation"
+  ],
+  "books/epub-2.0.1/ops/Section2.3.8/style-element-property-not-css2/style-element-property-not-css2.epub": [
+   "css.css2.property.later"
   ],
   "books/epub-2.0.1/ops/Section2.3.8/style-no-type/style-no-type.epub": [
    "opf.content_document.schema_violation"
@@ -472,6 +500,27 @@
   "books/epub-2.0.1/package/Section1.4.1.1/unique-identifier-twice/unique-identifier-twice.epub": [
    "opf.package.malformed_xml",
    "opf.package.version_unreadable"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-at-keyframes/css-at-keyframes.epub": [
+   "css.css2.at_rule"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-at-namespace/css-at-namespace.epub": [
+   "css.css2.namespace"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-at-supports/css-at-supports.epub": [
+   "css.css2.at_rule"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-declaration-no-value/css-declaration-no-value.epub": [
+   "css.declaration.missing_value"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-important-no-value/css-important-no-value.epub": [
+   "css.declaration.missing_value"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-property-not-css2/css-property-not-css2.epub": [
+   "css.css2.property.later"
+  ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-sibling-combinator/css-sibling-combinator.epub": [
+   "css.css2.selector"
   ],
   "books/epub-2.0.1/package/Section1.4.1.2/css-unclosed-comment/css-unclosed-comment.epub": [
    "css.stylesheet.unterminated_comment"
@@ -601,6 +650,11 @@
   ],
   "books/epub-2.0.1/package/Section2.4/spine-twice/spine-twice.epub": [
    "opf.package.schema_violation"
+  ],
+  "books/epub-2.0.1/package/Section2.4.1.2/ncx-declared-xhtml/ncx-declared-xhtml.epub": [
+   "opf.spine.toc_media_type_not_ncx",
+   "htm.doctype.epub2_unrecognized_public_id",
+   "opf.content_document.schema_violation"
   ],
   "books/epub-2.0.1/package/Section2.4.1.2/ncx-missing/ncx-missing.epub": [
    "opf.spine.missing_toc_epub2"
@@ -1998,6 +2052,10 @@
    "opf.content_document.hyperlink_data_url",
    "opf.content_document.hyperlink_target_not_in_spine"
   ],
+  "books/epub-3.3/resources/sec-data-urls/data-url-font-face/data-url-font-face.epub": [
+   "css.font_face.non_core_media_type",
+   "css.font_face.declared"
+  ],
   "books/epub-3.3/resources/sec-data-urls/data-url-img-foreign/data-url-img-foreign.epub": [
    "foreign.single.no_fallback"
   ],
@@ -2079,6 +2137,31 @@
   ],
   "books/epub-3.3/resources/sec-xml-constraints/entity-nbsp/entity-nbsp.epub": [
    "htm.entity.undeclared"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-after-block/stray-end-tag-after-block.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-after-self-closed-div/stray-end-tag-after-self-closed-div.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-formatting/stray-end-tag-formatting.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-in-cell/stray-end-tag-in-cell.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-p/stray-end-tag-p.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/stray-end-tags-two/stray-end-tags-two.epub": [
+   "content.malformed_xml"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/void-element-unclosed/void-element-unclosed.epub": [
+   "content.malformed_xml",
+   "opf.content_document.schema_violation"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/xml-declaration-after-whitespace/xml-declaration-after-whitespace.epub": [
+   "content.malformed_xml"
   ],
   "books/epub-3.3/resources/sec-xml-constraints/xml-doctype-system-only/xml-doctype-system-only.epub": [
    "htm.doctype.epub3_system_id"

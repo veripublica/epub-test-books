@@ -42,7 +42,7 @@ Invalid. The keywords of `method` are `get`, `post` and `dialog`. `put` is none 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i form-method-put.epub -u --advisory` | ERROR RSC-005; INVALID | `form-method-put.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i form-method-put.epub -u --advisory` | ERROR RSC-005; INVALID | `form-method-put.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck form-method-put.epub -u` | ERROR RSC-005; INVALID | `form-method-put.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

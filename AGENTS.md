@@ -6,7 +6,7 @@ kept true at every release. The rules for adding a set are in
 
 ## Status
 
-Latest release: v0.12.0 (2026-12-04). It holds the two templates and 912
+Latest release: v0.13.0 (2026-12-09). It holds the two templates and 946
 sets under `books/epub-3.3/<area>/<anchor>/<set>/`,
 `books/epub-3.4/<area>/<anchor>/<set>/`,
 `books/epub-2.0.1/<area>/<anchor>/<set>/` and `books/<css-spec>/<anchor>/<set>/`:
@@ -180,7 +180,7 @@ are hidden by both.
 Read them in place; do not copy them into your repository.
 
 - **In CI:** check out a release tag (`repository: veripublica/epub-test-books`,
-  `ref: v0.12.0`). Pin a tag, never `main`: a new set changes what your tests
+  `ref: v0.13.0`). Pin a tag, never `main`: a new set changes what your tests
   see.
 - **Locally:** one clone, read-only. Write your tool's outputs into your own
   project.
@@ -202,9 +202,12 @@ and its notes say so. Every changed expected result is listed in the release
 notes with its issue.
 
 The release steps are in CONTRIBUTING §7: regenerate the index for the tag,
-pass `release.py check <tag> --full`, tag, then publish every book as
-`<spec>--<anchor>--<set>--<valid|invalid>.epub` plus
-`epub-test-books-<tag>.zip`. CI
+pass `release.py check <tag> --full`, tag, then publish two assets with the
+same files: `epub-test-books-<tag>.zip` and `epub-test-books-<tag>.tar.gz`.
+Each holds one folder with every book, named
+`<spec>--<anchor>--<set>--<valid|invalid>.epub`, the index and the licence
+files. Both are reproducible. Single books are not release assets (since
+v0.13.0): `INDEX.md` links each book at the tag. CI
 (`.github/workflows/check.yml`) runs `lint` on every pull request and push,
 and on a tag also checks that the index was made for that tag.
 
@@ -219,6 +222,7 @@ links in its Clause section.
 
 The fields meant for programs:
 
+- `asset`: the book's file name inside the release archives.
 - `epub`: the EPUB version whose rules give the expected result, `2.0.1`,
   `3.3` or `3.4` (the tree for `books/epub-*/`, the package document for the
   CSS trees and the templates). A checker that does not implement EPUB 3.4

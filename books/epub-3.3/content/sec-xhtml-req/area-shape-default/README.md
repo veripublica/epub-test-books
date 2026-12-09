@@ -38,7 +38,7 @@ Valid. The default shape is the whole image, and it must not have `coords`. This
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i area-shape-default.epub -u --advisory` | no findings; VALID | `area-shape-default.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i area-shape-default.epub -u --advisory` | no findings; VALID | `area-shape-default.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck area-shape-default.epub -u` | no findings; VALID | `area-shape-default.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

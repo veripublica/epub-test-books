@@ -34,7 +34,7 @@ Invalid. In a URL, `#` starts the fragment, so this `href` names the file `extra
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i item-href-number-sign.epub -u --advisory` | ERROR RSC-001, USAGE OPF-003; INVALID | `item-href-number-sign.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i item-href-number-sign.epub -u --advisory` | ERROR RSC-001, USAGE OPF-003; INVALID | `item-href-number-sign.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-number-sign.epub -u` | ERROR RSC-001, USAGE OPF-003; INVALID | `item-href-number-sign.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

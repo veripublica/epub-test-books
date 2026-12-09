@@ -40,7 +40,7 @@ The grammar is the same in EPUB 3.4 (C.2), so this set has no EPUB 3.4 twin.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i viewport-empty-name.epub -u --advisory` | ERROR HTM-047; INVALID | `viewport-empty-name.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i viewport-empty-name.epub -u --advisory` | ERROR HTM-047; INVALID | `viewport-empty-name.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck viewport-empty-name.epub -u` | ERROR HTM-047; INVALID | `viewport-empty-name.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

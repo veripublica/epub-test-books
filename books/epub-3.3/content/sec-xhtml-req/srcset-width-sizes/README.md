@@ -42,7 +42,7 @@ Valid. `sizes` is there, and the image is 8 pixels wide. This is the valid twin 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i srcset-width-sizes.epub -u --advisory` | no findings; VALID | `srcset-width-sizes.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i srcset-width-sizes.epub -u --advisory` | no findings; VALID | `srcset-width-sizes.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-width-sizes.epub -u` | no findings; VALID | `srcset-width-sizes.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

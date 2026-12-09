@@ -42,7 +42,7 @@ Valid. `label` is required only when there is no `legend`. This is the valid twi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i optgroup-legend.epub -u --advisory` | no findings; VALID | `optgroup-legend.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i optgroup-legend.epub -u --advisory` | no findings; VALID | `optgroup-legend.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck optgroup-legend.epub -u` | no findings; VALID | `optgroup-legend.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

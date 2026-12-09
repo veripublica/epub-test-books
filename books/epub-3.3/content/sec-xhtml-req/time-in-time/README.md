@@ -38,7 +38,7 @@ Valid. With `datetime`, the content model is phrasing content, and `time` is phr
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i time-in-time.epub -u --advisory` | no findings; VALID | `time-in-time.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i time-in-time.epub -u --advisory` | no findings; VALID | `time-in-time.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck time-in-time.epub -u` | no findings; VALID | `time-in-time.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

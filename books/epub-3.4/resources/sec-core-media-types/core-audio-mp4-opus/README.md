@@ -38,7 +38,7 @@ In EPUB 3.3 the only MP4 audio row is AAC LC, so Opus in MP4 is a foreign resour
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i core-audio-mp4-opus.epub -u --advisory` | no findings; VALID | `core-audio-mp4-opus.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i core-audio-mp4-opus.epub -u --advisory` | no findings; VALID | `core-audio-mp4-opus.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck core-audio-mp4-opus.epub -u` | no findings; VALID | `core-audio-mp4-opus.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

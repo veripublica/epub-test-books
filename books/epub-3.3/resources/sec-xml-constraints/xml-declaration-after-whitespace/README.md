@@ -45,7 +45,7 @@ Deleting the line break is the repair, and it changes nothing a reader shows.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i xml-declaration-after-whitespace.epub -u --advisory` | FATAL RSC-016; INVALID | `xml-declaration-after-whitespace.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i xml-declaration-after-whitespace.epub -u --advisory` | FATAL RSC-016; INVALID | `xml-declaration-after-whitespace.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck xml-declaration-after-whitespace.epub -u` | FATAL RSC-016; INVALID | `xml-declaration-after-whitespace.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

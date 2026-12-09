@@ -47,7 +47,7 @@ Valid. `print` is a media type and `(min-width: 30em)` a condition, so both entr
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i style-media-query.epub -u --advisory` | no findings; VALID | `style-media-query.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i style-media-query.epub -u --advisory` | no findings; VALID | `style-media-query.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-query.epub -u` | no findings; VALID | `style-media-query.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

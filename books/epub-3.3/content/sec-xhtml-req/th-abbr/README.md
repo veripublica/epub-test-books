@@ -38,7 +38,7 @@ Valid. HTML defines `abbr` on `th`. Only `abbr` on `td` is obsolete.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i th-abbr.epub -u --advisory` | no findings; VALID | `th-abbr.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i th-abbr.epub -u --advisory` | no findings; VALID | `th-abbr.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck th-abbr.epub -u` | ERROR RSC-005; INVALID | `th-abbr.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports ERROR RSC-005.

@@ -39,7 +39,7 @@ Valid. OPS supports the style attribute and holds it to CSS2's syntax, which `co
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.57.0 | `epubveri -i style-attribute-property-not-css2.epub -u --advisory` | no findings; VALID | `style-attribute-property-not-css2.epubveri-0.57.0.txt` |
+| epubveri 0.58.0 | `epubveri -i style-attribute-property-not-css2.epub -u --advisory` | no findings; VALID | `style-attribute-property-not-css2.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-attribute-property-not-css2.epub -u` | no findings; VALID | `style-attribute-property-not-css2.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

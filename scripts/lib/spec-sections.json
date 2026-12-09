@@ -161,11 +161,11 @@
  },
  "https://html.spec.whatwg.org/multipage/images.html#sizes-attributes": {
   "section": "4.8.4.2.2",
-  "title": "Sizes attributes"
+  "title": "sizes attributes"
  },
  "https://html.spec.whatwg.org/multipage/images.html#srcset-attributes": {
   "section": "4.8.4.2.1",
-  "title": "Srcset attributes"
+  "title": "srcset attributes"
  },
  "https://html.spec.whatwg.org/multipage/input.html#button-state-%28type=button%29": {
   "section": "4.10.5.1.21",
@@ -499,6 +499,14 @@
   "section": "2.6.3.1.3",
   "title": "default Element"
  },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section3.0": {
+  "section": "3.0",
+  "title": "OPS Style Sheets"
+ },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section3.3": {
+  "section": "3.3",
+  "title": "Properties"
+ },
  "https://idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-epub-case": {
   "section": "2.1.3.3.2.2",
   "title": "The epub:case Element"
@@ -519,6 +527,10 @@
   "section": "3.3",
   "title": "IDNA"
  },
+ "https://url.spec.whatwg.org/#scheme-start-state": {
+  "section": "4.4",
+  "title": "URL parsing"
+ },
  "https://url.spec.whatwg.org/#url-writing": {
   "section": "4.3",
   "title": "URL writing"
@@ -531,17 +543,37 @@
   "section": "4.1",
   "title": "Validity Criteria"
  },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/cascade.html#important-rules": {
+  "section": "6.4.2",
+  "title": "!important rules"
+ },
  "https://www.w3.org/TR/1998/REC-CSS2-19980512/conform.html#valid-style-sheet": {
   "section": "3.1",
   "title": "Definitions"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/grammar.html#q1": {
+  "section": "D.1",
+  "title": "Grammar"
  },
  "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#comments": {
   "section": "4.1.9",
   "title": "Comments"
  },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#declaration": {
+  "section": "4.1.8",
+  "title": "Declarations and properties"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#parsing-errors": {
+  "section": "4.2",
+  "title": "Rules for handling parsing errors"
+ },
  "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#strings": {
   "section": "4.3.10",
   "title": "Strings"
+ },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#tokenization": {
+  "section": "4.1.1",
+  "title": "Tokenization"
  },
  "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#value-def-uri": {
   "section": "4.3.4",
@@ -634,6 +666,10 @@
  "https://www.w3.org/TR/css-page-3/#at-page-rule": {
   "section": "4.1",
   "title": "The @page Rule"
+ },
+ "https://www.w3.org/TR/css-page-3/#margin-at-rules": {
+  "section": "5.1",
+  "title": "At-rules for page-margin boxes"
  },
  "https://www.w3.org/TR/css-page-3/#margin-property-list": {
   "section": "A",
@@ -1331,6 +1367,10 @@
   "section": "A",
   "title": "Changes from XHTML 1.0 Strict"
  },
+ "https://www.w3.org/TR/xml/#GIMatch": {
+  "section": "3",
+  "title": "Logical Structures"
+ },
  "https://www.w3.org/TR/xml/#attdecls": {
   "section": "3.3",
   "title": "Attribute-List Declarations"
@@ -1358,6 +1398,14 @@
  "https://www.w3.org/TR/xml/#sec-external-ent": {
   "section": "4.2.2",
   "title": "External Entities"
+ },
+ "https://www.w3.org/TR/xml/#sec-pi": {
+  "section": "2.6",
+  "title": "Processing Instructions"
+ },
+ "https://www.w3.org/TR/xml/#sec-prolog-dtd": {
+  "section": "2.8",
+  "title": "Prolog and Document Type Declaration"
  },
  "https://www.w3.org/TR/xml/#uniqattspec": {
   "section": "3.1",

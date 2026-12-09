@@ -154,10 +154,12 @@ Every release, in this order:
    index was made for another release or does not match the books, if a
    rebuild changes a book's bytes, or if a verifier output is not current.
 4. The tag goes on that commit. CI checks the index against the tag again.
-5. The GitHub release carries every book as its own file, named
+5. The GitHub release carries two archives with the same files,
+   `epub-test-books-vX.Y.Z.zip` and `epub-test-books-vX.Y.Z.tar.gz`
+   (`python3 scripts/release.py bundle`). Each holds every book, named
    `<spec>--<anchor>--<set>--<valid|invalid>.epub` (the expected verdict
-   last), and all of them in one
-   `epub-test-books-vX.Y.Z.zip` (`python3 scripts/release.py bundle`).
+   last), with the index and the licence files. Single books are not
+   release assets; `books/INDEX.md` links each one at the tag.
 
 A release whose index was made for another release does not ship.
 

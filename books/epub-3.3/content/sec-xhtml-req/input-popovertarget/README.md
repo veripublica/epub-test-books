@@ -38,7 +38,7 @@ Valid. An `input` of type `button` is a button, and `popovertarget` names an ele
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.55.0 | `epubveri -i input-popovertarget.epub -u --advisory` | no findings; VALID | `input-popovertarget.epubveri-0.55.0.txt` |
+| epubveri 0.58.0 | `epubveri -i input-popovertarget.epub -u --advisory` | no findings; VALID | `input-popovertarget.epubveri-0.58.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-popovertarget.epub -u` | no findings; VALID | `input-popovertarget.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.
