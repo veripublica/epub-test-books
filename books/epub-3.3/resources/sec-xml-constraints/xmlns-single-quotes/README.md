@@ -6,7 +6,7 @@
 - Expected: valid
 - Marks: none
 - Asked for by: epublift, after the upgrade bugs in [ePubLift/epublift#81](https://github.com/ePubLift/epublift/issues/81) (note of 2026-12-18)
-- Issue: pending
+- Issue: [#956](https://github.com/veripublica/epub-test-books/issues/956)
 - Other clauses: XML 1.0 `sec-starttags`; Namespaces in XML 1.0 `ns-decl`
 
 ## About this book

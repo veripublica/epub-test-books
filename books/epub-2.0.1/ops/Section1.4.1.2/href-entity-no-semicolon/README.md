@@ -6,7 +6,7 @@
 - Expected: invalid
 - Marks: none
 - Asked for by: epublift, after the upgrade bugs in [ePubLift/epublift#81](https://github.com/ePubLift/epublift/issues/81) (note of 2026-12-18)
-- Issue: pending
+- Issue: [#955](https://github.com/veripublica/epub-test-books/issues/955)
 - Other clauses: XML 1.0 `syntax`, `NT-EntityRef`
 
 ## About this book
