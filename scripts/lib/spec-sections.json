@@ -1367,9 +1367,25 @@
   "section": "A",
   "title": "Changes from XHTML 1.0 Strict"
  },
+ "https://www.w3.org/TR/xml-names/#ns-decl": {
+  "section": "3",
+  "title": "Declaring Namespaces"
+ },
  "https://www.w3.org/TR/xml/#GIMatch": {
   "section": "3",
   "title": "Logical Structures"
+ },
+ "https://www.w3.org/TR/xml/#NT-Attribute": {
+  "section": "3.1",
+  "title": "Start-Tags, End-Tags, and Empty-Element Tags"
+ },
+ "https://www.w3.org/TR/xml/#NT-EntityRef": {
+  "section": "4.1",
+  "title": "Character and Entity References"
+ },
+ "https://www.w3.org/TR/xml/#NT-Eq": {
+  "section": "2.8",
+  "title": "Prolog and Document Type Declaration"
  },
  "https://www.w3.org/TR/xml/#attdecls": {
   "section": "3.3",
@@ -1406,6 +1422,14 @@
  "https://www.w3.org/TR/xml/#sec-prolog-dtd": {
   "section": "2.8",
   "title": "Prolog and Document Type Declaration"
+ },
+ "https://www.w3.org/TR/xml/#sec-starttags": {
+  "section": "3.1",
+  "title": "Start-Tags, End-Tags, and Empty-Element Tags"
+ },
+ "https://www.w3.org/TR/xml/#syntax": {
+  "section": "2.4",
+  "title": "Character Data and Markup"
  },
  "https://www.w3.org/TR/xml/#uniqattspec": {
   "section": "3.1",
