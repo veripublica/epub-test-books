@@ -1,5 +1,5 @@
 {
- "version": "0.58.0",
+ "version": "0.59.0",
  "rules": {
   "books/css-animations-1/keyframes/direction-in-keyframe/direction-in-keyframe.epub": [
    "css.property.direction_or_bidi"
@@ -355,6 +355,9 @@
   ],
   "books/epub-2.0.1/ops/Section1.4.1.2/headers-unknown-id/headers-unknown-id.epub": [
    "opf.content_document.idref_unresolved"
+  ],
+  "books/epub-2.0.1/ops/Section1.4.1.2/href-entity-no-semicolon/href-entity-no-semicolon.epub": [
+   "htm.entity.missing_semicolon"
   ],
   "books/epub-2.0.1/ops/Section1.4.1.2/iframe-element/iframe-element.epub": [
    "opf.content_document.schema_violation"
@@ -2137,6 +2140,9 @@
   ],
   "books/epub-3.3/resources/sec-xml-constraints/entity-nbsp/entity-nbsp.epub": [
    "htm.entity.undeclared"
+  ],
+  "books/epub-3.3/resources/sec-xml-constraints/href-entity-no-semicolon/href-entity-no-semicolon.epub": [
+   "htm.entity.missing_semicolon"
   ],
   "books/epub-3.3/resources/sec-xml-constraints/stray-end-tag-after-block/stray-end-tag-after-block.epub": [
    "content.malformed_xml"

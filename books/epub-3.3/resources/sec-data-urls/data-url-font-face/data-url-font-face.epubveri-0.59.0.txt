@@ -1,0 +1,4 @@
+INFO CSS-007: font 'data:font/truetype;charset=utf…' has the type 'font/truetype', a media type reading systems need not support for fonts; fonts need no fallback, so this is not an error [OEBPS/style.css:1:40]
+USAGE CSS-028: style sheet declares a font with @font-face [OEBPS/style.css:1:1]
+— 0 error(s), 0 warning(s): VALID
+[exit 0]

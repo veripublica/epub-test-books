@@ -43,7 +43,7 @@ Valid. CSS2 has no property `oeb-column-number`, but OPS adds it, and the proper
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.58.0 | `epubveri -i css-oeb-column-number.epub -u --advisory` | no findings; VALID | `css-oeb-column-number.epubveri-0.58.0.txt` |
+| epubveri 0.59.0 | `epubveri -i css-oeb-column-number.epub -u --advisory` | no findings; VALID | `css-oeb-column-number.epubveri-0.59.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-oeb-column-number.epub -u` | no findings; VALID | `css-oeb-column-number.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.
