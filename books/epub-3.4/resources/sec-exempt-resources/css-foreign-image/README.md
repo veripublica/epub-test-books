@@ -56,3 +56,4 @@ The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the hea
 
 - 2026-11-28: First version.
 - 2026-11-30: EPUB 3.3 twin added. The earlier note said EPUB 3.3 was unclear here; read in full, its exemptions do not cover this case.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

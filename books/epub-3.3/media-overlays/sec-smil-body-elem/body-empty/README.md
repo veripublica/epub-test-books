@@ -52,3 +52,4 @@ The book is the EPUB 3 template with one media overlay: `content.smil` pairs the
 - 2026-11-12: First version.
 - 2026-12-19: `body` has `epub:textref="content.xhtml"`. Without a reference to `content.xhtml` the book also showed a second defect, a content document whose overlay does not refer to it (MED_013) (#975). The expected result is unchanged.
 - 2026-12-19: epubveri marked missed: with MED_013 built out, it reports nothing (#975).
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

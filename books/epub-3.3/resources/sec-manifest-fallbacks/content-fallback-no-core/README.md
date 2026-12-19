@@ -50,3 +50,4 @@ A generated BMP and XBM are added, the BMP's `fallback` names the XBM, and `cont
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

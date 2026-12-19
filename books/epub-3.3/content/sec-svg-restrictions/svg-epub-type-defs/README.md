@@ -48,3 +48,4 @@ In `content.xhtml`, inline SVG with `epub:type` on `defs` is added, and the mani
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

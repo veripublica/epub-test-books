@@ -51,3 +51,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 - 2026-11-11: First version, parked.
 - 2026-11-15: Measured on epubveri 0.43.0 and added to the library.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

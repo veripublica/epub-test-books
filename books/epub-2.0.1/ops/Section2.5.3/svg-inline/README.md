@@ -58,3 +58,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 - 2026-11-11: First version.
 - 2026-12-19: The XHTML 1.1 DOCTYPE is taken out of `content.xhtml`. With it, the book was invalid as built under OPS 2.0.1 §2.1, and both verifiers missed that (#973). The expected result, valid, is unchanged.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

@@ -48,3 +48,4 @@ A generated BMP and JPEG are added, and `content.xhtml` has a `picture` with an 
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

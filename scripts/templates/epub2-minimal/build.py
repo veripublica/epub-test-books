@@ -27,9 +27,7 @@ CONTAINER = """<?xml version="1.0" encoding="UTF-8"?>
 </container>
 """
 
-A11Y_SUMMARY = ("A short text-only book with a table of contents and a "
-                "logical reading order. It has no images, audio, video or "
-                "other non-text content, and no known hazards.")
+A11Y_SUMMARY = eb.TEXT_ONLY + " " + eb.NO_MEDIA   # true_summary() keeps it true (#978)
 
 
 def xhtml(title: str, body: str) -> str:

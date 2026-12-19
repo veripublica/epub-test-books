@@ -59,3 +59,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 - 2026-11-11: First version, parked.
 - 2026-11-15: Measured on epubveri 0.43.0 and added to the library.
 - 2026-12-19: The XHTML 1.1 DOCTYPE is taken out of `content.xhtml`. With it, the book showed a second defect under OPS 2.0.1 §2.1 next to the one it was built for (#973). The expected result is unchanged.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

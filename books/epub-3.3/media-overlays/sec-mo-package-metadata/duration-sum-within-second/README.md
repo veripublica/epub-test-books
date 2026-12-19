@@ -48,3 +48,4 @@ The book is the EPUB 3 template with one media overlay: `content.smil` pairs the
 ## History
 
 - 2026-11-12: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

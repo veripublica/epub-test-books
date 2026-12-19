@@ -50,3 +50,4 @@ A generated JPEG and `OEBPS/extra.xhtml` are added to the manifest, the JPEG's `
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

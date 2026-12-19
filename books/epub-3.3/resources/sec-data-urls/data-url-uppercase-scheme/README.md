@@ -57,3 +57,4 @@ In `content.xhtml`, an `img` has a data URL holding a generated JPEG, with the s
 ## History
 
 - 2026-12-08: First version.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

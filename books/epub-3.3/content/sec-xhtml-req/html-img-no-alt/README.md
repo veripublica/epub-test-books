@@ -51,3 +51,4 @@ A generated JPEG is added to the manifest, and `content.xhtml` shows it with no 
 
 - 2026-11-09: First version, parked.
 - 2026-11-13: Measured on epubveri 0.42.0 and added to the library.
+- 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.

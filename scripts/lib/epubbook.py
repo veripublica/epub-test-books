@@ -150,6 +150,45 @@ def esc(text: str) -> str:
     return html.escape(text, quote=True)
 
 
+TEXT_ONLY = ("A short text-only book with a table of contents and a logical "
+             "reading order.")
+NO_MEDIA = "It has no images, audio, video or other non-text content, and no known hazards."
+
+
+def true_summary(files: list[tuple[str, str | bytes]]) -> list[tuple[str, str | bytes]]:
+    """Keep the accessibility summary true of the book (#978).
+
+    The templates' summary describes a text-only book. A set that adds
+    pictures, SVG, audio or video and leaves the summary as it was gets one
+    that names what the book holds. A summary a helper already rewrote keeps
+    its own second sentence, and loses only "text-only". A set that changes
+    the summary on purpose is left alone."""
+    opf = next((d for n, d in files if n.endswith(".opf") and isinstance(d, str)), None)
+    if opf is None or TEXT_ONLY not in opf:
+        return files
+    types = re.findall(r'<item\b[^>]*\bmedia-type="([^"]+)"', opf)
+    docs = [d for n, d in files if isinstance(d, str) and n.endswith((".xhtml", ".html", ".htm"))]
+    kinds = []
+    images = sum(m.startswith("image/") and m != "image/svg+xml" for m in types)
+    if images:
+        kinds.append("a small image" if images == 1 else "small images")
+    if "image/svg+xml" in types or any(re.search(r"<(\w+:)?svg\b", d) for d in docs):
+        kinds.append("SVG graphics")
+    if any(m.startswith("audio/") for m in types):
+        kinds.append("a short audio clip")
+    if any(m.startswith("video/") for m in types):
+        kinds.append("a video")
+    if NO_MEDIA in opf:
+        if not kinds:
+            return files
+        listed = kinds[0] if len(kinds) == 1 else ", ".join(kinds[:-1]) + " and " + kinds[-1]
+        new = opf.replace(NO_MEDIA, f"It has non-text content: {listed}. It has no known hazards.")
+    else:
+        new = opf
+    new = new.replace(TEXT_ONLY, "A short book with a table of contents and a logical reading order.")
+    return [(n, new if d is opf else d) for n, d in files]
+
+
 def write_epub(out: Path, files: list[tuple[str, str | bytes]]) -> Path:
     """Write a reproducible OCF ZIP container.
 
@@ -161,7 +200,7 @@ def write_epub(out: Path, files: list[tuple[str, str | bytes]]) -> Path:
     tmp = out.with_suffix(".tmp")
     entries = [("mimetype", b"application/epub+zip")]
     entries += [(n, d.encode("utf-8") if isinstance(d, str) else d)
-                for n, d in files]
+                for n, d in true_summary(files)]
     with zipfile.ZipFile(tmp, "w") as z:
         for i, (name, data) in enumerate(entries):
             zi = zipfile.ZipInfo(name, date_time=ZIP_TIME)
