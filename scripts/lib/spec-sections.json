@@ -447,6 +447,10 @@
   "section": "1.4.1.5",
   "title": "CSS Requirements"
  },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.1": {
+  "section": "2.1",
+  "title": "Introduction"
+ },
  "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.4": {
   "section": "2.3.4",
   "title": "img Element"
@@ -747,6 +751,10 @@
   "section": "3.3",
   "title": "Preprocessing the input stream"
  },
+ "https://www.w3.org/TR/css-syntax-3/#parse-comma-separated-list-of-component-values": {
+  "section": "5.4.10",
+  "title": "Parse a comma-separated list of component values"
+ },
  "https://www.w3.org/TR/css-syntax-3/#starts-with-a-valid-escape": {
   "section": "4.3.8",
   "title": "Check if two code points are a valid escape"
@@ -754,6 +762,10 @@
  "https://www.w3.org/TR/css-syntax-3/#style-rules": {
   "section": "8.1",
   "title": "Style rules"
+ },
+ "https://www.w3.org/TR/css-variables-1/#defining-variables": {
+  "section": "2",
+  "title": "Defining Custom Properties: the --* family of properties"
  },
  "https://www.w3.org/TR/css-writing-modes-3/#direction": {
   "section": "2.1",

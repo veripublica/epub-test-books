@@ -212,6 +212,11 @@ def modified_no_zulu(files: Files) -> Files:
     return _sub(files, r'(<meta property="dcterms:modified">[^<]*?)Z(</meta>)', r"\1+00:00\2")
 
 
+
+def modified_no_seconds(files: Files) -> Files:
+    # 2026-12-19T00:00:00Z becomes 2026-12-19T00:00Z (#983)
+    return _sub(files, r'(<meta property="dcterms:modified">[^<]*T\d\d:\d\d):\d\d(Z</meta>)', r"\1\2")
+
 def id_duplicate(files: Files) -> Files:
     return _add_metadata(files, '<meta id="collection" property="schema:alternateName">A test book</meta>')
 
