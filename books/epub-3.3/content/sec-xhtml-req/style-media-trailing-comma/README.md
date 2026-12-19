@@ -3,11 +3,11 @@
 - Book: `style-media-trailing-comma.epub`, built from the EPUB 3 template
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/style-media-trailing-comma/build.py`
 - Origin: built here
-- Expected: invalid
-- Marks: epubcheck: missed
+- Expected: valid
+- Marks: epubveri: wrong error
 - Asked for by: epubveri, for the HTML attributes with a syntax of their own that it reads since 0.54.0
 - Issue: [#858](https://github.com/veripublica/epub-test-books/issues/858)
-- Other clauses: Media Queries Level 4 `mq-syntax`
+- Other clauses: Media Queries Level 4 `mq-syntax`, CSS Syntax Level 3 `parse-comma-separated-list-of-component-values`
 
 ## About this book
 
@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 In content.xhtml, a style element has media="screen,". Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. After the comma there is an empty entry, and an empty entry is not a media query.
+Expected result: Valid. Under the current CSS Syntax 3, a comma at the end of the list leaves no empty entry, so the list holds one media query, screen.
 
 ## Question
 
@@ -39,9 +39,19 @@ Media Queries Level 4, [`mq-syntax`](https://www.w3.org/TR/mediaqueries-4/#mq-sy
 
 > To parse a <media-query-list> production, parse a comma-separated list of component values, then parse each entry in the returned list as a <media-query>.
 
+CSS Syntax Level 3, [`parse-comma-separated-list-of-component-values`](https://www.w3.org/TR/css-syntax-3/#parse-comma-separated-list-of-component-values) (5.4.10 Parse a comma-separated list of component values; Candidate Recommendation Draft, 1 October 2026):
+
+> While input is not empty:
+>
+> Consume a list of component values from input, with <comma-token> as the stop token, and append the result to groups.
+>
+> Discard a token from input.
+
 ## Expected result
 
-Invalid. After the comma there is an empty entry, and an empty entry is not a media query.
+Valid. For `screen,` the first pass of the loop appends `screen` and discards the comma. The input is then empty, so the loop ends with one entry, and `screen` is a media query.
+
+The Editor's Draft of 24 December 2021 (section 5.3.11) repeated the step after a comma, and so produced an empty entry at the end; this set followed that reading until 2026-12-19 (#976). An empty entry between two queries is empty under both texts: `style-media-empty-entry` has `media="screen,,print"` and is invalid.
 
 ## Verifier results
 
@@ -50,9 +60,9 @@ Invalid. After the comma there is an empty entry, and an empty entry is not a me
 | epubveri 0.59.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-trailing-comma.epubveri-0.59.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-trailing-comma.epub -u` | no findings; VALID | `style-media-trailing-comma.epubcheck-5.4.0.txt` |
 
-epubveri agrees with the expected result. epubcheck does not: it reports nothing.
+epubcheck agrees with the expected result: it reports nothing. epubveri does not: it reports the trailing comma as an empty media query (RSC-005).
 
-- **epubcheck: missed.** No upstream issue.
+- **epubveri: wrong error.** It follows the earlier CSS Syntax text; reported to epubveri by note.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
@@ -63,3 +73,4 @@ The `head` of `content.xhtml` holds `<style media="screen,">p { margin: 0; }</st
 ## History
 
 - 2026-12-03: First version.
+- 2026-12-19: Expected result changed from invalid to valid. The current CSS Syntax 3 (Candidate Recommendation Draft, 1 October 2026, section 5.4.10) drops a trailing comma without an empty entry; the set had followed the 2021 draft (#976, reported by paskal). epubcheck's missed mark is gone; epubveri's RSC-005 is now a wrong error. The empty-entry case moved to `style-media-empty-entry`.
