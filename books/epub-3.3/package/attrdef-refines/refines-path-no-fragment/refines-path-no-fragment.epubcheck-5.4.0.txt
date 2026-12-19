@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+WARNING(RSC-017): refines-path-no-fragment.epub/OEBPS/package.opf(24,60): Warning while parsing file: @refines should instead refer to "content.xhtml" using a fragment identifier pointing to its manifest item ("#content")
+
+Check finished with warnings
+Messages: 0 fatals / 0 errors / 1 warning / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 0]

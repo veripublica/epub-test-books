@@ -173,6 +173,12 @@ def filename_256_bytes(files):
     return rz.build(_rename_content(files, name, name))
 
 
+def filename_255_bytes(files):
+    # OEBPS/ + 249 "a" + ".xhtml": the name is 255 bytes, the most allowed (#1024)
+    name = "a" * 249 + ".xhtml"
+    return rz.build(_rename_content(files, name, name))
+
+
 def filename_case_duplicate(files):
     opf = _manifest_add(files, '<item id="second" href="Content.xhtml" '
                                'media-type="application/xhtml+xml"/>')
@@ -236,6 +242,23 @@ def rootfile_missing_target(files):
     return rz.build(_entries(files, changes={CONT: c}))
 
 
+def rootfile_path_absolute(files):
+    # full-path starts with "/": a path-absolute URL string, which still finds the package (#1017)
+    c = _get(files, CONT).replace('full-path="OEBPS/package.opf"', 'full-path="/OEBPS/package.opf"')
+    return rz.build(_entries(files, changes={CONT: c}))
+
+
+def rootfile_second(files, second):
+    """A second rootfile, OEBPS2/package.opf; `second` is the template files whose
+    OEBPS/ entries are copied under OEBPS2/ (#1018, #1019)."""
+    rf = '<rootfile full-path="OEBPS/package.opf" media-type="application/oebps-package+xml"/>'
+    c = _get(files, CONT)
+    assert c.count(rf) == 1
+    c = c.replace(rf, rf + "\n    " + rf.replace("OEBPS/", "OEBPS2/"))
+    add = [("OEBPS2/" + n[len("OEBPS/"):], d) for n, d in second if n.startswith("OEBPS/")]
+    return rz.build(_entries(files, changes={CONT: c}, add=add))
+
+
 def no_rootfile(files):
     c = _get(files, CONT)
     start = c.find("    <rootfile ")
@@ -244,6 +267,15 @@ def no_rootfile(files):
 
 
 # --- sec-container-iri -------------------------------------------------------
+
+def href_above_root(files):
+    # one ".." more than needed: the link climbs above the root directory, then
+    # comes back down to OEBPS/about.xhtml, a file that exists (#1001)
+    d = _get(files, CONTENT).replace(
+        "holds only this paragraph.",
+        'holds only this paragraph. <a href="../../OEBPS/about.xhtml">A link</a>')
+    return rz.build(_entries(files, changes={CONTENT: d}))
+
 
 def url_to_missing_file(files):
     d = _get(files, CONTENT).replace(
@@ -327,6 +359,24 @@ def never_encrypted(files, target):
     files = list(files)
     files.insert(1, ("META-INF/encryption.xml", xml))
     return rz.build(rz.entries_from(files))
+
+
+META_INF_FILES = {
+    # conforming stand-alone files for the never-encrypt books (#1009)
+    "META-INF/manifest.xml": ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                              '<manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">\n'
+                              '  <manifest:file-entry manifest:media-type="application/epub+zip" manifest:full-path="/"/>\n'
+                              '</manifest:manifest>\n'),
+    "META-INF/metadata.xml": '<?xml version="1.0" encoding="UTF-8"?>\n<metadata xmlns="http://www.idpf.org/2013/metadata"/>\n',
+    "META-INF/rights.xml": '<?xml version="1.0" encoding="UTF-8"?>\n<ext:rights xmlns:ext="https://example.org/epub-test-books/ns"/>\n',
+}
+
+
+def never_encrypted_added(files, target):
+    """never_encrypted() for a META-INF file the template does not have: the
+    file is added first, so the CipherReference names an existing file."""
+    files = list(files) + [(target, META_INF_FILES[target])]
+    return never_encrypted(files, target)
 
 
 def package_document_obfuscated(info, files):

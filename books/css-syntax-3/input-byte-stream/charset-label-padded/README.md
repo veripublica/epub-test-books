@@ -31,7 +31,7 @@ CSS Syntax Level 3, [`input-byte-stream`](https://www.w3.org/TR/css-syntax-3/#in
 
 Encoding Standard, [`concept-encoding-get`](https://encoding.spec.whatwg.org/#concept-encoding-get) (Living Standard, 19 October 2026):
 
-> To get an encoding from a string label:
+> To get an encoding from label (a string):
 >
 > 1. Remove any leading and trailing ASCII whitespace from label.
 > 2. If label is an ASCII case-insensitive match for any of the labels listed in the table below, then return the corresponding encoding; otherwise return failure.

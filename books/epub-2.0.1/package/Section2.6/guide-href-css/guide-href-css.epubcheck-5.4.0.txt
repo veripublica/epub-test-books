@@ -1,0 +1,8 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(OPF-032): guide-href-css.epub/OEBPS/package.opf(33,67): Guide references "OEBPS/style.css" which is not a valid "OPS Content Document".
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

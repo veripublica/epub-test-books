@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-033): item-href-query.epub/OEBPS/package.opf(29,79): Relative URL strings must not have a query component, but found one in "extra.xhtml?x".
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

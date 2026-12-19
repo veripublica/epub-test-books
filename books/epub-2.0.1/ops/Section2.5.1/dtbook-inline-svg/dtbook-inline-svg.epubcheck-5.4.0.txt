@@ -1,0 +1,8 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): dtbook-inline-svg.epub/OEBPS/content.xml(22,92): Error while parsing file: element "svg" not allowed anywhere; expected the element end-tag or element "ns:a", "ns:address", "ns:annotation", "ns:author", "ns:blockquote", "ns:bridgehead", "ns:byline", "ns:cite", "ns:covertitle", "ns:dateline", "ns:div", "ns:dl", "ns:docauthor", "ns:doctitle", "ns:epigraph", "ns:img", "ns:imggroup", "ns:kbd", "ns:level2", "ns:line", "ns:linegroup", "ns:list", "ns:note", "ns:p", "ns:pagenum", "ns:poem", "ns:prodnote", "ns:samp", "ns:sidebar" or "ns:table" (with xmlns:ns="http://www.daisy.org/z3986/2005/dtbook/")
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

@@ -100,6 +100,11 @@ def prefix_declared(t3, info):
     return _book(t3, info, _doc(t3, _type_p("foo:bar"), root=f'epub:prefix="foo: {VOCAB}"'))
 
 
+def prefix_rdfa_only(t3, info):
+    """foo declared only with RDFa's prefix attribute, which declares nothing for epub:type (#991)."""
+    return _book(t3, info, _doc(t3, _type_p("foo:bar"), root=f'prefix="foo: {VOCAB}"'))
+
+
 def prefix_undeclared(t3, info):
     return _book(t3, info, _doc(t3, _type_p("foo:bar")))
 
@@ -171,6 +176,12 @@ def microdata_itemprop_no_item(t3, info):
 
 def microdata_itemref_no_itemscope(t3, info):
     return _book(t3, info, _doc(t3, '    <div itemref="title"><p>A test book.</p></div>\n    <p id="title">Content.</p>'))
+
+
+def microdata_itemref_property(t3, info):
+    """An itemprop reached only through the item's itemref (#1010)."""
+    return _book(t3, info, _doc(t3, '    <div itemscope="" itemtype="https://schema.org/Book" itemref="title"></div>\n'
+                                    '    <p id="title" itemprop="name">A test book.</p>'))
 
 
 def microdata_itemid_no_itemtype(t3, info):

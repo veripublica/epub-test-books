@@ -61,8 +61,9 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 2 template's files, written as a container by `scripts/lib/ocf2variants.py`. An entry `META-INF/encryption.xml`, second in the archive, with one `EncryptedData` whose `CipherReference` is `mimetype`.
+The EPUB 2 template's files, written as a container by `scripts/lib/ocf2variants.py`. An entry `META-INF/encryption.xml`, second in the archive, with one `EncryptedKey` (`Id="EK"`) and one `EncryptedData` that refers to it, whose `CipherReference` is `mimetype`.
 
 ## History
 
 - 2026-11-12: First version.
+- 2026-12-19: `META-INF/encryption.xml` gains an `EncryptedKey` that its `EncryptedData` refers to, as OCF 2.0.1 section 3.5.5 describes and as the four books added by #1029 have. The expected result is unchanged.

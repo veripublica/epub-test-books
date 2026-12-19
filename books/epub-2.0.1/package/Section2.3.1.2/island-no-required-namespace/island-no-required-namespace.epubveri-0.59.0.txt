@@ -1,0 +1,4 @@
+ERROR OPF-043: spine item idref 'note' has non-content media-type 'application/vnd.epub-test-books.note+xml' with no fallback [OEBPS/package.opf:33:5]
+USAGE ADV-003: 'note' is not an element in any vocabulary this document can use; the selector matches nothing [OEBPS/note.css:1:1]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

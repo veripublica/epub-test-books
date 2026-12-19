@@ -1,0 +1,8 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): svg-file-script.epub/OEBPS/image.svg(4,75): Error while parsing file: element "script" not allowed here; expected the element end-tag or element "animate", "animateColor", "animateMotion", "animateTransform", "desc", "metadata", "set" or "title"
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

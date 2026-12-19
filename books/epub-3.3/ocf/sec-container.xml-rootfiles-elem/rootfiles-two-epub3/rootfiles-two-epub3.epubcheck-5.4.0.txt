@@ -1,0 +1,9 @@
+Validating using EPUB version 3.4 rules.
+WARNING(RSC-019): rootfiles-two-epub3.epub/./rootfiles-two-epub3.epub(-1,-1): EPUBs with Multiple Renditions should contain a META-INF/metadata.xml file.
+WARNING(RSC-017): rootfiles-two-epub3.epub/META-INF/container.xml(5,90): Warning while parsing file: At least one rendition selection attribute should be specified for each non-first rootfile element, which represents a non-default rendition."
+
+Check finished with warnings
+Messages: 0 fatals / 0 errors / 2 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 0]

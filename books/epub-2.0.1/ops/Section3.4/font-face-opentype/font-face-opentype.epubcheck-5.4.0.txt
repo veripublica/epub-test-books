@@ -1,0 +1,8 @@
+Validating using EPUB version 2.0.1 rules.
+USAGE(CSS-028): font-face-opentype.epub/OEBPS/style.css(1,14): Use of Font-face declaration.
+USAGE(CSS-028): font-face-opentype.epub/OEBPS/style.css(1,34): Use of Font-face declaration.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 2 usages
+
+EPUBCheck completed
+[exit 0]

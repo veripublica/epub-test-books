@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+USAGE(CSS-028): remote-font.epub/OEBPS/style.css(1,14): Use of Font-face declaration.
+USAGE(CSS-028): remote-font.epub/OEBPS/style.css(1,35): Use of Font-face declaration.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 2 usages
+
+EPUBCheck completed
+[exit 0]

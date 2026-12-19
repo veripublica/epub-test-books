@@ -1,0 +1,27 @@
+Validating using EPUB version 3.4 rules.
+WARNING(RSC-019): rootfile-second-epub2.epub/./rootfile-second-epub2.epub(-1,-1): EPUBs with Multiple Renditions should contain a META-INF/metadata.xml file.
+WARNING(RSC-017): rootfile-second-epub2.epub/META-INF/container.xml(5,90): Warning while parsing file: At least one rendition selection attribute should be specified for each non-first rootfile element, which represents a non-default rendition."
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(2,85): Error while parsing file: value of attribute "version" is invalid; must be equal to "3.0"
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(9,38): Error while parsing file: attribute "opf:event" not allowed here; expected attribute "id"
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(10,39): Error while parsing file: element "dc:date" not allowed here; expected the element end-tag or element "dc:contributor", "dc:coverage", "dc:creator", "dc:description", "dc:format", "dc:identifier", "dc:language", "dc:publisher", "dc:relation", "dc:rights", "dc:source", "dc:subject", "dc:title", "dc:type", "link" or "meta"
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(10,39): Error while parsing file: attribute "opf:event" not allowed here; expected attribute "id"
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(15,55): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(16,65): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(17,73): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(18,70): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(19,78): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(20,61): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/package.opf(21,214): Usage of the OPF 2 "meta" element is outdated.
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(3,98): Error while parsing file: package dcterms:modified meta element must occur exactly once
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/package.opf(23,13): Error while parsing file: Exactly one manifest item must declare the "nav" property (number of "nav" items: 0).
+ERROR(HTM-004): rootfile-second-epub2.epub/OEBPS2/about.xhtml(2,97): Irregular DOCTYPE: found "-//W3C//DTD XHTML 1.1//EN", expected "<!DOCTYPE html>".
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/about.xhtml(5,85): Error while parsing file: The meta element in encoding declaration state (http-equiv='content-type') must have the value "text/html; charset=utf-8"
+ERROR(HTM-004): rootfile-second-epub2.epub/OEBPS2/content.xhtml(2,97): Irregular DOCTYPE: found "-//W3C//DTD XHTML 1.1//EN", expected "<!DOCTYPE html>".
+ERROR(RSC-005): rootfile-second-epub2.epub/OEBPS2/content.xhtml(5,85): Error while parsing file: The meta element in encoding declaration state (http-equiv='content-type') must have the value "text/html; charset=utf-8"
+USAGE(OBS-001): rootfile-second-epub2.epub/OEBPS2/toc.ncx(-1,-1): Usage of OPF 2 NCX navigation is outdated.
+
+Check finished with errors
+Messages: 0 fatals / 10 errors / 2 warnings / 0 infos / 8 usages
+
+EPUBCheck completed
+[exit 1]

@@ -86,6 +86,24 @@ def modified_twice(files: Files) -> Files:
     return _edit(files, change)
 
 
+def modified_refines_item(files: Files) -> Files:
+    """A second dcterms:modified whose subject is content.xhtml's manifest item (#996)."""
+    return _sub(files, r'(    <meta property="dcterms:modified">[^<]*</meta>\n)',
+                r'\1    <meta property="dcterms:modified" refines="#content">2026-01-01T00:00:00Z</meta>\n')
+
+
+def refines_path(files: Files) -> Files:
+    """refines names the content document by its path, with no fragment (#1027)."""
+    return _add_metadata(files, '<meta refines="content.xhtml" property="dcterms:title">Content</meta>')
+
+
+def alternate_script_same_lang(files: Files) -> Files:
+    """alternate-script on the title, both in the package's xml:lang (#1004)."""
+    return _sub(files, r'    <dc:title>([^<]*)</dc:title>\n',
+                r'    <dc:title id="title">\1</dc:title>\n'
+                '    <meta refines="#title" property="alternate-script">\u30c6\u30b9\u30c8\u30d6\u30c3\u30af</meta>\n')
+
+
 def refines_self(files: Files) -> Files:
     return _add_metadata(
         files, '<meta id="self" refines="#self" property="schema:alternateName">A test book</meta>')

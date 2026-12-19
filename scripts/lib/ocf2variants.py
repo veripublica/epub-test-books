@@ -8,6 +8,8 @@ control. Each set's build.py calls one of them.
 
 from __future__ import annotations
 
+import base64
+import hashlib
 import sys
 from pathlib import Path
 
@@ -213,6 +215,24 @@ def metadata_xml_unqualified(files):
     return _meta_inf(files, "metadata.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<metadata><note>Container-level metadata.</note></metadata>\n')
 
 
+def rights_xml_unqualified(files):
+    # well-formed, elements in no namespace: OCF 2.0.1 asks for namespace-qualified
+    # elements in rights.xml only with a SHOULD (#1039)
+    return _meta_inf(files, "rights.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rights><note>Rights information.</note></rights>\n')
+
+
+# The files of manifest-xml-odf, metadata-xml-namespaced and rights-xml-namespaced,
+# for the encryption-declares books (#1029).
+META_INF_FILES = {
+    "META-INF/manifest.xml": ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                              '<manifest:manifest xmlns:manifest="urn:oasis:names:tc:opendocument:xmlns:manifest:1.0">\n'
+                              '  <manifest:file-entry manifest:media-type="application/epub+zip" manifest:full-path="/"/>\n'
+                              '</manifest:manifest>\n'),
+    "META-INF/metadata.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<ext:metadata {EXT}><ext:note>Container-level metadata.</ext:note></ext:metadata>\n',
+    "META-INF/rights.xml": f'<?xml version="1.0" encoding="UTF-8"?>\n<ext:rights {EXT}/>\n',
+}
+
+
 def rights_xml_not_well_formed(files):
     # the root element is never closed
     return _meta_inf(files, "rights.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<ext:rights ' + EXT + '>\n')
@@ -227,13 +247,29 @@ def signatures_xml_wrong_root(files):
                      '<sigs xmlns="urn:oasis:names:tc:opendocument:xmlns:container"/>\n')
 
 
-def never_encrypted(files, target):
+_WRAPPED = base64.b64encode(hashlib.sha512(b"wrapped key").digest() * 2).decode()
+
+
+def never_encrypted(files, target, add=None):
     # META-INF/encryption.xml declares `target` encrypted with AES-128-CBC.
     # Only the declaration is the defect: the file's bytes stay as they are.
+    # The EncryptedData refers to an EncryptedKey, as OCF 2.0.1 section 3.5.5
+    # describes ("Each <EncryptedData> element refers to an <EncryptedKey>
+    # element"), written as in the EPUB 3 never-encrypt books (#1029).
+    # `add` is the file's content when the template does not have it.
+    if add is not None:
+        files = list(files) + [(target, add)]
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-           '<encryption xmlns="urn:oasis:names:tc:opendocument:xmlns:container" xmlns:enc="http://www.w3.org/2001/04/xmlenc#">\n'
-           '  <enc:EncryptedData>\n'
+           '<encryption xmlns="urn:oasis:names:tc:opendocument:xmlns:container"'
+           ' xmlns:enc="http://www.w3.org/2001/04/xmlenc#" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">\n'
+           '  <enc:EncryptedKey Id="EK">\n'
+           '    <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-1_5"/>\n'
+           '    <ds:KeyInfo><ds:KeyName>epub-test-books</ds:KeyName></ds:KeyInfo>\n'
+           f'    <enc:CipherData><enc:CipherValue>{_WRAPPED}</enc:CipherValue></enc:CipherData>\n'
+           '  </enc:EncryptedKey>\n'
+           '  <enc:EncryptedData Id="ED1">\n'
            '    <enc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"/>\n'
+           '    <ds:KeyInfo><ds:RetrievalMethod URI="#EK" Type="http://www.w3.org/2001/04/xmlenc#EncryptedKey"/></ds:KeyInfo>\n'
            f'    <enc:CipherData><enc:CipherReference URI="{target}"/></enc:CipherData>\n'
            '  </enc:EncryptedData>\n'
            '</encryption>\n')
