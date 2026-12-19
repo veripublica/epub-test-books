@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 OEBPS/extra.xhtml is added to the container, to the manifest as href="extra.xhtml?x", and to the spine, in the way item-href-number-sign adds its file. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. A path segment cannot hold ?; the URL Standard adds the query only at the level of a relative-URL string, so extra.xhtml?x is not a path-relative-scheme-less-URL string. After parsing, the URL keeps its query and is not the content URL of extra.xhtml. The EPUB 2 set item-href-query-only (href="?x") also names the package document itself, so a checker that catches the self-reference passes it without checking the query.
+Expected result: Invalid. A path segment cannot hold ?; the URL Standard adds the query only at the level of a relative-URL string, so extra.xhtml?x is not a path-relative-scheme-less-URL string. After parsing, the URL keeps its query and is not the content URL of extra.xhtml. The EPUB 3 set item-href-query-only (href="?x") also names the package document itself, so a checker that catches the self-reference passes it without checking the query.
 
 ## Question
 
@@ -45,7 +45,7 @@ EPUB 3.3, [`sec-container-iri`](https://www.w3.org/TR/epub-33/#sec-container-iri
 
 ## Expected result
 
-Invalid. A path segment cannot hold `?`; the URL Standard adds the query only at the level of a relative-URL string, so `extra.xhtml?x` is not a path-relative-scheme-less-URL string. After parsing, the URL keeps its query and is not the content URL of `extra.xhtml`. The EPUB 2 set `item-href-query-only` (`href="?x"`) also names the package document itself, so a checker that catches the self-reference passes it without checking the query.
+Invalid. A path segment cannot hold `?`; the URL Standard adds the query only at the level of a relative-URL string, so `extra.xhtml?x` is not a path-relative-scheme-less-URL string. After parsing, the URL keeps its query and is not the content URL of `extra.xhtml`. The EPUB 3 set `item-href-query-only` (`href="?x"`) also names the package document itself, so a checker that catches the self-reference passes it without checking the query.
 
 ## Verifier results
 
@@ -65,3 +65,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-12-19: First version.
+- 2026-12-20: The expected result names the EPUB 3 set `item-href-query-only`, the one it means, not the EPUB 2 set (#1022, reported by paskal).
