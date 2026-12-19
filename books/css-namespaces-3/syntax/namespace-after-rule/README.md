@@ -47,6 +47,8 @@ EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 
 Valid. The sheet holds neither `direction` nor `unicode-bidi`, and it is UTF-8, so EPUB 3.3 asks nothing more of it. A parse error is not one of its requirements.
 
+EPUB 3.3 also asks every manifest item to "conform to the applicable specification(s) as inferred from the MIME media type" ([`sec-item-elem`](https://www.w3.org/TR/epub-33/#sec-item-elem)). That does not bring in the sentence from CSS Namespaces: for `text/css`, the content type definition in the core media types table ([`sec-core-media-types`](https://www.w3.org/TR/epub-33/#sec-core-media-types)) is EPUB's own section 6.3, CSS style sheets (`#sec-css`), not a CSS module, and its requirements are the ones quoted above. EPUB 3.4 drops the sentence and leaves conformance to the table ([w3c/epub-specs#3096](https://github.com/w3c/epub-specs/issues/3096)).
+
 CSS result: One rule is kept, `p { margin: 0; }`. The `@namespace` rule comes after it, so it is ignored, a parse error, and the `epub` prefix is never declared. The last rule is dropped for its invalid selector, a second parse error. CSS Namespaces calls such a sheet not valid; EPUB 3.3 does not ask for a valid sheet.
 
 ## Verifier results

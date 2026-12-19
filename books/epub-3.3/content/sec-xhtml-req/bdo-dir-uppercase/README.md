@@ -32,7 +32,10 @@ HTML Living Standard, [`the-bdo-element`](https://html.spec.whatwg.org/multipage
 
 HTML Living Standard, [`keywords-and-enumerated-attributes`](https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#keywords-and-enumerated-attributes) (2.3.3 Keywords and enumerated attributes; checked 2026-11-12):
 
-> For authoring conformance purposes, if an enumerated attribute is specified, the attribute's value must be one of: An ASCII case-insensitive match for one of the conforming keywords for that attribute, with no leading or trailing whitespace.The empty string and the attribute must have an empty value default defined.
+> For authoring conformance purposes, if an enumerated attribute is specified, the attribute's value must be one of:
+>
+> - An ASCII case-insensitive match for one of the conforming keywords for that attribute, with no leading or trailing whitespace.
+> - The empty string and the attribute must have an empty value default defined.
 
 ## Expected result
 

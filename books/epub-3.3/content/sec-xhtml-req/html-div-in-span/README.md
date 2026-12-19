@@ -26,6 +26,10 @@ EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
 
 > MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
 
+HTML Living Standard, [`the-span-element`](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-span-element) (4.5.26 The span element; checked 2026-12-19):
+
+> Content model: Phrasing content.
+
 ## Expected result
 
 Invalid. The content model of `span` is phrasing content.

@@ -26,6 +26,10 @@ EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
 
 > MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
 
+HTML Living Standard, [`the-lang-and-xml:lang-attributes`](https://html.spec.whatwg.org/multipage/dom.html#the-lang-and-xml:lang-attributes) (3.2.6.2 The lang and xml:lang attributes; checked 2026-12-19):
+
+> If both the lang attribute in no namespace and the lang attribute in the XML namespace are specified on the same element, they must have exactly the same value when compared in an ASCII case-insensitive manner.
+
 ## Expected result
 
 Invalid. HTML requires the two to have the same value.

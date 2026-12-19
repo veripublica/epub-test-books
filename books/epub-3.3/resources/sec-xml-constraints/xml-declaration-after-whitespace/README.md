@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 content.xhtml begins with a line break, and the XML declaration <?xml version="1.0" encoding="UTF-8"?> follows it. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. An XML declaration may stand only at the very start of a document: the prolog begins with it, and the white space that may come before other parts of the prolog comes after it. After the line break, <?xml cannot be a processing instruction either, because the target name xml is reserved. So the document is not well-formed XML.
+Expected result: Invalid. An XML declaration may stand only at the very start of a document: the prolog begins with it, and the white space that may come before other parts of the prolog comes after it. After the line break, <?xml cannot be a processing instruction either, because production [17] leaves the target name xml, in any case, out of PITarget. So the document is not well-formed XML.
 
 ## Question
 
@@ -31,13 +31,13 @@ XML 1.0, Fifth Edition, [`sec-prolog-dtd`](https://www.w3.org/TR/xml/#sec-prolog
 
 > [22] prolog ::= XMLDecl? Misc* (doctypedecl Misc*)?
 
-XML 1.0, Fifth Edition, [`sec-pi`](https://www.w3.org/TR/xml/#sec-pi) (2.6 Processing Instructions):
+XML 1.0, Fifth Edition, [`NT-PITarget`](https://www.w3.org/TR/xml/#NT-PITarget) (2.6 Processing Instructions):
 
-> The target names " XML ", " xml ", and so on are reserved for standardization in this or future versions of this specification.
+> [17] PITarget ::= Name - (('X' | 'x') ('M' | 'm') ('L' | 'l'))
 
 ## Expected result
 
-Invalid. An XML declaration may stand only at the very start of a document: the prolog begins with it, and the white space that may come before other parts of the prolog comes after it. After the line break, `<?xml` cannot be a processing instruction either, because the target name `xml` is reserved. So the document is not well-formed XML.
+Invalid. An XML declaration may stand only at the very start of a document: the prolog begins with it, and the white space that may come before other parts of the prolog comes after it. After the line break, `<?xml` cannot be a processing instruction either, because production [17] leaves the target name `xml`, in any case, out of `PITarget`. So the document is not well-formed XML.
 
 Deleting the line break is the repair, and it changes nothing a reader shows.
 
@@ -59,3 +59,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-12-09: First version.
+- 2026-12-19: The expected result rests on production [17], `PITarget`, which leaves `xml` out of processing instruction targets, rather than on the sentence reserving such names (#980). The expected result is unchanged.

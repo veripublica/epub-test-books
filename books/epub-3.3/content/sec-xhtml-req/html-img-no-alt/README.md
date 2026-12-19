@@ -26,6 +26,10 @@ EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
 
 > MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
 
+HTML Living Standard, [`alt`](https://html.spec.whatwg.org/multipage/images.html#alt) (4.8.4.4 Requirements for providing text to act as an alternative for images; checked 2026-12-19):
+
+> Except where otherwise specified, the alt attribute must be specified and its value must not be empty; the value must be an appropriate replacement for the image.
+
 ## Expected result
 
 Invalid. HTML requires the `alt` attribute here.

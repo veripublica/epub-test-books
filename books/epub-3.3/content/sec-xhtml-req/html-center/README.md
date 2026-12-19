@@ -26,6 +26,12 @@ EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
 
 > MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
 
+HTML Living Standard, [`non-conforming-features`](https://html.spec.whatwg.org/multipage/obsolete.html#non-conforming-features) (16.2 Non-conforming features; checked 2026-12-19):
+
+> Elements in the following list are entirely obsolete, and must not be used by authors:
+
+> center
+
 ## Expected result
 
 Invalid. HTML lists `center` as obsolete and non-conforming.

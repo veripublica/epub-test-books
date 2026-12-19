@@ -24,11 +24,21 @@ Inline SVG has a `foreignObject` holding a `body`. Does a validator reject it?
 
 EPUB 3.3, [`sec-svg-restrictions`](https://www.w3.org/TR/epub-33/#sec-svg-restrictions):
 
+> The [svg] foreignObject element: MUST contain either [html] flow content or exactly one [html] body element.
+
+EPUB 3.3, [`sec-svg-restrictions`](https://www.w3.org/TR/epub-33/#sec-svg-restrictions), a note, which is not normative:
+
 > In the case of SVGs embedded by inclusion, a body element is not permitted per the restrictions on SVG defined in [html].
+
+HTML Living Standard, [`svg-0`](https://html.spec.whatwg.org/multipage/embedded-content-other.html#svg-0) (4.8.16 SVG; checked 2026-12-19):
+
+> When the SVG foreignObject element contains elements from the HTML namespace, such elements must all be flow content.
 
 ## Expected result
 
 Invalid. `body` is not permitted in SVG embedded by inclusion.
+
+The EPUB bullet allows a `body`, but an XHTML content document must also meet HTML (`sec-xhtml-req`). In an HTML document the SVG is embedded by inclusion, and HTML allows only flow content in its `foreignObject`. `body` is not flow content.
 
 ## Verifier results
 

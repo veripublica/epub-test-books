@@ -26,6 +26,10 @@ EPUB 3.3, [`sec-xhtml-req`](https://www.w3.org/TR/epub-33/#sec-xhtml-req):
 
 > MUST conform to the conformance criteria for all document constructs defined by [html] unless explicitly overridden in 6.1.4 HTML deviations and constraints.
 
+HTML Living Standard, [`global-attributes`](https://html.spec.whatwg.org/multipage/dom.html#global-attributes) (3.2.6 Global attributes; checked 2026-12-19):
+
+> When specified on HTML elements, the id attribute value must be unique amongst all the IDs in the element's tree and must contain at least one character.
+
 ## Expected result
 
 Invalid. HTML requires each `id` to be unique in the document.

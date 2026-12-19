@@ -49,7 +49,7 @@ Invalid. `image/bmp` is not a core media type, so `image.bmp` is a foreign resou
 - The linked-resources exemption covers what the `link` element references. That is `style.css`, not the image the style sheet references.
 - The general exemption needs a resource that is not embedded directly in a content document. Its list of ways to embed is introduced by "e.g.", so it gives examples and does not limit the case. A background image is displayed in the content document, and the exemption is for resources "not for use by EPUB reading systems".
 
-EPUB 3.4 states this case directly: a foreign image referenced from a CSS `url()` is not exempt (w3c/epub-specs#2649, recorded as a clarification in its change log). The twin set `epub-3.4/resources/sec-exempt-resources/css-foreign-image` holds the same book under EPUB 3.4.
+EPUB 3.4 states this case directly, in section 3.4 ([`sec-exempt-resources`](https://www.w3.org/TR/epub-34/#sec-exempt-resources)): "A foreign image resource referenced from a url function [css-values] in a CSS style sheet is an example of a resource not exempted by this rule as it would result in the non-core media type format being displayed." The twin set `epub-3.4/resources/sec-exempt-resources/css-foreign-image` holds the same book under EPUB 3.4.
 
 ## Verifier results
 

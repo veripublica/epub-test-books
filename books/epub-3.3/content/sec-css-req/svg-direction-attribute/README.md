@@ -22,7 +22,9 @@ Expected result: Valid. A presentation attribute is not a CSS style sheet, and E
 
 ## Clause
 
-EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
+EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req), a note, which is not normative:
+
+> This specification restricts the use of the direction and unicode-bidi properties because reading systems might not implement, or might switch off, CSS processing. EPUB creators must use the following format-specific methods when they need control over these aspects of the rendering:
 
 > the dir attribute [html] and direction attribute [svg] for inline base directionality.
 

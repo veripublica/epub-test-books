@@ -7,6 +7,7 @@
 - Marks: none
 - Asked for by: epubveri, for manifest items that name the package document
 - Issue: [#807](https://github.com/veripublica/epub-test-books/issues/807)
+- Other clauses: EPUB 3.3 `sec-container-iri`
 
 ## About this book
 
@@ -26,9 +27,15 @@ EPUB 3.3, [`sec-manifest-elem`](https://www.w3.org/TR/epub-33/#sec-manifest-elem
 
 > As the package document is already identified by the container.xml file, the manifest MUST NOT specify an item element for it (i.e., a self-reference serves no purpose).
 
+EPUB 3.3, [`sec-container-iri`](https://www.w3.org/TR/epub-33/#sec-container-iri):
+
+> In addition, all relative-URL-with-fragment strings [url] MUST, after parsing, be equal to the content URL of an existing file in the OCF abstract container.
+
 ## Expected result
 
 Invalid. A URL that has only a query is resolved to the document it stands in, so this item names the package document.
+
+The URL rules decide it before the package-document rule does. Parsed against `package.opf`, `?x` gives the package document's URL with the query `x`. No file in the container has that content URL, so the `href` breaks `sec-container-iri` on its own. epubveri and epubcheck both report this as RSC-033, next to OPF-099 for the self-reference.
 
 ## Verifier results
 

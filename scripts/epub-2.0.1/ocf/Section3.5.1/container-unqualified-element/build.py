@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Copyright (c) 2026 Barış Kayadelen (veripublica) and contributors
-"""Build books/epub-2.0.1/ocf/Section3.5.1/container-unqualified-element/container-unqualified-element.epub: An element with no namespace in container.xml.
+"""Build books/epub-2.0.1/ocf/Section3.5.1/container-unqualified-element/container-unqualified-element.epub: An element with no prefix in container.xml.
 
 The EPUB 2 template's files are built for this set, then written as a
 container by scripts/lib/ocf2variants.py.
@@ -22,7 +22,7 @@ SET = "epub-2.0.1/ocf/Section3.5.1/container-unqualified-element"
 
 def main() -> None:
     info = eb.load_set(
-        SET, title='An element with no namespace in container.xml',
+        SET, title='An element with no prefix in container.xml',
         description='container.xml has a <foo/> element after rootfiles. Does a validator reject the book?',
         subject="EPUB 2.0.1 OCF")
     files = epub2.package(info)
