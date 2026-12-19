@@ -37,7 +37,7 @@ EPUB 3.3, [`conformance`](https://www.w3.org/TR/epub-33/#conformance):
 
 Valid. The class names are declared in the package document, one in each property, as the MUST asks. The sentence about the style sheet says "must ensure" in lowercase. It is the only lowercase "must" in the section, and EPUB 3.3 reads its key words as requirements "when, and only when, they appear in all capitals". So a content document with a media overlay and no style sheet breaks no requirement. A reading system then styles the active element its own way, or not at all, as the section says: "In the absence of such definitions reading systems might provide their own styling, or no styling at all."
 
-Whether the lowercase "must" is meant is asked in [w3c/epub-specs#3125](https://github.com/w3c/epub-specs/issues/3125). Until it is answered, the book follows the text as written.
+Whether the lowercase "must" is meant was asked in [w3c/epub-specs#3125](https://github.com/w3c/epub-specs/issues/3125). The media overlays editor answered that the style sheet is optional (2026-11-28), and the issue was closed on 2026-12-01. The book is valid on that answer.
 
 ## Verifier results
 

@@ -47,7 +47,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-In `content.xhtml`, a `p` with `xmlns:its="http://www.w3.org/2005/11/its"` and `its:translate="no"` is added. `custom-attribute-w3-domain` does the same with a made-up namespace at w3.org, which both verifiers reject. ITS attributes in their HTML form (`its-loc-note` and the like) are a different case: EPUB 3.4 allows them, EPUB 3.3 does not mention them, and there is no set for them yet.
+In `content.xhtml`, a `p` with `xmlns:its="http://www.w3.org/2005/11/its"` and `its:translate="no"` is added. `custom-attribute-w3-domain` does the same with a made-up namespace at w3.org, which both verifiers reject. ITS attributes in their HTML form (`its-loc-note` and the like) are a different case: EPUB 3.4 allows them and EPUB 3.3 does not mention them; `epub-3.4/content/sec-xhtml-its/its-loc-note` covers them.
 
 ## History
 
