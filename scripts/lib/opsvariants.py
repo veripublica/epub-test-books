@@ -36,6 +36,14 @@ def doc(epub2, inner: str, head: list[str] = ()) -> str:
     return html
 
 
+def without_doctype(files: Files) -> Files:
+    """The files with the XHTML 1.1 DOCTYPE taken out of content.xhtml.
+    OPS 2.0.1 §2.1: a content document with inline SVG or an XML island
+    must not reference the XHTML DTD (#973)."""
+    return [(n, swap(d, DOCTYPE + "\n", "") if n == "OEBPS/content.xhtml" else d)
+            for n, d in files]
+
+
 def swap(text: str, old: str, new: str) -> str:
     assert text.count(old) == 1, f"expected exactly one {old!r}"
     return text.replace(old, new)

@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, the ops:default of an ops:switch holds a second ops:switch, whose own ops:default holds a p. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></ops:case><ops:default><ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></ops:case><ops:default><p>x</p></ops:default></ops:switch></ops:default></ops:switch>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "switch-nested.epub", files)
     print(out.relative_to(eb.ROOT))
 

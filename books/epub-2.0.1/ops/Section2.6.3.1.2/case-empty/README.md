@@ -7,12 +7,13 @@
 - Marks: none
 - Asked for by: epubveri, after a user report on MobileRead (thread 374286)
 - Issue: [#639](https://github.com/veripublica/epub-test-books/issues/639)
+- Other clauses: OPS 2.0.1 `Section2.1`
 
 ## About this book
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has an ops:switch whose case is empty. The default holds a p. Everything else is the EPUB 2 template, which raises no finding.
+content.xhtml has an ops:switch whose case is empty. The default holds a p. content.xhtml has no DOCTYPE, since OPS 2.0.1 does not allow a document with inline SVG or an XML island to reference the XHTML DTD. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Valid. The schema allows an empty case, and a Reading System must not invalidate a document for one.
 
@@ -50,9 +51,15 @@ OPS 2.0.1, [Appendix B: The OPS Schema](https://idpf.org/epub/20/spec/OPS_2.0.1_
 </element>
 ```
 
+content.xhtml has no DOCTYPE because of OPS 2.0.1, [`Section2.1`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.1):
+
+> As with any DTD referenced from the DOCTYPE declaration, OPS XHTML Content Documents must not reference the XHTML DTD unless such documents are valid with respect to that DTD (i.e. it does not include Inline XML Islands or inline SVG).
+
 ## Expected result
 
 Valid. The schema allows an empty case, and a Reading System must not invalidate a document for one.
+
+The document has no DOCTYPE. Section 2.1 forbids the XHTML DTD in a document with inline SVG or an XML island, and sections 2.5 and 2.6 allow both in a valid document, so for this document leaving the DOCTYPE out is the form OPS 2.0.1 asks for. Whether a document with neither may leave it out is still open in #27.
 
 ## Verifier results
 
@@ -73,6 +80,9 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"/><ops:default><p>x</p></ops:default></ops:switch>
 ```
 
+`content.xhtml` has no DOCTYPE (`without_doctype()` in `scripts/lib/opsvariants.py`): OPS 2.0.1 §2.1 forbids the XHTML DTD in a document with inline SVG or an XML island.
+
 ## History
 
 - 2026-11-18: First version.
+- 2026-12-19: The XHTML 1.1 DOCTYPE is taken out of `content.xhtml`. With it, the book was invalid as built under OPS 2.0.1 §2.1, and both verifiers missed that (#973). The expected result, valid, is unchanged.

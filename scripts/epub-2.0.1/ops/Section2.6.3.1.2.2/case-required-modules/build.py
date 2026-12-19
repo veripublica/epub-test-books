@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, an ops:case with required-namespace set to XHTML and required-modules="ruby" holds a ruby element. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <p>The word is <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1999/xhtml" required-modules="ruby"><ruby xmlns="http://www.w3.org/1999/xhtml"><rb>x</rb><rt>y</rt></ruby></ops:case><ops:default><span>x (y)</span></ops:default></ops:switch>.</p>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "case-required-modules.epub", files)
     print(out.relative_to(eb.ROOT))
 

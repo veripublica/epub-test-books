@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, a dl holds only an ops:switch, whose ops:default holds a dt and a dd. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <dl><ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></ops:case><ops:default><dt>a</dt><dd>b</dd></ops:default></ops:switch></dl>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "default-definition-list.epub", files)
     print(out.relative_to(eb.ROOT))
 

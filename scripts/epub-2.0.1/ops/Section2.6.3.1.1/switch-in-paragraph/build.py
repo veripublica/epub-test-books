@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, an ops:switch stands inside a p, between two runs of text. Its ops:default holds an em. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <p>The value is <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></ops:case><ops:default><em>x</em></ops:default></ops:switch>.</p>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "switch-in-paragraph.epub", files)
     print(out.relative_to(eb.ROOT))
 

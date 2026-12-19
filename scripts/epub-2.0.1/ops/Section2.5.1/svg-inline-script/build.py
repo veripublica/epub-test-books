@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, an inline svg holds a script element. Does a validator reject it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <div><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><script type="text/ecmascript">var a = 1;</script><rect width="40" height="40" fill="gray"/></svg></div>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "svg-inline-script.epub", files)
     print(out.relative_to(eb.ROOT))
 

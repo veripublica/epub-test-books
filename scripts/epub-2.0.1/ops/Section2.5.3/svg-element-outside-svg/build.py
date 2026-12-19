@@ -27,6 +27,7 @@ def main() -> None:
         description='content.xhtml has an SVG rect element directly inside an XHTML div, with no svg around it. Does a validator reject it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <div><rect xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="gray"/></div>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "svg-element-outside-svg.epub", files)
     print(out.relative_to(eb.ROOT))
 

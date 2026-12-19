@@ -118,7 +118,11 @@ changes, the set changes, its README's History says what changed and why,
 and the release notes list it with the issue.
 
 Old verifier outputs are never edited. A new run adds a new file with its
-version; a new difference gets its mark.
+version; a new difference gets its mark. An output belongs to the book as
+built: when a correction changes a book's bytes and a verifier's version is
+the same, that version's output is run again and replaces the old one, and
+the README's History says what changed. The old output stays in the
+repository history and in the releases that carried it.
 
 ## 6. Bundles
 

@@ -125,7 +125,9 @@ scripts/                        AGPL-3.0-only
   changed and why`).
 - The book or books, `<set>.epub`.
 - One output per verifier run: `<book>.epubveri-<version>.txt`,
-  `<book>.epubcheck-<version>.txt`. Never edited after they are published.
+  `<book>.epubcheck-<version>.txt`. Never edited after they are published;
+  replaced only when a correction rebuilds the book at the same verifier
+  version (CONTRIBUTING §5).
 
 ### Inside a book (EPUB 3)
 

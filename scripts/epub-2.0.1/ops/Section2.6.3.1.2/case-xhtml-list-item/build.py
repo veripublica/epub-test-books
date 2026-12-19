@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, an ops:case holds an XHTML li that has no list around it. The ops:default holds a p. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1999/xhtml"><li xmlns="http://www.w3.org/1999/xhtml">a</li></ops:case><ops:default><p>a</p></ops:default></ops:switch>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "case-xhtml-list-item.epub", files)
     print(out.relative_to(eb.ROOT))
 

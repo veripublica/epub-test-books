@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, the ops:case of an ops:switch is empty. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=ov.doc(epub2, '    <ops:switch xmlns:ops="http://www.idpf.org/2007/ops"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"/><ops:default><p>x</p></ops:default></ops:switch>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "case-empty.epub", files)
     print(out.relative_to(eb.ROOT))
 

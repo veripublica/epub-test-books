@@ -8,9 +8,10 @@ For each book, writes next to it:
     <book>.epubveri-<version>.txt    epubveri -i <book> -u --advisory
     <book>.epubcheck-<version>.txt   epubcheck <book> -u
 
-Old outputs are never edited (CONTRIBUTING §5). If a file for this version
-already exists and the new run differs, the script stops and says so, so the
-difference is looked at instead of overwritten. Paths in the output are made
+Old outputs are never edited (CONTRIBUTING §5); a book rebuilt by a
+correction has its output for the same version deleted and run again. If a
+file for this version already exists and the new run differs, the script
+stops and says so, so the difference is looked at instead of overwritten. Paths in the output are made
 relative to the set folder, so the files do not depend on where the
 repository is checked out.
 """

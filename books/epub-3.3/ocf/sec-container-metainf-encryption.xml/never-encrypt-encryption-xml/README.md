@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-META-INF/encryption.xml has one entry, which declares META-INF/encryption.xml itself encrypted with AES-128-CBC. Only the declaration is wrong. The file itself is left as it is, because an encrypted encryption.xml could not be read at all, and the book would then show more than one defect. Everything else is the EPUB 3 template, which raises no finding.
+META-INF/encryption.xml has one entry, which declares META-INF/encryption.xml itself encrypted with AES-128-CBC. The entry refers to a key described in the same file, as encryption.xml requires. Only the declaration is wrong. The file itself is left as it is, because an encrypted encryption.xml could not be read at all, and the book would then show more than one defect. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. encryption.xml must not be encrypted.
 
@@ -47,8 +47,9 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-`META-INF/encryption.xml` is added after `META-INF/container.xml`. It has one `EncryptedData` element, with `EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"` and `CipherReference URI="META-INF/encryption.xml"`. The same build as the three other `never-encrypt-*` sets.
+`META-INF/encryption.xml` is added after `META-INF/container.xml`. It is written as for the AES sets (`_aes_xml()` in `scripts/lib/ocfvariants.py`): one `EncryptedKey` (`Id="EK"`, an RSA-wrapped key named `epub-test-books`) and one `EncryptedData` element, with `EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#aes128-cbc"`, a `KeyInfo` that refers to `#EK`, and `CipherReference URI="META-INF/encryption.xml"`. The same build as the three other `never-encrypt-*` sets.
 
 ## History
 
 - 2026-11-13: First version.
+- 2026-12-19: `META-INF/encryption.xml` now has the `EncryptedKey` that EPUB 3.3's content model for `encryption` requires (#974). Without it the book showed a second defect next to the declaration. The expected result is unchanged.

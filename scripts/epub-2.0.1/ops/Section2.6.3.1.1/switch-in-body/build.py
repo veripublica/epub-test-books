@@ -27,6 +27,7 @@ def main() -> None:
         description='In content.xhtml, an ops:switch with an id stands directly in body. It holds a MathML ops:case and an ops:default with a p. Does a validator accept it?',
         subject="EPUB 2.0.1 content documents")
     files = epub2.package(info, content=epub2.xhtml('Content', '    <div id="content">\n    <h1>Content</h1>\n    </div>\n    <ops:switch xmlns:ops="http://www.idpf.org/2007/ops" id="island"><ops:case required-namespace="http://www.w3.org/1998/Math/MathML"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></ops:case><ops:default><p>x</p></ops:default></ops:switch>'))
+    files = ov.without_doctype(files)
     out = eb.write_epub(info.book_dir / "switch-in-body.epub", files)
     print(out.relative_to(eb.ROOT))
 
