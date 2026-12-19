@@ -92,7 +92,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `p { url(}` and nothing after it: the last byte of the file is the `}`, in UTF-8.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `p { url(}` and nothing after it: the last byte of the file is the `}`, in UTF-8.
 
 ## History
 

@@ -50,7 +50,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@font-face { font-family: "Mini"; src: url(data:font/truetype;charset=utf-8;base64,…); }`, then `p { font-family: "Mini", serif; }`. The data URL holds the two-glyph TrueType font from `scripts/lib/minifont.py`.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@font-face { font-family: "Mini"; src: url(data:font/truetype;charset=utf-8;base64,…); }`, then `p { font-family: "Mini", serif; }`. The data URL holds the two-glyph TrueType font from `scripts/lib/minifont.py`.
 
 ## History
 

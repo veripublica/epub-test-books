@@ -64,7 +64,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml`, `OEBPS/style.css` (`text/css`) holding `p { background-image: url(image.bmp); }`, and `OEBPS/image.bmp` (`image/bmp`), a small gray BMP from `scripts/lib/minimedia.py`, with no fallback. The book differs from its EPUB 3.4 twin only in its package metadata and the in-book explanation.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml`, `OEBPS/style.css` (`text/css`) holding `p { background-image: url(image.bmp); }`, and `OEBPS/image.bmp` (`image/bmp`), a small gray BMP from `scripts/lib/minimedia.py`, with no fallback. The book differs from its EPUB 3.4 twin only in its package metadata and the in-book explanation.
 
 ## History
 

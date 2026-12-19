@@ -45,6 +45,9 @@ USAGE ADV-010 is an `--advisory` finding from epubveri: it says no document uses
 
 In `OEBPS/package.opf`, an `item` for `package.opf` is added.
 
+The item has `fallback="content"`. Its media type is not an OPS Core Media Type, and OPF 2.0.1 section 2.3.1.1 asks such an item for a fallback, so without one the book would show a second defect.
+
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: The added item has `fallback="content"`. Without it the book also broke OPF 2.0.1 section 2.3.1.1, which asks a non-core item for a fallback (#977). The expected result is unchanged.

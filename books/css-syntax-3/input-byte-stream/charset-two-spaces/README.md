@@ -58,7 +58,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml`, `class="x"` on its paragraph, and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` starts with `@charset  "iso-8859-1";`, with two spaces, then `p { margin: 0; }`, all ASCII.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml`, `class="x"` on its paragraph, and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` starts with `@charset  "iso-8859-1";`, with two spaces, then `p { margin: 0; }`, all ASCII.
 
 ## History
 

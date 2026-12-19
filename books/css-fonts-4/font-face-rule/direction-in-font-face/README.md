@@ -60,7 +60,7 @@ Every epubveri finding here is in its default output, except USAGE ADV-002, whic
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@font-face { font-family: x; direction: rtl; }`, in UTF-8.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@font-face { font-family: x; direction: rtl; }`, in UTF-8.
 
 ## History
 

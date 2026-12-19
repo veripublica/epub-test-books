@@ -52,7 +52,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml`, `class="x"` on its paragraph, and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` `@charset "Shift_JIS";`, `p { margin: 0; }` and `.x::before { content: "あ"; }`, all in Shift_JIS.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml`, `class="x"` on its paragraph, and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` `@charset "Shift_JIS";`, `p { margin: 0; }` and `.x::before { content: "あ"; }`, all in Shift_JIS.
 
 ## History
 

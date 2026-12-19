@@ -49,7 +49,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml`, `OEBPS/style.css` (`text/css`) with an `@font-face` rule for `fonts/box.ttf`, and `OEBPS/fonts/box.ttf` (`application/x-font-ttf`), the two-glyph font from `scripts/lib/minifont.py`.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml`, `OEBPS/style.css` (`text/css`) with an `@font-face` rule for `fonts/box.ttf`, and `OEBPS/fonts/box.ttf` (`application/x-font-ttf`), the two-glyph font from `scripts/lib/minifont.py`.
 
 ## History
 

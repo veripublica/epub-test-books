@@ -25,7 +25,7 @@ def main() -> None:
         SET, title='A manifest item with href="?x"',
         description='In package.opf, a manifest item has href="?x". Does a validator reject it?',
         subject="EPUB 2.0.1 package")
-    files = e2.add_item(epub2.package(info), '<item id="extra" href="?x" media-type="application/oebps-package+xml"/>')
+    files = e2.add_item(epub2.package(info), '<item id="extra" href="?x" media-type="application/oebps-package+xml" fallback="content"/>')
     out = eb.write_epub(info.book_dir / "item-href-query-only.epub", files)
     print(out.relative_to(eb.ROOT))
 

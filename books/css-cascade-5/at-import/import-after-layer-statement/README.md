@@ -56,7 +56,7 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" type="text/css" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) and `OEBPS/b.css` (`text/css`) in the manifest. `style.css` holds `@layer a;`, then `@import "b.css";`, then `p { margin: 0; }`; `b.css`, also in the manifest, holds `p { margin: 0; }`, in UTF-8.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) and `OEBPS/b.css` (`text/css`) in the manifest. `style.css` holds `@layer a;`, then `@import "b.css";`, then `p { margin: 0; }`; `b.css`, also in the manifest, holds `p { margin: 0; }`, in UTF-8.
 
 ## History
 

@@ -25,7 +25,7 @@ def main() -> None:
         SET, title='The manifest lists the package document',
         description='The manifest has an item for the package document itself. Does a validator reject it?',
         subject="EPUB 2.0.1 package")
-    files = epub2.package(info); files = e2.add_item(files, '<item id="opf" href="package.opf" media-type="application/oebps-package+xml"/>')
+    files = epub2.package(info); files = e2.add_item(files, '<item id="opf" href="package.opf" media-type="application/oebps-package+xml" fallback="content"/>')
     out = eb.write_epub(info.book_dir / "manifest-lists-package-doc.epub", files)
     print(out.relative_to(eb.ROOT))
 
