@@ -26,7 +26,7 @@ def main() -> None:
         SET, title='A navigation link holding SVG with no title',
         description='An a element in the toc nav holds only inline SVG, and has no title attribute. Does a validator reject it?',
         subject="EPUB 3.3 navigation document")
-    files = nv.label_svg_no_title(pv.nav_has_svg(pv.book_has_image(epub3.package(info))))
+    files = nv.label_svg_no_title(pv.nav_has_svg(pv.book_has_image_no_alt(epub3.package(info))))
     out = eb.write_epub(info.book_dir / "label-svg-no-title.epub", files)
     print(out.relative_to(eb.ROOT))
 

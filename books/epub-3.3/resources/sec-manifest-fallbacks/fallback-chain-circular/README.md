@@ -45,9 +45,10 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-A generated BMP and JPEG are added to the manifest, each with the other as its `fallback`. Nothing references them.
+A generated BMP and JPEG are added to the manifest, each with the other as its `fallback`. Nothing references them. The accessibility metadata says the book has two images without a text alternative, and does not list `alternativeText` among its features.
 
 ## History
 
 - 2026-11-09: First version.
 - 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.
+- 2026-12-19: The accessibility metadata no longer lists `alternativeText`, and the summary says the images have no text alternative; the book has none (#989, reported by paskal).

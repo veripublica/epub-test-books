@@ -1,3 +1,6 @@
 ERROR RSC-006: remote resource 'https://example.com/a.css' is not allowed in this context [OEBPS/style.css:1:9]
-— 1 error(s), 0 warning(s): INVALID
+ERROR RSC-006: remote resource 'https://example.com/a.css' is not allowed in this context [OEBPS/package.opf:30:5]
+WARNING OPF-018: stylesheet declares the "remote-resources" property but uses no remote resource [OEBPS/style.css]
+USAGE OPF-097: 'https://example.com/a.css' is declared in the manifest, but no content document references it [OEBPS/package.opf:30:5]
+— 2 error(s), 1 warning(s): INVALID
 [exit 1]

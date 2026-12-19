@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A foreign spine item with a content document fallback (valid)',
         description='A BMP in the spine has an XHTML document as its manifest fallback. Does a validator accept it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.add_itemref(rv.set_fallback(pv.book_has_image(epub3.package(info, extra=[rv.BMP, rv.extra_doc(epub3)])), "foreign", "extra"), '<itemref idref="foreign"/>')
+    files = rv.add_itemref(rv.set_fallback(pv.book_has_image_no_alt(epub3.package(info, extra=[rv.BMP, rv.extra_doc(epub3)])), "foreign", "extra"), '<itemref idref="foreign"/>')
     out = eb.write_epub(info.book_dir / "spine-foreign-with-fallback.epub", files)
     print(out.relative_to(eb.ROOT))
 

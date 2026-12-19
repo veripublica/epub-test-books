@@ -1,3 +1,4 @@
 ERROR RSC-006: remote resource 'https://example.org/epub-test-books/style.css' is not allowed in this context [OEBPS/content.xhtml:3:1]
-— 1 error(s), 0 warning(s): INVALID
+WARNING OPF-018: the "remote-resources" property is declared but doesn't appear to be needed [OEBPS/content.xhtml:3:1]
+— 1 error(s), 1 warning(s): INVALID
 [exit 1]

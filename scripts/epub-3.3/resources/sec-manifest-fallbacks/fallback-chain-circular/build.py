@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A circular fallback chain',
         description='Two manifest items name each other as fallback. Does a validator reject it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.set_fallback(rv.set_fallback(pv.book_has_image(epub3.package(info, extra=[rv.BMP, rv.JPG])), "foreign", "image"), "image", "foreign")
+    files = rv.set_fallback(rv.set_fallback(pv.book_has_image_no_alt(epub3.package(info, extra=[rv.BMP, rv.JPG]), images=2), "foreign", "image"), "image", "foreign")
     out = eb.write_epub(info.book_dir / "fallback-chain-circular.epub", files)
     print(out.relative_to(eb.ROOT))
 

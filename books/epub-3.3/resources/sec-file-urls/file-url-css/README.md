@@ -34,19 +34,20 @@ Invalid. File URLs are not allowed.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i file-url-css.epub -u --advisory` | ERROR OPF-014, ERROR RSC-030, ERROR RSC-006; INVALID | `file-url-css.epubveri-0.59.0.txt` |
-| epubcheck 5.4.0 | `epubcheck file-url-css.epub -u` | ERROR RSC-030, ERROR OPF-014, ERROR RSC-006; INVALID | `file-url-css.epubcheck-5.4.0.txt` |
+| epubveri 0.59.0 | `epubveri -i file-url-css.epub -u --advisory` | ERROR RSC-030, ERROR RSC-006; INVALID | `file-url-css.epubveri-0.59.0.txt` |
+| epubcheck 5.4.0 | `epubcheck file-url-css.epub -u` | ERROR RSC-030, ERROR RSC-006; INVALID | `file-url-css.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.
 
-The other errors come from the same URL: the tools also treat it as a remote resource.
+RSC-006 comes from the same URL: the tools also treat it as a remote resource.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 
-`OEBPS/style.css` is added to the manifest with a `file:` URL in `url()`, and `content.xhtml` links to it.
+`OEBPS/style.css` is added to the manifest with a `file:` URL in `url()`, and `content.xhtml` links to it. The item of `style.css` has the `remote-resources` property, so the missing property is not a second defect.
 
 ## History
 
 - 2026-11-09: First version.
+- 2026-12-19: `style.css` carries `remote-resources`; without it the book had a second defect, which both verifiers reported as OPF-014 (#988, reported by paskal).

@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='The embed element (valid)',
         description='The content document uses embed for a JPEG, with no scripting. Does a validator accept it?',
         subject="EPUB 3.3 content documents")
-    files = pv.book_has_image(epub3.package(info, content=doc('    <p><embed src="image.jpg" type="image/jpeg"/></p>'), extra=[rv.JPG]))
+    files = pv.book_has_image_no_alt(epub3.package(info, content=doc('    <p><embed src="image.jpg" type="image/jpeg"/></p>'), extra=[rv.JPG]))
     out = eb.write_epub(info.book_dir / "discouraged-embed.epub", files)
     print(out.relative_to(eb.ROOT))
 

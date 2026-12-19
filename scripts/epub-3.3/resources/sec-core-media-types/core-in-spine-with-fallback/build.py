@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A JPEG in the spine with a fallback (valid)',
         description='A JPEG image is in the spine, and its manifest fallback is an XHTML document. Does a validator accept it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.add_itemref(rv.set_fallback(pv.book_has_image(epub3.package(info, extra=[rv.JPG, rv.extra_doc(epub3)])), "image", "extra"), '<itemref idref="image"/>')
+    files = rv.add_itemref(rv.set_fallback(pv.book_has_image_no_alt(epub3.package(info, extra=[rv.JPG, rv.extra_doc(epub3)])), "image", "extra"), '<itemref idref="image"/>')
     out = eb.write_epub(info.book_dir / "core-in-spine-with-fallback.epub", files)
     print(out.relative_to(eb.ROOT))
 

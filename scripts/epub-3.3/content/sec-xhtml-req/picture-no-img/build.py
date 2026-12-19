@@ -27,7 +27,7 @@ def main() -> None:
         description='In content.xhtml, a picture holds a source and no img. Does a validator reject it?',
         subject="EPUB 3.3 content documents")
     files = epub3.package(info, content=epub3.xhtml("Content", pv.section('    <p><picture><source srcset="image.jpg" type="image/jpeg"/></picture></p>')), extra=[("image", "image.jpg", "image/jpeg", "", minijpeg.gray_jpeg())])
-    files = pv.book_has_image(files)
+    files = pv.book_has_image_no_alt(files)
     out = eb.write_epub(info.book_dir / "picture-no-img.epub", files)
     print(out.relative_to(eb.ROOT))
 

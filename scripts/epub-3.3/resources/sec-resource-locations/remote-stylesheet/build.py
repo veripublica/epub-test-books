@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A stylesheet outside the container',
         description='The content document links to a stylesheet at an https URL, listed in the manifest. Does a validator reject it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.add_item(epub3.package(info, content=rv.head_link(doc("    <p>Content.</p>"), rv.REMOTE + "style.css")), f'<item id="remote" href="{rv.REMOTE}style.css" media-type="text/css"/>')
+    files = rv.content_properties(rv.add_item(epub3.package(info, content=rv.head_link(doc("    <p>Content.</p>"), rv.REMOTE + "style.css")), f'<item id="remote" href="{rv.REMOTE}style.css" media-type="text/css"/>'), "remote-resources")  # #988
     out = eb.write_epub(info.book_dir / "remote-stylesheet.epub", files)
     print(out.relative_to(eb.ROOT))
 

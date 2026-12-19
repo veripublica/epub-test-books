@@ -132,6 +132,17 @@ def book_has_image(files: Files) -> Files:
                     "It has one small gray image with a text alternative, no audio or video, and no known hazards.")
 
 
+def book_has_image_no_alt(files: Files, images: int = 1) -> Files:
+    """Make the accessibility metadata true of a book whose image(s) have no
+    text alternative: visual access mode, no alternativeText feature (#989)."""
+    files = _replace(files, '<meta property="schema:accessMode">textual</meta>',
+                     '<meta property="schema:accessMode">textual</meta>\n'
+                     '    <meta property="schema:accessMode">visual</meta>')
+    what = "one small gray image" if images == 1 else "two small gray images"
+    return _replace(files, "It has no images, audio, video or other non-text content, and no known hazards.",
+                    f"It has {what} without a text alternative, no audio or video, and no known hazards.")
+
+
 def nav_has_svg(files: Files) -> Files:
     return _replace(files, ' properties="nav"', ' properties="nav svg"')
 

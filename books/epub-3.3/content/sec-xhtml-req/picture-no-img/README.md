@@ -47,9 +47,10 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-`content.xhtml` holds `<picture><source srcset="image.jpg" type="image/jpeg"/></picture>`. `image.jpg` is a generated 8×8 gray JPEG in the manifest.
+`content.xhtml` holds `<picture><source srcset="image.jpg" type="image/jpeg"/></picture>`. `image.jpg` is a generated 8×8 gray JPEG in the manifest. The accessibility metadata says the book has an image without a text alternative, and does not list `alternativeText` among its features.
 
 ## History
 
 - 2026-12-03: First version.
 - 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.
+- 2026-12-19: The accessibility metadata no longer lists `alternativeText`, and the summary says the image has no text alternative; the book has none (#989, reported by paskal).

@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A manifest item that is its own fallback',
         description='A manifest item names itself as fallback. Does a validator reject it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.set_fallback(pv.book_has_image(epub3.package(info, extra=[rv.BMP])), "foreign", "foreign")
+    files = rv.set_fallback(pv.book_has_image_no_alt(epub3.package(info, extra=[rv.BMP])), "foreign", "foreign")
     out = eb.write_epub(info.book_dir / "fallback-self.epub", files)
     print(out.relative_to(eb.ROOT))
 

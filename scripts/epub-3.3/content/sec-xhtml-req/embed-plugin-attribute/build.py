@@ -27,7 +27,7 @@ def main() -> None:
         description='In content.xhtml, an embed has quality="high". Does a validator accept it?',
         subject="EPUB 3.3 content documents")
     files = epub3.package(info, content=epub3.xhtml("Content", pv.section('    <p><embed src="image.jpg" type="image/jpeg" width="8" height="8" quality="high"/></p>')), extra=[("image", "image.jpg", "image/jpeg", "", minijpeg.gray_jpeg())])
-    files = pv.book_has_image(files)
+    files = pv.book_has_image_no_alt(files)
     out = eb.write_epub(info.book_dir / "embed-plugin-attribute.epub", files)
     print(out.relative_to(eb.ROOT))
 

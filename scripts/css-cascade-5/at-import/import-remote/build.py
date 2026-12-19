@@ -28,8 +28,11 @@ def main() -> None:
         description='style.css holds @import url("https://example.com/a.css");, then p { margin: 0; }. Does a validator reject the book?',
         subject='CSS Cascading and Inheritance Level 5')
     content = rv.head_link(epub3.xhtml("Content", pv.section('    <p class="x">Content.</p>')), "style.css")
-    extra = [("style", "style.css", "text/css", "", CSS.encode("utf-8"))]
+    extra = [("style", "style.css", "text/css", "remote-resources", CSS.encode("utf-8"))]
     files = epub3.package(info, content=content, extra=extra)
+    # #988: the imported sheet is a manifest item and style.css carries remote-resources,
+    # so the location is the only defect.
+    files = rv.add_item(files, '<item id="remote" href="https://example.com/a.css" media-type="text/css"/>')
     out = eb.write_epub(info.book_dir / "import-remote.epub", files)
     print(out.relative_to(eb.ROOT))
 

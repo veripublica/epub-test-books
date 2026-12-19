@@ -27,7 +27,7 @@ def main() -> None:
         SET, title='A navigation image with empty alt',
         description='An a element in the toc nav holds only an image with alt="". Does a validator reject it?',
         subject="EPUB 3.3 navigation document")
-    files = nv.label_img_no_alt(pv.book_has_image(epub3.package(info, extra=[("image", "image.jpg", "image/jpeg", "", minijpeg.gray_jpeg())])))
+    files = nv.label_img_no_alt(pv.book_has_image_no_alt(epub3.package(info, extra=[("image", "image.jpg", "image/jpeg", "", minijpeg.gray_jpeg())])))
     out = eb.write_epub(info.book_dir / "label-img-no-alt.epub", files)
     print(out.relative_to(eb.ROOT))
 

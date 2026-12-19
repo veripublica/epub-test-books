@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A spine fallback chain with no content document',
         description='A BMP in the spine has a manifest fallback, but the chain holds only a JPEG. Does a validator reject it?',
         subject="EPUB 3.3 publication resources")
-    files = rv.add_itemref(rv.set_fallback(pv.book_has_image(epub3.package(info, extra=[rv.BMP, rv.JPG])), "foreign", "image"), '<itemref idref="foreign"/>')
+    files = rv.add_itemref(rv.set_fallback(pv.book_has_image_no_alt(epub3.package(info, extra=[rv.BMP, rv.JPG]), images=2), "foreign", "image"), '<itemref idref="foreign"/>')
     out = eb.write_epub(info.book_dir / "spine-fallback-no-content-doc.epub", files)
     print(out.relative_to(eb.ROOT))
 

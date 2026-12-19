@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='A file URL in a stylesheet',
         description='A stylesheet uses a file URL in url(). Does a validator reject it?',
         subject="EPUB 3.3 publication resources")
-    files = epub3.package(info, content=rv.head_link(doc("    <p>Content.</p>"), "style.css"), extra=[("style", "style.css", "text/css", "", "p { background: url(file:///tmp/x.jpg); }\n")])
+    files = epub3.package(info, content=rv.head_link(doc("    <p>Content.</p>"), "style.css"), extra=[("style", "style.css", "text/css", "remote-resources", "p { background: url(file:///tmp/x.jpg); }\n")])
     out = eb.write_epub(info.book_dir / "file-url-css.epub", files)
     print(out.relative_to(eb.ROOT))
 

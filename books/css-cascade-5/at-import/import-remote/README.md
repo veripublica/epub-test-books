@@ -41,17 +41,20 @@ CSS result: The `@import` is kept; one rule, `p { margin: 0; }`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i import-remote.epub -u --advisory` | ERROR RSC-006; INVALID | `import-remote.epubveri-0.59.0.txt` |
-| epubcheck 5.4.0 | `epubcheck import-remote.epub -u` | ERROR RSC-006; INVALID | `import-remote.epubcheck-5.4.0.txt` |
+| epubveri 0.59.0 | `epubveri -i import-remote.epub -u --advisory` | ERROR RSC-006, ERROR RSC-006, WARNING OPF-018, USAGE OPF-097; INVALID | `import-remote.epubveri-0.59.0.txt` |
+| epubcheck 5.4.0 | `epubcheck import-remote.epub -u` | ERROR RSC-006, WARNING OPF-018; INVALID | `import-remote.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report the same messages.
+Both agree with the expected result, so there is nothing to mark. epubveri reports RSC-006 twice, for the `@import` and for the manifest item; it is one defect seen from two places.
 
-Every epubveri finding here is in its default output. None is an `--advisory` finding.
+WARNING OPF-018, from both, says `style.css` declares `remote-resources` without needing it. The specification requires it: the `@import` refers to a publication resource outside the container, and [D.6.4](https://www.w3.org/TR/epub-33/#sec-remote-resources) asks for the property on the resource that holds such a reference. USAGE OPF-097, from epubveri, says no content document references the remote stylesheet; `style.css` does, and it is not a content document. Neither changes the verdict, so neither carries a mark.
+
+Every epubveri finding here is in its default output, except USAGE OPF-097, which needs `-u`. None is an `--advisory` finding.
 
 ## Build
 
-The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@import url("https://example.com/a.css");`, then `p { margin: 0; }`, in UTF-8.
+The EPUB 3 template, with `<link rel="stylesheet" href="style.css"/>` in the head of `content.xhtml` and `OEBPS/style.css` (`text/css`) in the manifest. `style.css` holds `@import url("https://example.com/a.css");`, then `p { margin: 0; }`, in UTF-8. The imported URL is a manifest item of its own (`text/css`), and the item of `style.css` has the `remote-resources` property, so the location of the imported stylesheet is the only defect.
 
 ## History
 
 - 2026-11-12: First version.
+- 2026-12-19: The imported stylesheet is listed in the manifest, and `style.css` carries `remote-resources`; without them the book had two more defects next to the one it tests (#988, reported by paskal).

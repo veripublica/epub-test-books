@@ -30,7 +30,7 @@ def main() -> None:
         SET, title='An img with no alt',
         description='An img element has no alt attribute and meets none of the exceptions in HTML. Does a validator reject it?',
         subject="EPUB 3.3 content documents")
-    files = pv.book_has_image(epub3.package(info, content=doc('    <p><img src="image.jpg"/></p>'), extra=[rv.JPG]))
+    files = pv.book_has_image_no_alt(epub3.package(info, content=doc('    <p><img src="image.jpg"/></p>'), extra=[rv.JPG]))
     out = eb.write_epub(info.book_dir / "html-img-no-alt.epub", files)
     print(out.relative_to(eb.ROOT))
 

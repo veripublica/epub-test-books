@@ -20,8 +20,8 @@ import packagevariants as pv  # noqa: E402
 import resourcevariants as rv  # noqa: E402
 
 SET = "epub-3.3/media-overlays/sec-smil-audio-elem/audio-wav"
-SMIL = '<?xml version="1.0" encoding="UTF-8"?>\n<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">\n  <body>\n    <par id="par1"><text src="content.xhtml#p1"/><audio src="audio.wav" clipBegin="0:00:00" clipEnd="0:00:03"/></par>\n  </body>\n</smil>\n'
-META = '<meta property="media:duration" refines="#mo">0:00:03</meta>\n    <meta property="media:duration">0:00:03</meta>'
+SMIL = '<?xml version="1.0" encoding="UTF-8"?>\n<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">\n  <body>\n    <par id="par1"><text src="content.xhtml#p1"/><audio src="audio.wav" clipBegin="0:00:00" clipEnd="0:00:00.1"/></par>\n  </body>\n</smil>\n'
+META = '<meta property="media:duration" refines="#mo">0:00:00.1</meta>\n    <meta property="media:duration">0:00:00.1</meta>'
 MEDIA_OVERLAY = ' media-overlay="mo"'
 SMIL_TYPE = 'application/smil+xml'
 AUDIO = 'wav'  # "mp3", "wav" or None

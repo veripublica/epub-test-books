@@ -49,10 +49,11 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-A generated JPEG is added to the manifest, and `content.xhtml` shows it with no `alt`. The accessibility metadata says the book has an image.
+A generated JPEG is added to the manifest, and `content.xhtml` shows it with no `alt`. The accessibility metadata says the book has an image without a text alternative, and does not list `alternativeText` among its features.
 
 ## History
 
 - 2026-11-09: First version, parked.
 - 2026-11-13: Measured on epubveri 0.42.0 and added to the library.
 - 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.
+- 2026-12-19: The accessibility metadata no longer lists `alternativeText`, and the summary says the image has no text alternative; the book has none (#989, reported by paskal).
