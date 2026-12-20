@@ -1,0 +1,3 @@
+ERROR CSS-008: '@namespace' is not a CSS2 at-rule, and no selector in this style sheet uses its prefix 'h': EPUB 2 style sheets must be valid CSS2 [OEBPS/style.css:1:1]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

@@ -52,7 +52,7 @@ Valid. DTBook is one of the two OPS Preferred Vocabularies and an OPS Core Media
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i dtbook-content-document.epub -u --advisory` | no findings; VALID | `dtbook-content-document.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i dtbook-content-document.epub -u --advisory` | no findings; VALID | `dtbook-content-document.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck dtbook-content-document.epub -u` | no findings; VALID | `dtbook-content-document.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

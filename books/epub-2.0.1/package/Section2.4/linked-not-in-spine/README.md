@@ -34,14 +34,12 @@ Invalid. `extra.xhtml` is in the manifest and reachable by a hypertext link from
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i linked-not-in-spine.epub -u --advisory` | ERROR RSC-011, USAGE ADV-010; INVALID | `linked-not-in-spine.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i linked-not-in-spine.epub -u --advisory` | ERROR RSC-011; INVALID | `linked-not-in-spine.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck linked-not-in-spine.epub -u` | ERROR RSC-011; INVALID | `linked-not-in-spine.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark.
 
-USAGE ADV-010 says no document loads `extra.xhtml`; a hyperlink is not a load, so it sees the same file from another side. It does not change the verdict.
-
-Every epubveri finding here is in its default output, except USAGE ADV-010, which is an `--advisory` finding.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 

@@ -4,7 +4,7 @@
 - Built by: `scripts/css-cascade-5/at-import/import-after-layer-between-missing/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error; epubcheck: wrong error
+- Marks: epubcheck: wrong error
 - Asked for by: paskal, in #1026
 - Issue: [#1026](https://github.com/veripublica/epub-test-books/issues/1026)
 - Other clauses: CSS Cascading and Inheritance Level 5 `layer-empty`; CSS Syntax Level 3 `css-stylesheets`; EPUB 3.3 `sec-container-iri`, `sec-css-req`
@@ -59,15 +59,15 @@ CSS result: The first `@import` and `@layer a;` are kept, the second `@import` i
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i import-after-layer-between-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `import-after-layer-between-missing.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i import-after-layer-between-missing.epub -u --advisory` | USAGE ADV-021; VALID | `import-after-layer-between-missing.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck import-after-layer-between-missing.epub -u` | ERROR RSC-007; INVALID | `import-after-layer-between-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. Both report the dropped `@import` as a reference to a missing file (RSC-007).
-
-- **epubveri: wrong error.** No upstream issue. epubveri drops an `@import` that follows a style rule (`import-after-rule-missing`), but not one that follows an `@layer` statement after an earlier `@import`.
+epubveri agrees with the expected result: it drops the `@import` and gives only USAGE ADV-021, an advice that browsers ignore it. epubcheck does not: it reports the dropped `@import` as a reference to a missing file (RSC-007).
 - **epubcheck: wrong error.** The same as in `import-after-rule-missing`, [w3c/epubcheck#1787](https://github.com/w3c/epubcheck/issues/1787).
 
-Every epubveri finding here is in its default output. None is an `--advisory` finding.
+Every epubveri finding here is an `--advisory` finding.
+
+epubveri 0.59.0 reported RSC-007 here and called this book INVALID. 0.60.0, through styloria 0.26.0, is the first release with the fix.
 
 ## Build
 

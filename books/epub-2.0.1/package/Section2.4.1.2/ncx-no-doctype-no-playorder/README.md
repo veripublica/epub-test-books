@@ -36,7 +36,7 @@ Valid. Without a DOCTYPE, OPF 2.0.1 lets the NCX leave `playOrder` out, although
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i ncx-no-doctype-no-playorder.epub -u --advisory` | no findings; VALID | `ncx-no-doctype-no-playorder.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i ncx-no-doctype-no-playorder.epub -u --advisory` | no findings; VALID | `ncx-no-doctype-no-playorder.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck ncx-no-doctype-no-playorder.epub -u` | no findings; VALID | `ncx-no-doctype-no-playorder.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

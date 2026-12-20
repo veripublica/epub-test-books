@@ -41,7 +41,7 @@ The URL rules decide it before the package-document rule does. Parsed against `p
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i item-href-query-only.epub -u --advisory` | ERROR OPF-099, ERROR RSC-033, USAGE OPF-097; INVALID | `item-href-query-only.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i item-href-query-only.epub -u --advisory` | ERROR OPF-099, ERROR RSC-033, USAGE OPF-097; INVALID | `item-href-query-only.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-query-only.epub -u` | ERROR RSC-033, ERROR OPF-099, USAGE OPF-097; INVALID | `item-href-query-only.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

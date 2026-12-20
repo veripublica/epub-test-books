@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.5/tours-site-css/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #1064
 - Issue: [#1064](https://github.com/veripublica/epub-test-books/issues/1064)
 
@@ -34,15 +34,16 @@ Invalid. `style.css` is in the manifest but is not an OPS Content Document. It i
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i tours-site-css.epub -u --advisory` | USAGE ADV-010; VALID | `tours-site-css.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i tours-site-css.epub -u --advisory` | ERROR SPEC-017, USAGE ADV-010; INVALID | `tours-site-css.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck tours-site-css.epub -u` | no findings; VALID | `tours-site-css.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: neither checks what a `tours` `site` points to. epubveri's only finding, USAGE ADV-010, says no document loads `style.css`, which is true: only the `site` refers to it.
+epubveri agrees with the expected result: SPEC-017 is a `site` that points to a style sheet, not an OPS Content Document. Its USAGE ADV-010 says no document loads `style.css`, which is true: only the `site` refers to it. epubcheck does not: it does not check what a `tours` `site` points to.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
-Every epubveri finding here is an `--advisory` finding.
+Every epubveri finding here is in its default output, except USAGE ADV-010, which is an `--advisory` finding.
+
+epubveri 0.59.0 gave only USAGE ADV-010 here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

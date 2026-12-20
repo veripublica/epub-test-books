@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/media-overlays/sec-smil-seq-elem/seq-empty/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed
+- Marks: none
 - Asked for by: paskal, in #998
 - Issue: [#998](https://github.com/veripublica/epub-test-books/issues/998)
 
@@ -34,14 +34,14 @@ Invalid. The `seq` holds neither a `par` nor a `seq`. `body-empty` tests the sam
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i seq-empty.epub -u --advisory` | no findings; VALID | `seq-empty.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i seq-empty.epub -u --advisory` | ERROR RSC-005; INVALID | `seq-empty.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck seq-empty.epub -u` | ERROR RSC-005; INVALID | `seq-empty.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result. epubveri does not: it reports nothing. epubcheck reports the content model, "element \"seq\" incomplete; expected element \"par\" or \"seq\"" (RSC-005).
-
-- **epubveri: missed.** No upstream issue.
+Both agree with the expected result, so there is nothing to mark. They report the same messages. epubcheck reports the content model, "element \"seq\" incomplete; expected element \"par\" or \"seq\"" (RSC-005).
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

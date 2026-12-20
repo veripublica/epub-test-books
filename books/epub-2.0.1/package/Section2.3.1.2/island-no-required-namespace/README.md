@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.3.1.2/island-no-required-namespace/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed, wrong error; epubcheck: missed, wrong error
+- Marks: epubcheck: missed, wrong error
 - Asked for by: paskal, in #1033
 - Issue: [#1033](https://github.com/veripublica/epub-test-books/issues/1033)
 
@@ -34,17 +34,16 @@ Invalid. The item is an Out-Of-Line XML Island (an XML document whose media type
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i island-no-required-namespace.epub -u --advisory` | ERROR OPF-043, USAGE ADV-003; INVALID | `island-no-required-namespace.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i island-no-required-namespace.epub -u --advisory` | ERROR SPEC-010; INVALID | `island-no-required-namespace.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck island-no-required-namespace.epub -u` | ERROR OPF-043; INVALID | `island-no-required-namespace.epubcheck-5.4.0.txt` |
 
-Both call the book invalid, but for the wrong reason. Neither reports the defect the book tests, the missing `required-namespace`. The only error each gives is OPF-043, a spine item with no fallback, the same message both give for the valid twin `island-fallback-style`, where it is marked wrong error: the island has `fallback-style`, the fallback OPF 2.0.1 Section 2.3.1.2 allows.
+epubveri agrees with the expected result: SPEC-010 is the missing `required-namespace`. epubcheck calls the book invalid, but for the wrong reason. It does not report the defect the book tests. Its only error is OPF-043, a spine item with no fallback, the same message it gives for the valid twin `island-fallback-style`, where it is marked wrong error: the island has `fallback-style`, the fallback OPF 2.0.1 Section 2.3.1.2 allows.
 
-- **epubveri: missed, wrong error.** No upstream issue.
 - **epubcheck: missed, wrong error.** No upstream issue.
 
-USAGE ADV-003 says no vocabulary the document can use has a `note` element. It reads `note.css` as if it applied to XHTML; it is the `fallback-style` of `note.xml`, whose element it styles. It is an advice and does not change the verdict.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
-Every epubveri finding here is in its default output, except USAGE ADV-003, which is an `--advisory` finding.
+epubveri 0.59.0 reported OPF-043 and USAGE ADV-003 here, for the wrong reason. 0.60.0 is the first release with the fix.
 
 ## Build
 

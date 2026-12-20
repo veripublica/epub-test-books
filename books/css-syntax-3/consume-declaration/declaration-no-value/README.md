@@ -49,7 +49,7 @@ CSS result: One rule, `p { }`, with no declarations. The parser drops `font-weig
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i declaration-no-value.epub -u --advisory` | no findings; VALID | `declaration-no-value.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i declaration-no-value.epub -u --advisory` | no findings; VALID | `declaration-no-value.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck declaration-no-value.epub -u` | ERROR CSS-008; INVALID | `declaration-no-value.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports the declaration with no value as an error (CSS-008).

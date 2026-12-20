@@ -39,7 +39,7 @@ Invalid. The property appears twice; the cardinality allows it once. The library
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i cover-image-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `cover-image-twice.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i cover-image-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `cover-image-twice.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck cover-image-twice.epub -u` | ERROR RSC-005; INVALID | `cover-image-twice.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

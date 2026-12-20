@@ -34,7 +34,7 @@ Invalid. The class properties must not be used with `refines`. `active-class-ref
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i playback-active-class-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `playback-active-class-refines.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i playback-active-class-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `playback-active-class-refines.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck playback-active-class-refines.epub -u` | ERROR RSC-005; INVALID | `playback-active-class-refines.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

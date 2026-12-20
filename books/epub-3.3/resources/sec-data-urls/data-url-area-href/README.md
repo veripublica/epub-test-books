@@ -36,7 +36,7 @@ Invalid. The `area` is not inside an `iframe`. The data URL holds a JPEG, a core
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i data-url-area-href.epub -u --advisory` | ERROR RSC-029, ERROR RSC-010; INVALID | `data-url-area-href.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i data-url-area-href.epub -u --advisory` | ERROR RSC-029, ERROR RSC-010; INVALID | `data-url-area-href.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck data-url-area-href.epub -u` | ERROR RSC-029, ERROR RSC-010; INVALID | `data-url-area-href.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

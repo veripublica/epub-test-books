@@ -36,7 +36,7 @@ Invalid. `application/smil+xml` is an XML-based media type, and ISO-8859-1 is ne
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i smil-iso-8859-1.epub -u --advisory` | ERROR RSC-028; INVALID | `smil-iso-8859-1.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i smil-iso-8859-1.epub -u --advisory` | ERROR RSC-028; INVALID | `smil-iso-8859-1.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck smil-iso-8859-1.epub -u` | ERROR RSC-028; INVALID | `smil-iso-8859-1.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message, RSC-028. epubveri's wording says EPUB requires UTF-8; section 3.9 also allows UTF-16, which does not change the verdict here.

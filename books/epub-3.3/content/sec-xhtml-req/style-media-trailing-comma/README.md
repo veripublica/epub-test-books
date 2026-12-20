@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/style-media-trailing-comma/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error
+- Marks: none
 - Asked for by: epubveri, for the HTML attributes with a syntax of their own that it reads since 0.54.0
 - Issue: [#858](https://github.com/veripublica/epub-test-books/issues/858)
 - Other clauses: Media Queries Level 4 `mq-syntax`, CSS Syntax Level 3 `parse-comma-separated-list-of-component-values`
@@ -57,14 +57,14 @@ The Editor's Draft of 24 December 2021 (section 5.3.11) repeated the step after 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-trailing-comma.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | no findings; VALID | `style-media-trailing-comma.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-trailing-comma.epub -u` | no findings; VALID | `style-media-trailing-comma.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result: it reports nothing. epubveri does not: it reports the trailing comma as an empty media query (RSC-005).
-
-- **epubveri: wrong error.** It follows the earlier CSS Syntax text; reported to epubveri by note.
+Both agree with the expected result, so there is nothing to mark. Both report nothing.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 reported the trailing comma as an empty media query (RSC-005) here and called this book INVALID, following the earlier CSS Syntax text. 0.60.0, through styloria 0.26.0, is the first release with the fix.
 
 ## Build
 

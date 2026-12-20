@@ -39,7 +39,7 @@ Invalid. `image/png` is an OPS Core Media Type whose reference is RFC 2083, the 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i jpeg-declared-png.epub -u --advisory` | ERROR OPF-029, WARNING PKG-022; INVALID | `jpeg-declared-png.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i jpeg-declared-png.epub -u --advisory` | ERROR OPF-029, WARNING PKG-022; INVALID | `jpeg-declared-png.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck jpeg-declared-png.epub -u` | ERROR OPF-029, WARNING PKG-022; INVALID | `jpeg-declared-png.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages: OPF-029 for bytes that do not match `image/png`, and WARNING PKG-022 because the file's extension, `.png`, does not match its actual format, JPEG. The warning is true of the file and does not change the verdict.

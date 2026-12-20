@@ -44,7 +44,7 @@ The EPUB bullet allows a `body`, but an XHTML content document must also meet HT
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i foreignobject-body-inline.epub -u --advisory` | ERROR RSC-005; INVALID | `foreignobject-body-inline.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i foreignobject-body-inline.epub -u --advisory` | ERROR RSC-005; INVALID | `foreignobject-body-inline.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck foreignobject-body-inline.epub -u` | ERROR RSC-005; INVALID | `foreignobject-body-inline.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

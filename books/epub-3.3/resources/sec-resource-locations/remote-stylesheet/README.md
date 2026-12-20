@@ -34,12 +34,12 @@ Invalid. Stylesheets are not among the types that may be outside the container.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i remote-stylesheet.epub -u --advisory` | ERROR RSC-006, WARNING OPF-018; INVALID | `remote-stylesheet.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i remote-stylesheet.epub -u --advisory` | ERROR RSC-006; INVALID | `remote-stylesheet.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck remote-stylesheet.epub -u` | ERROR RSC-006, WARNING OPF-018; INVALID | `remote-stylesheet.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report the same messages.
+Both agree with the expected result, so there is nothing to mark.
 
-WARNING OPF-018 says `content.xhtml` declares `remote-resources` without needing it. The specification requires it: the `link` refers to a publication resource outside the container, and [D.6.4](https://www.w3.org/TR/epub-33/#sec-remote-resources) asks for the property on the resource that holds such a reference. The warning does not change the verdict, so it carries no mark.
+WARNING OPF-018, from epubcheck, says `content.xhtml` declares `remote-resources` without needing it. The specification requires it: the `link` refers to a publication resource outside the container, and [D.6.4](https://www.w3.org/TR/epub-33/#sec-remote-resources) asks for the property on the resource that holds such a reference. The warning does not change the verdict, so it carries no mark.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

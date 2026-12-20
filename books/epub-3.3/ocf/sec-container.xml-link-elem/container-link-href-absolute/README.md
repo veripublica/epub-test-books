@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/ocf/sec-container.xml-link-elem/container-link-href-absolute/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #1070
 - Issue: [#1070](https://github.com/veripublica/epub-test-books/issues/1070)
 - Other clauses: URL Living Standard `path-relative-scheme-less-url-string`, `path-relative-url-string`
@@ -43,15 +43,16 @@ Invalid. `/OEBPS/package.opf` starts with U+002F (/), so it is not a path-relati
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i container-link-href-absolute.epub -u --advisory` | no findings; VALID | `container-link-href-absolute.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i container-link-href-absolute.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-href-absolute.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-link-href-absolute.epub -u` | no findings; VALID | `container-link-href-absolute.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing. Neither checks the form of a `link` `href` in `container.xml`, though both reject the same value in a `rootfile` (`rootfile-full-path-absolute`).
+epubveri agrees with the expected result: RSC-005 is a `link` `href` that starts with `/`. epubcheck does not: it reports nothing. It does not check the form of a `link` `href` in `container.xml`, though it rejects the same value in a `rootfile` (`rootfile-full-path-absolute`).
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

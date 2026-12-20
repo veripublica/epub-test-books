@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/resources/sec-xml-constraints/xml-data-not-well-formed/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #1066
 - Issue: [#1066](https://github.com/veripublica/epub-test-books/issues/1066)
 - Other clauses: RFC 7303 section 9.6
@@ -45,15 +45,16 @@ No book in the library has an exempt XML data file that is not well-formed.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i xml-data-not-well-formed.epub -u --advisory` | USAGE OPF-097; VALID | `xml-data-not-well-formed.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i xml-data-not-well-formed.epub -u --advisory` | FATAL RSC-016, USAGE OPF-097; INVALID | `xml-data-not-well-formed.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck xml-data-not-well-formed.epub -u` | USAGE OPF-097; VALID | `xml-data-not-well-formed.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: neither parses `note.xml`. Their only finding, USAGE OPF-097, says no content document references `note.xml`; `script.js` fetches it, which neither follows. It does not change the verdict.
+epubveri agrees with the expected result: FATAL RSC-016 is `note.xml`, which is not well-formed. epubcheck does not: it does not parse `note.xml`. Both give USAGE OPF-097, which says no content document references `note.xml`; `script.js` fetches it, which neither follows. It does not change the verdict.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
-Every epubveri finding here is in its default output. None is an `--advisory` finding.
+Every epubveri finding here is in its default output, except USAGE OPF-097, which needs `-u`. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave only USAGE OPF-097 here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

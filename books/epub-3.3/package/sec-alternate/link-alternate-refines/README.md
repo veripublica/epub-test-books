@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/sec-alternate/link-alternate-refines/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #1048
 - Issue: [#1048](https://github.com/veripublica/epub-test-books/issues/1048)
 
@@ -36,15 +36,16 @@ Invalid. The `refines` resolves, so the keyword's own rule is the only defect. `
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i link-alternate-refines.epub -u --advisory` | no findings; VALID | `link-alternate-refines.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i link-alternate-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `link-alternate-refines.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-alternate-refines.epub -u` | no findings; VALID | `link-alternate-refines.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing. Both reject `refines` on a `record` link (`link-record-refines`), but not on an `alternate` link.
+epubveri agrees with the expected result: RSC-005 is `refines` on an `alternate` link. epubcheck does not: it reports nothing. It rejects `refines` on a `record` link (`link-record-refines`), but not on an `alternate` link.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

@@ -39,7 +39,7 @@ Invalid. The "Extends" field of `title-type` names `dc:title` and makes no excep
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i title-type-no-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `title-type-no-refines.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i title-type-no-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `title-type-no-refines.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck title-type-no-refines.epub -u` | ERROR RSC-005; INVALID | `title-type-no-refines.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

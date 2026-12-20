@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/sec-metadata-last-modified/modified-refines-item/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error
+- Marks: none
 - Asked for by: paskal, in #996
 - Issue: [#996](https://github.com/veripublica/epub-test-books/issues/996)
 
@@ -36,14 +36,14 @@ Valid. One `dcterms:modified` describes the publication; the second has a `refin
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i modified-refines-item.epub -u --advisory` | ERROR RSC-005; INVALID | `modified-refines-item.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i modified-refines-item.epub -u --advisory` | no findings; VALID | `modified-refines-item.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck modified-refines-item.epub -u` | no findings; VALID | `modified-refines-item.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result. epubveri does not: it reports ERROR RSC-005, "package metadata must have exactly one dcterms:modified meta element": it counts the `dcterms:modified` that refines `content` as a second one for the publication.
-
-- **epubveri: wrong error.** No upstream issue.
+Both agree with the expected result, so there is nothing to mark. Both report nothing.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 reported ERROR RSC-005, "package metadata must have exactly one dcterms:modified meta element", here and called this book INVALID: it counted the `dcterms:modified` that refines `content` as a second one for the publication. 0.60.0 is the first release with the fix.
 
 ## Build
 

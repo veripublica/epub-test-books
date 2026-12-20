@@ -43,7 +43,7 @@ Invalid. In XML an ampersand in an attribute value must start a reference that e
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i href-entity-no-semicolon.epub -u --advisory` | FATAL RSC-016; INVALID | `href-entity-no-semicolon.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i href-entity-no-semicolon.epub -u --advisory` | FATAL RSC-016; INVALID | `href-entity-no-semicolon.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck href-entity-no-semicolon.epub -u` | FATAL RSC-016; INVALID | `href-entity-no-semicolon.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

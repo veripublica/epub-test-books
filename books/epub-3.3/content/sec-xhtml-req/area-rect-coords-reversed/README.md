@@ -38,7 +38,7 @@ Invalid. The first number, 5, is not less than the third, 0. The second, 0, is l
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i area-rect-coords-reversed.epub -u --advisory` | ERROR RSC-005; INVALID | `area-rect-coords-reversed.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i area-rect-coords-reversed.epub -u --advisory` | ERROR RSC-005; INVALID | `area-rect-coords-reversed.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck area-rect-coords-reversed.epub -u` | no findings; VALID | `area-rect-coords-reversed.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

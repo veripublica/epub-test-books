@@ -51,7 +51,7 @@ Invalid. The `img` has no `loading` attribute, so its loading attribute is in th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i img-sizes-auto-eager.epub -u --advisory` | ERROR RSC-005; INVALID | `img-sizes-auto-eager.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i img-sizes-auto-eager.epub -u --advisory` | ERROR RSC-005; INVALID | `img-sizes-auto-eager.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck img-sizes-auto-eager.epub -u` | no findings; VALID | `img-sizes-auto-eager.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

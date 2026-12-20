@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section1.4.1.2/stylesheet-opf-extension/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #994
 - Issue: [#994](https://github.com/veripublica/epub-test-books/issues/994)
 
@@ -34,15 +34,16 @@ Invalid. `style.opf` is in the manifest, so it is a file in the Publication, and
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i stylesheet-opf-extension.epub -u --advisory` | no findings; VALID | `stylesheet-opf-extension.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i stylesheet-opf-extension.epub -u --advisory` | ERROR SPEC-014; INVALID | `stylesheet-opf-extension.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stylesheet-opf-extension.epub -u` | no findings; VALID | `stylesheet-opf-extension.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: SPEC-014 is a manifest item other than the package document with the `.opf` extension. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

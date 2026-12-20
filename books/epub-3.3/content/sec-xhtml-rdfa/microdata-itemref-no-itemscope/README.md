@@ -42,7 +42,7 @@ Invalid. itemref must not be specified on an element that has no itemscope attri
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i microdata-itemref-no-itemscope.epub -u --advisory` | ERROR RSC-005; INVALID | `microdata-itemref-no-itemscope.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i microdata-itemref-no-itemscope.epub -u --advisory` | ERROR RSC-005; INVALID | `microdata-itemref-no-itemscope.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck microdata-itemref-no-itemscope.epub -u` | no findings; VALID | `microdata-itemref-no-itemscope.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it gives no finding.

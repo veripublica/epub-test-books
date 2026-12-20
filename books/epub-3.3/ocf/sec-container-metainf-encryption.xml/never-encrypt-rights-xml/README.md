@@ -43,7 +43,7 @@ Invalid. `META-INF/rights.xml` is on the list of files that must not be encrypte
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i never-encrypt-rights-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `never-encrypt-rights-xml.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i never-encrypt-rights-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `never-encrypt-rights-xml.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck never-encrypt-rights-xml.epub -u` | no findings; VALID | `never-encrypt-rights-xml.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

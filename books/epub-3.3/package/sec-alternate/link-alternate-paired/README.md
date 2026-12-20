@@ -36,7 +36,7 @@ Invalid. `alternate` is paired with `record`. `record` is chosen as the second k
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i link-alternate-paired.epub -u --advisory` | ERROR OPF-089; INVALID | `link-alternate-paired.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i link-alternate-paired.epub -u --advisory` | ERROR OPF-089; INVALID | `link-alternate-paired.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-alternate-paired.epub -u` | ERROR OPF-089; INVALID | `link-alternate-paired.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

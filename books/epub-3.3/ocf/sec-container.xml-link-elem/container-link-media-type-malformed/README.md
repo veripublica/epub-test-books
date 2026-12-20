@@ -48,7 +48,7 @@ Invalid. RFC 2046 gives a media type as a type and a subtype, and RFC 2045, to w
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i container-link-media-type-malformed.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-media-type-malformed.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i container-link-media-type-malformed.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-media-type-malformed.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-link-media-type-malformed.epub -u` | ERROR RSC-005; INVALID | `container-link-media-type-malformed.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

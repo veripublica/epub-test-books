@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/media-overlays/sec-smil-par-elem/par-no-text/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed
+- Marks: none
 - Asked for by: the maintainer, to start the media overlays section
 - Issue: [#444](https://github.com/veripublica/epub-test-books/issues/444)
 
@@ -34,14 +34,14 @@ Invalid. `par` must hold exactly one `text`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i par-no-text.epub -u --advisory` | no findings; VALID | `par-no-text.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i par-no-text.epub -u --advisory` | ERROR RSC-005; INVALID | `par-no-text.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck par-no-text.epub -u` | ERROR RSC-005; INVALID | `par-no-text.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result: RSC-005 is a `par` with no `text`. epubveri does not: it accepts the book.
-
-- **epubveri: missed.** epubveri does not check this part of the SMIL content model. Until 2026-12-19 its only error here was MED_013, which came from how the book was built, not from the defect (#975).
+Both agree with the expected result, so there is nothing to mark. They report the same messages: RSC-005 is a `par` with no `text`.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 accepted this book. Until 2026-12-19 its only error here was MED_013, which came from how the book was built, not from the defect (#975). 0.60.0 is the first release with the fix.
 
 ## Build
 

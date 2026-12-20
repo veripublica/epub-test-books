@@ -43,7 +43,7 @@ Invalid. A `style` element in an OPS document names its language with `type`, an
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i style-element-property-not-css2.epub -u --advisory` | ERROR CSS-008; INVALID | `style-element-property-not-css2.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i style-element-property-not-css2.epub -u --advisory` | ERROR CSS-008; INVALID | `style-element-property-not-css2.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-element-property-not-css2.epub -u` | no findings; VALID | `style-element-property-not-css2.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it accepts `column-count` in the `style` element.

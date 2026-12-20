@@ -34,7 +34,7 @@ Valid. The clause names two allowed values; `mathml-annotation-content` uses the
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i mathml-annotation-content-mime.epub -u --advisory` | no findings; VALID | `mathml-annotation-content-mime.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i mathml-annotation-content-mime.epub -u --advisory` | no findings; VALID | `mathml-annotation-content-mime.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck mathml-annotation-content-mime.epub -u` | no findings; VALID | `mathml-annotation-content-mime.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

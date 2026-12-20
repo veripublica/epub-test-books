@@ -1,0 +1,4 @@
+ERROR PKG-013: container.xml declares more than one rootfile outside of EPUB 3 Multiple Renditions
+WARNING RSC-017: at least one rendition selection attribute should be specified for each non-first rootfile element [META-INF/container.xml:5:5]
+— 1 error(s), 1 warning(s): INVALID
+[exit 1]

@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/content/sec-xhtml-req/srcset-width-not-natural/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #993
 - Issue: [#993](https://github.com/veripublica/epub-test-books/issues/993)
 
@@ -38,15 +38,16 @@ Invalid. The JPEG has a natural width of 8 pixels, and the descriptor says 16. E
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i srcset-width-not-natural.epub -u --advisory` | no findings; VALID | `srcset-width-not-natural.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i srcset-width-not-natural.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-width-not-natural.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-width-not-natural.epub -u` | no findings; VALID | `srcset-width-not-natural.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: RSC-005 is a width descriptor that does not match the image's natural width. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

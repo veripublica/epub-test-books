@@ -34,10 +34,10 @@ Invalid. A path that starts with `/` is path-absolute, not path-rootless.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i rootfile-absolute-path.epub -u --advisory` | FATAL OPF-002; INVALID | `rootfile-absolute-path.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i rootfile-absolute-path.epub -u --advisory` | ERROR RSC-026; INVALID | `rootfile-absolute-path.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rootfile-absolute-path.epub -u` | ERROR RSC-026; INVALID | `rootfile-absolute-path.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report different messages but reach the same verdict.
+Both agree with the expected result, so there is nothing to mark. They report the same messages.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

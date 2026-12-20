@@ -47,7 +47,7 @@ Valid. Video is on the list. Video is an exempt resource and needs no fallback, 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i remote-video.epub -u --advisory` | no findings; VALID | `remote-video.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i remote-video.epub -u --advisory` | no findings; VALID | `remote-video.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck remote-video.epub -u` | no findings; VALID | `remote-video.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

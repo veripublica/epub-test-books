@@ -41,7 +41,7 @@ Invalid. The definition of `link` makes `rel` required, and `container.xml` must
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i container-link-no-rel.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-no-rel.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i container-link-no-rel.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-no-rel.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-link-no-rel.epub -u` | ERROR RSC-005; INVALID | `container-link-no-rel.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

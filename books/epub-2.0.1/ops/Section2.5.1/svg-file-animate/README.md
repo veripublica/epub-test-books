@@ -41,7 +41,7 @@ Invalid. `animate` is an SVG animation element, and the sentence is about SVG in
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i svg-file-animate.epub -u --advisory` | ERROR RSC-005; INVALID | `svg-file-animate.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i svg-file-animate.epub -u --advisory` | ERROR RSC-005; INVALID | `svg-file-animate.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-file-animate.epub -u` | no findings; VALID | `svg-file-animate.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

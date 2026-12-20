@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/ops/Section2.5.1/dtbook-inline-svg/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed
+- Marks: none
 - Asked for by: paskal, in #1036
 - Issue: [#1036](https://github.com/veripublica/epub-test-books/issues/1036)
 - Other clauses: OPS 2.0.1 `Section1.4.1.1`
@@ -39,16 +39,16 @@ Invalid. The document is DTBook and holds inline SVG. Z39.86-2005 section 4.1 al
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i dtbook-inline-svg.epub -u --advisory` | no findings; VALID | `dtbook-inline-svg.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i dtbook-inline-svg.epub -u --advisory` | ERROR SPEC-013; INVALID | `dtbook-inline-svg.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck dtbook-inline-svg.epub -u` | ERROR RSC-005; INVALID | `dtbook-inline-svg.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result. epubveri does not: it reports nothing.
+Both agree with the expected result, so there is nothing to mark. epubveri reports the OPS rule: SPEC-013, inline SVG in a DTBook document.
 
 epubcheck's reason is the DTD, not OPS: "element \"svg\" not allowed anywhere" (RSC-005). It checks DTBook with a schema of its own, which does not read the internal subset that adds `svg` to the `externalblock` hook. The verdict is the expected one, so it carries no mark.
 
-- **epubveri: missed.** No upstream issue.
-
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave no finding here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 

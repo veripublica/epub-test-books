@@ -43,10 +43,10 @@ Invalid. A value starting with `/` is a path-absolute-URL string, not a path-rel
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i rootfile-full-path-absolute.epub -u --advisory` | FATAL OPF-002; INVALID | `rootfile-full-path-absolute.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i rootfile-full-path-absolute.epub -u --advisory` | ERROR RSC-026; INVALID | `rootfile-full-path-absolute.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rootfile-full-path-absolute.epub -u` | ERROR RSC-026; INVALID | `rootfile-full-path-absolute.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. epubcheck reports the URL form (RSC-026). epubveri stops with FATAL OPF-002, "OPF package document not found": it does not parse the value against the container root URL, which would find the package document, but its verdict rests on the leading slash all the same.
+Both agree with the expected result, so there is nothing to mark. They report the same messages: RSC-026 is the URL form.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

@@ -45,7 +45,7 @@ Invalid. A character reference must name a character that XML allows, and U+D800
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i charref-surrogate-hex.epub -u --advisory` | FATAL RSC-016; INVALID | `charref-surrogate-hex.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i charref-surrogate-hex.epub -u --advisory` | FATAL RSC-016; INVALID | `charref-surrogate-hex.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck charref-surrogate-hex.epub -u` | FATAL RSC-016; INVALID | `charref-surrogate-hex.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

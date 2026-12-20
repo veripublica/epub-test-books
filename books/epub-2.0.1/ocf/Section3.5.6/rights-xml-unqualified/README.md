@@ -34,7 +34,7 @@ Valid. The file is well-formed and uses no namespace prefix, so it meets the MUS
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i rights-xml-unqualified.epub -u --advisory` | no findings; VALID | `rights-xml-unqualified.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i rights-xml-unqualified.epub -u --advisory` | no findings; VALID | `rights-xml-unqualified.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rights-xml-unqualified.epub -u` | no findings; VALID | `rights-xml-unqualified.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

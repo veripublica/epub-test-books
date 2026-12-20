@@ -34,7 +34,7 @@ Invalid. The first package document conforms to EPUB 3.3 and the second to EPUB 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i rootfile-second-epub2.epub -u --advisory` | ERROR PKG-013, WARNING RSC-017; INVALID | `rootfile-second-epub2.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i rootfile-second-epub2.epub -u --advisory` | ERROR PKG-013, WARNING RSC-017; INVALID | `rootfile-second-epub2.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rootfile-second-epub2.epub -u` | WARNING RSC-019, WARNING RSC-017, ERROR RSC-005, ERROR RSC-005, ERROR RSC-005, ERROR RSC-005, USAGE OBS-001, USAGE OBS-001, USAGE OBS-001, USAGE OBS-001, USAGE OBS-001, USAGE OBS-001, USAGE OBS-001, ERROR RSC-005, ERROR RSC-005, ERROR HTM-004, ERROR RSC-005, ERROR HTM-004, ERROR RSC-005, USAGE OBS-001; INVALID | `rootfile-second-epub2.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. epubveri reports the mix of renditions (PKG-013). epubcheck checks `OEBPS2/package.opf` and its documents against EPUB 3 and reports what EPUB 2 allows and EPUB 3 does not, starting with `version="2.0"` (RSC-005, HTM-004, OBS-001).

@@ -51,7 +51,7 @@ Invalid. A path segment cannot hold `?`; the URL Standard adds the query only at
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i item-href-query.epub -u --advisory` | ERROR RSC-033; INVALID | `item-href-query.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i item-href-query.epub -u --advisory` | ERROR RSC-033; INVALID | `item-href-query.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck item-href-query.epub -u` | ERROR RSC-033; INVALID | `item-href-query.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

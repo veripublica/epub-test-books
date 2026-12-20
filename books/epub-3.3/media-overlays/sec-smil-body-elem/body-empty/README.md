@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/media-overlays/sec-smil-body-elem/body-empty/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed
+- Marks: none
 - Asked for by: the maintainer, to start the media overlays section
 - Issue: [#440](https://github.com/veripublica/epub-test-books/issues/440)
 
@@ -34,14 +34,14 @@ Invalid. `body` must hold at least one `par` or `seq`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i body-empty.epub -u --advisory` | USAGE OPF-097; VALID | `body-empty.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i body-empty.epub -u --advisory` | ERROR RSC-005, USAGE OPF-097; INVALID | `body-empty.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck body-empty.epub -u` | ERROR RSC-005, USAGE OPF-097; INVALID | `body-empty.epubcheck-5.4.0.txt` |
 
-epubcheck agrees with the expected result: RSC-005 is an empty `body`. epubveri does not: it accepts the book.
+Both agree with the expected result, so there is nothing to mark. They report the same messages: RSC-005 is an empty `body`.
 
-- **epubveri: missed.** epubveri does not check this part of the SMIL content model. Until 2026-12-19 its only error here was MED_013, which came from how the book was built, not from the defect (#975).
+Every epubveri finding here is in its default output, except USAGE OPF-097, which needs `-u`. None is an `--advisory` finding.
 
-Every epubveri finding here is in its default output. None is an `--advisory` finding.
+epubveri 0.59.0 accepted this book. Until 2026-12-19 its only error here was MED_013, which came from how the book was built, not from the defect (#975). 0.60.0 is the first release with the fix.
 
 ## Build
 

@@ -45,7 +45,7 @@ Valid. Section 5.9 lets an EPUB creator include an NCX, the spine's `toc` attrib
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i legacy-ncx.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-ncx.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i legacy-ncx.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-ncx.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck legacy-ncx.epub -u` | USAGE OBS-001; VALID | `legacy-ncx.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report USAGE OBS-001, "outdated", for the NCX. The note in section 5.9 says checkers "should not alert EPUB creators about the presence of legacy features"; the note is not normative, and a usage message does not change the verdict.

@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/ops/Section3.4/font-face-unicode-range/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: paskal, in #1038
 - Issue: [#1038](https://github.com/veripublica/epub-test-books/issues/1038)
 
@@ -43,15 +43,16 @@ Invalid. `unicode-range` is not on the list, and OPS 2.0.1 uses "must not" in th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i font-face-unicode-range.epub -u --advisory` | USAGE CSS-028; VALID | `font-face-unicode-range.epubveri-0.59.0.txt` |
+| epubveri 0.60.0 | `epubveri -i font-face-unicode-range.epub -u --advisory` | ERROR SPEC-012, USAGE CSS-028; INVALID | `font-face-unicode-range.epubveri-0.60.0.txt` |
 | epubcheck 5.4.0 | `epubcheck font-face-unicode-range.epub -u` | USAGE CSS-028, USAGE CSS-028, USAGE CSS-028; VALID | `font-face-unicode-range.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report only USAGE CSS-028, a note that the sheet has an `@font-face` rule.
+epubveri agrees with the expected result: SPEC-012 is a descriptor OPS 2.0.1 does not allow. epubcheck does not: it reports only USAGE CSS-028, a note that the sheet has an `@font-face` rule, which epubveri gives too.
 
-- **epubveri: missed.** No upstream issue.
 - **epubcheck: missed.** No upstream issue.
 
-Every epubveri finding here is in its default output, except the USAGE messages, which need `-u`. None is an `--advisory` finding.
+Every epubveri finding here is in its default output, except USAGE CSS-028, which needs `-u`. None is an `--advisory` finding.
+
+epubveri 0.59.0 gave only USAGE CSS-028 here and called this book VALID. 0.60.0 is the first release with the fix.
 
 ## Build
 
