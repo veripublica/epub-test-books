@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 In content.xhtml, the body holds the processing instruction <?XML ?>. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. The target of a processing instruction may not be the letters x, m, l in any mix of case, and XML is that name. The document is not well-formed XML. Only the XML declaration at the very start of a document may begin with <?xml, and it is not a processing instruction.
+Expected result: Invalid. The target of a processing instruction may not be the letters x, m, l in any mix of case, and XML is that name. The document is not well-formed XML. No processing instruction may have the target xml in any mix of case; the XML declaration, which looks like one, is not a processing instruction.
 
 ## Question
 
@@ -33,7 +33,7 @@ XML 1.0, Fifth Edition, [`NT-PITarget`](https://www.w3.org/TR/xml/#NT-PITarget) 
 
 ## Expected result
 
-Invalid. The target of a processing instruction may not be the letters x, m, l in any mix of case, and `XML` is that name. The document is not well-formed XML. Only the XML declaration at the very start of a document may begin with `<?xml`, and it is not a processing instruction.
+Invalid. The target of a processing instruction may not be the letters x, m, l in any mix of case, and `XML` is that name. The document is not well-formed XML. No processing instruction may have the target `xml` in any mix of case; the XML declaration, which looks like one, is not a processing instruction. A target that only begins with those letters, as in `<?xml-stylesheet?>`, is allowed.
 
 ## Verifier results
 
@@ -48,8 +48,9 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The body of `content.xhtml` starts with `<?XML ?>`, followed by a paragraph.
+In `content.xhtml`, `<?XML ?>` follows the `h1`, inside the `section`, and a paragraph follows it.
 
 ## History
 
 - 2026-12-19: First version.
+- 2026-12-20: The Build section says where the processing instruction is: after the `h1`, not at the start of the body; the expected result no longer says that only the XML declaration may begin with `<?xml`, since `<?xml-stylesheet?>` does too, and says instead what production [17] excludes (#1082, reported by paskal). The expected result is unchanged.

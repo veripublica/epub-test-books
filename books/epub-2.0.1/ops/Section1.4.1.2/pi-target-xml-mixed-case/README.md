@@ -50,8 +50,9 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 
 ## Build
 
-The body of `content.xhtml` starts with `<?XmL ?>`, followed by a paragraph.
+In `content.xhtml`, `<?XmL ?>` follows the `h1`, inside the `div`, and a paragraph follows it.
 
 ## History
 
 - 2026-12-19: First version.
+- 2026-12-20: The Build section says where the processing instruction is: after the `h1`, not at the start of the body (#1082, reported by paskal). The expected result is unchanged.

@@ -7,7 +7,7 @@
 - Marks: none
 - Asked for by: epubsana, after its fix for [veripublica/epubsana#11](https://github.com/veripublica/epubsana/issues/11) (note of 2026-12-18)
 - Issue: [#962](https://github.com/veripublica/epub-test-books/issues/962)
-- Other clauses: XML 1.0 `NT-EntityRef`
+- Other clauses: XML 1.0 `NT-AttValue`, `NT-Reference`, `NT-EntityRef`
 
 ## About this book
 
@@ -28,6 +28,14 @@ OPS 2.0.1, [`Section1.4.1.2`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#
 > A conformant XHTML Content Document must meet these conditions:
 
 > it is a well-formed XML document (as defined by XML 1.0); and
+
+XML 1.0, Fifth Edition, [`NT-AttValue`](https://www.w3.org/TR/xml/#NT-AttValue) (2.3 Common Syntactic Constructs):
+
+> AttValue ::= '"' ([^<&"] | Reference)* '"' | "'" ([^<&'] | Reference)* "'"
+
+XML 1.0, Fifth Edition, [`NT-Reference`](https://www.w3.org/TR/xml/#NT-Reference) (4.1 Character and Entity References):
+
+> Reference ::= EntityRef | CharRef
 
 XML 1.0, Fifth Edition, [`NT-EntityRef`](https://www.w3.org/TR/xml/#NT-EntityRef) (4.1 Character and Entity References):
 
@@ -55,3 +63,4 @@ Every epubveri finding here is in its default output. None is an `--advisory` fi
 ## History
 
 - 2026-12-19: First version.
+- 2026-12-20: The Clause section also quotes productions [10] `AttValue` and [67] `Reference`, which allow `&` in an attribute value only as the start of a reference; [68] alone defines an entity reference (#1082, reported by paskal). The expected result is unchanged.

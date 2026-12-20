@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with one media overlay: content.smil pairs the paragraph p1 of content.xhtml with audio.mp3, three seconds of silent MP3, from 0:00:00 to 0:00:03. content.xhtml's manifest item has media-overlay="mo", and the package gives the overlay's duration and the total, both 0:00:03. In this set: In content.smil, text has src="missing.xhtml#p1".
+The book is the EPUB 3 template with one media overlay: content.smil pairs the paragraph p1 of content.xhtml with audio.mp3, three seconds of silent MP3, from 0:00:00 to 0:00:03. content.xhtml's manifest item has media-overlay="mo", and the package gives the overlay's duration and the total, both 0:00:03. In this set: In content.smil, text has src="missing.xhtml#p1". body has epub:textref="content.xhtml", so the overlay still refers to the content document.
 
 Expected result: Invalid. No file missing.xhtml exists in the container.
 
@@ -38,18 +38,19 @@ Invalid. No file `missing.xhtml` exists in the container.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.59.0 | `epubveri -i text-src-missing-file.epub -u --advisory` | ERROR RSC-007, ERROR MED_013; INVALID | `text-src-missing-file.epubveri-0.59.0.txt` |
-| epubcheck 5.4.0 | `epubcheck text-src-missing-file.epub -u` | ERROR MED_013, ERROR RSC-007; INVALID | `text-src-missing-file.epubcheck-5.4.0.txt` |
+| epubveri 0.59.0 | `epubveri -i text-src-missing-file.epub -u --advisory` | ERROR RSC-007; INVALID | `text-src-missing-file.epubveri-0.59.0.txt` |
+| epubcheck 5.4.0 | `epubcheck text-src-missing-file.epub -u` | ERROR RSC-007; INVALID | `text-src-missing-file.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report the same messages.
+Both agree with the expected result, so there is nothing to mark. They report the same message, RSC-007 for the missing file. Until 2026-12-20 both also gave MED_013, which came from how the book was built, not from the defect (#1044).
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 
-The book is the EPUB 3 template with one media overlay: `content.smil` pairs the paragraph `p1` of `content.xhtml` with `audio.mp3`, three seconds of silent MP3, from 0:00:00 to 0:00:03. `content.xhtml`'s manifest item has `media-overlay="mo"`, and the package gives the overlay's duration and the total, both `0:00:03`. `audio.mp3` comes from `silent_mp3()` in `scripts/lib/minimedia.py`. Then: In `content.smil`, `text` has `src="missing.xhtml#p1"`.
+The book is the EPUB 3 template with one media overlay: `content.smil` pairs the paragraph `p1` of `content.xhtml` with `audio.mp3`, three seconds of silent MP3, from 0:00:00 to 0:00:03. `content.xhtml`'s manifest item has `media-overlay="mo"`, and the package gives the overlay's duration and the total, both `0:00:03`. `audio.mp3` comes from `silent_mp3()` in `scripts/lib/minimedia.py`. Then: In `content.smil`, `text` has `src="missing.xhtml#p1"`, and `body` has `epub:textref="content.xhtml"`, so the overlay still refers to the content document.
 
 ## History
 
 - 2026-11-12: First version.
 - 2026-12-19: The accessibility summary names the book's non-text content; it had described a text-only book (#978). The expected result is unchanged.
+- 2026-12-20: `body` has `epub:textref="content.xhtml"`. Without a reference to `content.xhtml` the book also showed a second defect, a content document whose overlay does not refer to it (MED_013), as `body-empty` and `par-no-text` did before #975 (#1044, reported by paskal). The expected result is unchanged.

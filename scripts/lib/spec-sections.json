@@ -451,6 +451,10 @@
   "section": "2.4.3",
   "title": "XML Islands in the Spine"
  },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.5": {
+  "section": "2.5",
+  "title": "Tours [Deprecated]"
+ },
  "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.6": {
   "section": "2.6",
   "title": "Guide"
@@ -622,6 +626,18 @@
  "https://url.spec.whatwg.org/#url-writing": {
   "section": "4.3",
   "title": "URL writing"
+ },
+ "https://www.rfc-editor.org/rfc/rfc2045#section-5.1": {
+  "section": null,
+  "title": "RFC 2045: Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"
+ },
+ "https://www.rfc-editor.org/rfc/rfc2046#section-1": {
+  "section": null,
+  "title": "RFC 2046: Multipurpose Internet Mail Extensions (MIME) Part Two: Media Types"
+ },
+ "https://www.rfc-editor.org/rfc/rfc7303#section-9.6": {
+  "section": null,
+  "title": "RFC 7303: XML Media Types"
  },
  "https://www.unicode.org/reports/tr46/#ToASCII": {
   "section": "4.2",
@@ -867,6 +883,10 @@
   "section": "I.2",
   "title": "The application/epub+zip media type"
  },
+ "https://www.w3.org/TR/epub-33/#app-meta-property-vocab": {
+  "section": "D.3",
+  "title": "Meta properties vocabulary"
+ },
  "https://www.w3.org/TR/epub-33/#app-viewport-meta-syntax": {
   "section": "F.2",
   "title": "Syntax"
@@ -947,6 +967,10 @@
   "section": "8.2.2.4",
   "title": "Spread placement"
  },
+ "https://www.w3.org/TR/epub-33/#pkg-legacy-support": {
+  "section": "5.9.2",
+  "title": "Support"
+ },
  "https://www.w3.org/TR/epub-33/#scripted": {
   "section": "D.6.5",
   "title": "scripted"
@@ -954,6 +978,10 @@
  "https://www.w3.org/TR/epub-33/#sec-active-class": {
   "section": "D.8.1",
   "title": "active-class"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-alternate": {
+  "section": "D.4.1.1",
+  "title": "alternate"
  },
  "https://www.w3.org/TR/epub-33/#sec-alternate-script": {
   "section": "D.3.1",
@@ -983,6 +1011,14 @@
   "section": "4.2.6.3.1.1",
   "title": "The container element"
  },
+ "https://www.w3.org/TR/epub-33/#sec-container.xml-link-elem": {
+  "section": "4.2.6.3.1.5",
+  "title": "The link element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container.xml-links-elem": {
+  "section": "4.2.6.3.1.4",
+  "title": "The links element"
+ },
  "https://www.w3.org/TR/epub-33/#sec-container.xml-rootfile-elem": {
   "section": "4.2.6.3.1.3",
   "title": "The rootfile element"
@@ -994,6 +1030,10 @@
  "https://www.w3.org/TR/epub-33/#sec-core-media-types": {
   "section": "3.2",
   "title": "Core media types"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-cover-image": {
+  "section": "D.6.1",
+  "title": "cover-image"
  },
  "https://www.w3.org/TR/epub-33/#sec-css-prefixed": {
   "section": "6.3.1.3",
@@ -1171,6 +1211,10 @@
   "section": "D.2",
   "title": "Property field definitions"
  },
+ "https://www.w3.org/TR/epub-33/#sec-record": {
+  "section": "D.4.1.5",
+  "title": "record"
+ },
  "https://www.w3.org/TR/epub-33/#sec-remote-resources": {
   "section": "D.6.4",
   "title": "remote-resources"
@@ -1238,6 +1282,14 @@
  "https://www.w3.org/TR/epub-33/#sec-svg-restrictions": {
   "section": "6.2.3",
   "title": "Restrictions on SVG"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-title-type": {
+  "section": "D.3.13",
+  "title": "title-type"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-voicing": {
+  "section": "D.4.1.6",
+  "title": "voicing"
  },
  "https://www.w3.org/TR/epub-33/#sec-xhtml-content-switch": {
   "section": "6.1.3.3",
@@ -1491,6 +1543,10 @@
   "section": "3",
   "title": "Logical Structures"
  },
+ "https://www.w3.org/TR/xml/#NT-AttValue": {
+  "section": "2.3",
+  "title": "Common Syntactic Constructs"
+ },
  "https://www.w3.org/TR/xml/#NT-Attribute": {
   "section": "3.1",
   "title": "Start-Tags, End-Tags, and Empty-Element Tags"
@@ -1510,6 +1566,10 @@
  "https://www.w3.org/TR/xml/#NT-PITarget": {
   "section": "2.6",
   "title": "Processing Instructions"
+ },
+ "https://www.w3.org/TR/xml/#NT-Reference": {
+  "section": "4.1",
+  "title": "Character and Entity References"
  },
  "https://www.w3.org/TR/xml/#attdecls": {
   "section": "3.3",
