@@ -1,0 +1,9 @@
+Validating using EPUB version 3.4 rules.
+USAGE(OBS-001): legacy-ncx-uid-mismatch.epub/OEBPS/toc.ncx(-1,-1): Usage of OPF 2 NCX navigation is outdated.
+ERROR(NCX-001): legacy-ncx-uid-mismatch.epub/OEBPS/toc.ncx(-1,-1): NCX identifier ("urn:uuid:00000000-0000-5000-8000-000000000000") does not match OPF identifier ("urn:uuid:c0a4c6c6-c7c3-5f33-bbef-56f6503c44a5").
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 1]

@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): link-record-refines.epub/OEBPS/package.opf(24,127): Error while parsing file: "record" links only applies to the Publication (must not have a "refines" attribute).
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

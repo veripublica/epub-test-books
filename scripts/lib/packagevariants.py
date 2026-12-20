@@ -354,3 +354,68 @@ def subject_term_no_authority(files: Files) -> Files:
 
 def meta_scheme_no_prefix(files: Files) -> Files:
     return _add_metadata(files, '<meta property="schema:alternateName" scheme="nope">A test book</meta>')
+
+
+# Sets from paskal, #1045–#1077 (2026-12-20).
+
+REMOTE_AUDIO = "https://example.org/epub-test-books/title.mp3"
+REMOTE_ALTERNATE = "https://example.org/epub-test-books/package-alternate.xml"
+VOCAB = "https://example.org/epub-test-books/vocab#"
+
+
+def title_id(files: Files) -> Files:
+    """Give dc:title the ID `title`, for a refines that points to it."""
+    return _replace(files, "<dc:title>", '<dc:title id="title">')
+
+
+def link_voicing(files: Files, refines: bool) -> Files:
+    attr = ' refines="#title"' if refines else ""
+    return _add_metadata(files, f'<link rel="voicing"{attr} href="{REMOTE_AUDIO}" media-type="audio/mpeg"/>')
+
+
+def title_type_no_refines(files: Files) -> Files:
+    return _add_metadata(files, '<meta property="title-type">main</meta>')
+
+
+def link_record_refines(files: Files) -> Files:
+    return _add_metadata(files, f'<link rel="record" refines="#content" href="{REMOTE_RECORD}" media-type="application/xml"/>')
+
+
+def link_alternate_refines(files: Files) -> Files:
+    return _add_metadata(files, f'<link rel="alternate" refines="#content" href="{REMOTE_ALTERNATE}" media-type="application/xml"/>')
+
+
+def link_alternate_paired(files: Files) -> Files:
+    return _add_metadata(files, f'<link rel="alternate record" href="{REMOTE_RECORD}" media-type="application/xml"/>')
+
+
+def package_prefix(files: Files, value: str) -> Files:
+    """A prefix attribute on package, with no namespace."""
+    return _replace(files, ' unique-identifier="uid" xml:lang="en">',
+                    f' unique-identifier="uid" prefix="{value}" xml:lang="en">')
+
+
+def meta_foo_bar(files: Files) -> Files:
+    return _add_metadata(files, '<meta property="foo:bar">Content.</meta>')
+
+
+def nav_in_spine(files: Files) -> Files:
+    return _add_itemref(files, '<itemref idref="nav"/>')
+
+
+def legacy_guide(files: Files) -> Files:
+    return _replace(files, "  </spine>\n",
+                    '  </spine>\n  <guide><reference type="toc" title="Contents" href="content.xhtml"/></guide>\n')
+
+
+def legacy_opf2_meta(files: Files) -> Files:
+    return _replace(files, '<meta property="schema:accessMode">textual</meta>',
+                    '<meta property="schema:accessMode">textual</meta>\n'
+                    '    <meta name="schema:accessMode" content="textual"/>')
+
+
+def legacy_ncx(files: Files, ncx: str) -> Files:
+    """OEBPS/toc.ncx in the manifest, named by the spine's toc attribute."""
+    files = _replace(files, "  <spine>\n", '  <spine toc="ncx">\n')
+    files = _add_item(files, '<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>')
+    return files + [("OEBPS/toc.ncx", ncx)]

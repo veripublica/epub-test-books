@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(OPF-089): link-alternate-paired.epub/OEBPS/package.opf(24,118): The "alternate" link rel keyword cannot be paired with other keywords.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

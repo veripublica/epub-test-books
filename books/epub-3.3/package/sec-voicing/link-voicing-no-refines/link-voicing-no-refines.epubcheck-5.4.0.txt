@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): link-voicing-no-refines.epub/OEBPS/package.opf(24,103): Error while parsing file: "voicing" links must have a "refines" attribute.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

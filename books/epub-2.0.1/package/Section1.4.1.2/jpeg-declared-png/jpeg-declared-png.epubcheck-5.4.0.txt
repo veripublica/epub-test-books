@@ -1,0 +1,9 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(OPF-029): jpeg-declared-png.epub/OEBPS/image.png(-1,-1): The file "OEBPS/image.png" does not appear to match the media type image/png, as specified in the OPF file.
+WARNING(PKG-022): jpeg-declared-png.epub/OEBPS/image.png(-1,-1): Wrong file extension for image. The image is a "JPEG" file but has the file extension "png".
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 1 warning / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

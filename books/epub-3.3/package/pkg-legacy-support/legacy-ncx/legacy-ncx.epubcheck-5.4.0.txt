@@ -1,0 +1,7 @@
+Validating using EPUB version 3.4 rules.
+USAGE(OBS-001): legacy-ncx.epub/OEBPS/toc.ncx(-1,-1): Usage of OPF 2 NCX navigation is outdated.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 0]

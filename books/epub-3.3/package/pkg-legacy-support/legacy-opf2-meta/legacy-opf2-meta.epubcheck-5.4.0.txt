@@ -1,0 +1,7 @@
+Validating using EPUB version 3.4 rules.
+USAGE(OBS-001): legacy-opf2-meta.epub/OEBPS/package.opf(18,55): Usage of the OPF 2 "meta" element is outdated.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 0]

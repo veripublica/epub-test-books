@@ -492,3 +492,19 @@ def cipher_reference_missing(files):
     es = _entries(files)
     es.insert(1, rz.E("META-INF/encryption.xml", _aes_xml("OEBPS/secret.xhtml").encode("utf-8")))
     return rz.build(es)
+
+
+LINK = '<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>'
+
+
+def container_links(files, link: str = LINK, times: int = 1):
+    """A links element after rootfiles in META-INF/container.xml, holding
+    one link, written `times` times (#1069–#1073). Returns the file list."""
+    block = f"  <links>\n    {link}\n  </links>\n" * times
+    out = []
+    for name, data in files:
+        if name == "META-INF/container.xml":
+            assert data.count("  </rootfiles>\n") == 1
+            data = data.replace("  </rootfiles>\n", "  </rootfiles>\n" + block)
+        out.append((name, data))
+    return out

@@ -1,0 +1,4 @@
+ERROR OPF-029: image 'OEBPS/image.png' is declared as 'image/png' but its actual format is 'image/jpeg' [OEBPS/image.png]
+WARNING PKG-022: image 'OEBPS/image.png' has a file extension that doesn't match its actual format 'image/jpeg' [OEBPS/image.png]
+— 1 error(s), 1 warning(s): INVALID
+[exit 1]
