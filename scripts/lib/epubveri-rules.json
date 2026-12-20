@@ -1812,6 +1812,9 @@
    "ocf.encryption.forbidden_file",
    "opf.package.version_unreadable"
   ],
+  "books/epub-3.3/ocf/sec-container.xml-container-elem/container-links-twice/container-links-twice.epub": [
+   "ocf.container.schema_violation"
+  ],
   "books/epub-3.3/ocf/sec-container.xml-container-elem/container-version-wrong/container-version-wrong.epub": [
    "ocf.container.schema_violation"
   ],
