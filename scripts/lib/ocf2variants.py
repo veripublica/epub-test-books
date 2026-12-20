@@ -332,3 +332,8 @@ def manifest_file_missing(files):
 
 def extra_unlisted_file(files, path):
     return rz.build(_entries(files, add=[(path, b"A file that is not in the manifest.\n")]))
+
+
+def metainf_config_file(files):
+    """META-INF/options.xml, a configuration file OCF 2.0.1 does not name (#1067)."""
+    return _meta_inf(files, "options.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<options xmlns="https://example.org/epub-test-books/ns"/>\n')

@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(MED_013): media-overlay-not-referenced.epub/OEBPS/package.opf(33,100): Media Overlay Document referenced from the "media-overlay" attribute does not contain a reference to this Content Document.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

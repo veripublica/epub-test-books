@@ -511,6 +511,10 @@
   "section": "2.1",
   "title": "Introduction"
  },
+ "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3": {
+  "section": "2.3",
+  "title": "Certain Element and Attribute Semantic Differences From, and Restrictions Beyond, XHTML 1.1"
+ },
  "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section2.3.4": {
   "section": "2.3.4",
   "title": "img Element"
@@ -1007,6 +1011,10 @@
   "section": "4.2.6.3.2",
   "title": "Encryption file (encryption.xml)"
  },
+ "https://www.w3.org/TR/epub-33/#sec-container-metainf-inc": {
+  "section": "4.2.6.1",
+  "title": "Inclusion in OCF abstract container"
+ },
  "https://www.w3.org/TR/epub-33/#sec-container.xml-container-elem": {
   "section": "4.2.6.3.1.1",
   "title": "The container element"
@@ -1407,6 +1415,10 @@
   "section": "7.4.3.2",
   "title": "Syntax"
  },
+ "https://www.w3.org/TR/epub-rs-33/#sec-container-metainf-inc": {
+  "section": "4.1.3",
+  "title": "META-INF directory"
+ },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
@@ -1418,6 +1430,14 @@
  "https://www.w3.org/TR/html-rdfa/#extensions-to-the-html5-syntax": {
   "section": "4",
   "title": "Extensions to the HTML5 Syntax"
+ },
+ "https://www.w3.org/TR/html401/struct/links.html#h-12.1.1": {
+  "section": "12.1.1",
+  "title": "Visiting a linked resource"
+ },
+ "https://www.w3.org/TR/html401/struct/links.html#h-12.2.4": {
+  "section": "12.2.4",
+  "title": "Unavailable and unidentifiable resources"
  },
  "https://www.w3.org/TR/mediaqueries-4/#mq-syntax": {
   "section": "3",
@@ -1523,6 +1543,10 @@
   "section": "5.12",
   "title": "Target Module"
  },
+ "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_xhtmlmodules": {
+  "section": "5",
+  "title": "XHTML Abstract Modules"
+ },
  "https://www.w3.org/TR/xhtml-modularization/abstraction.html#sec_4.1.": {
   "section": "4.1",
   "title": "Syntactic Conventions"
@@ -1534,6 +1558,10 @@
  "https://www.w3.org/TR/xhtml11/changes.html#a_changes": {
   "section": "A",
   "title": "Changes from XHTML 1.0 Strict"
+ },
+ "https://www.w3.org/TR/xhtml11/doctype.html#s_doctype": {
+  "section": "3",
+  "title": "The XHTML 1.1 Document Type"
  },
  "https://www.w3.org/TR/xml-names/#ns-decl": {
   "section": "3",

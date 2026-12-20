@@ -508,3 +508,10 @@ def container_links(files, link: str = LINK, times: int = 1):
             data = data.replace("  </rootfiles>\n", "  </rootfiles>\n" + block)
         out.append((name, data))
     return out
+
+
+def metainf_config_file(files):
+    """META-INF/options.xml, a configuration file that is not a reserved file (#1068)."""
+    return rz.build(_entries(files, add=[("META-INF/options.xml",
+                                          '<?xml version="1.0" encoding="UTF-8"?>\n'
+                                          '<options xmlns="https://example.org/epub-test-books/ns"/>\n')]))
