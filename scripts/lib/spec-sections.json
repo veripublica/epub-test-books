@@ -1139,6 +1139,10 @@
   "section": "3.5.1",
   "title": "Manifest fallbacks"
  },
+ "https://www.w3.org/TR/epub-33/#sec-media-overlays-fragids": {
+  "section": "9.3.2.2",
+  "title": "Referencing document fragments"
+ },
  "https://www.w3.org/TR/epub-33/#sec-media-overlays-structure": {
   "section": "9.3.2.1",
   "title": "Overlay structure"

@@ -1141,6 +1141,9 @@
   "books/epub-3.3/content/sec-xhtml-req/link-apple-touch-icon/link-apple-touch-icon.epub": [
    "opf.manifest_item.never_referenced"
   ],
+  "books/epub-3.3/content/sec-xhtml-req/link-fragment-missing/link-fragment-missing.epub": [
+   "opf.content_document.dangling_fragment"
+  ],
   "books/epub-3.3/content/sec-xhtml-req/link-ftp-host-empty-label/link-ftp-host-empty-label.epub": [
    "opf.content_document.malformed_absolute_url"
   ],
@@ -1640,6 +1643,9 @@
   ],
   "books/epub-3.3/media-overlays/sec-smil-text-elem/text-src-absolute/text-src-absolute.epub": [
    "smil.text.leaks_container_root"
+  ],
+  "books/epub-3.3/media-overlays/sec-smil-text-elem/text-src-fragment-missing/text-src-fragment-missing.epub": [
+   "opf.smil.text_fragment_not_defined"
   ],
   "books/epub-3.3/media-overlays/sec-smil-text-elem/text-src-missing-file/text-src-missing-file.epub": [
    "smil.text.missing_resource"
