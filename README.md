@@ -2,8 +2,8 @@
 
 These are small EPUBs for testing EPUB tools. Each book asks one question: it
 shows one rule from the EPUB or CSS specifications, or one defect I have seen
-in real books, and nothing else. If your validator, converter or reader gets
-it wrong, you can tell exactly what it got wrong.
+in real books, and nothing else. If your validator, converter or reader trips
+over one, you can tell exactly what it tripped over.
 
 Every book starts from a template that is already valid, so the only finding
 it raises is the one it was built for. I write the expected result from the
@@ -13,6 +13,13 @@ validators, [epubveri](https://github.com/veripublica/epubveri) and
 it. Where either of them disagrees with the specification, the book's
 README says so and why. None of the books
 contain commercial content.
+
+The expected result says whether the book is valid, so it settles what a
+validator should answer. It does not say what a reader, editor or converter
+should do with the book. For those, look at what the specification asks of
+your kind of tool and at the features you support: a reader may leave out an
+optional feature, or refuse a broken book, and still be right. The invalid
+books are a good way to see how your tool handles an error.
 
 The latest release, v0.16.0, holds the two templates, one for EPUB 3 and one
 for EPUB 2, and 1065 sets: the EPUB container, the package document, the
