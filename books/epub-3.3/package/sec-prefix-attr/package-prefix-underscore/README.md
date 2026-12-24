@@ -34,7 +34,7 @@ Invalid. The package document declares `_`. `prefix-underscore` tests the same s
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i package-prefix-underscore.epub -u --advisory` | ERROR OPF-007a; INVALID | `package-prefix-underscore.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i package-prefix-underscore.epub -u --advisory` | ERROR OPF-007a; INVALID | `package-prefix-underscore.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck package-prefix-underscore.epub -u` | ERROR OPF-007a; INVALID | `package-prefix-underscore.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

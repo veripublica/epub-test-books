@@ -51,7 +51,7 @@ Valid. `auto` alone is a valid source size list, and with `loading="lazy"` the `
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i img-sizes-auto-lazy.epub -u --advisory` | no findings; VALID | `img-sizes-auto-lazy.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i img-sizes-auto-lazy.epub -u --advisory` | no findings; VALID | `img-sizes-auto-lazy.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck img-sizes-auto-lazy.epub -u` | no findings; VALID | `img-sizes-auto-lazy.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

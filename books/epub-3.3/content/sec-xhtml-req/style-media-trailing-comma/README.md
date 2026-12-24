@@ -57,7 +57,7 @@ The Editor's Draft of 24 December 2021 (section 5.3.11) repeated the step after 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | no findings; VALID | `style-media-trailing-comma.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i style-media-trailing-comma.epub -u --advisory` | no findings; VALID | `style-media-trailing-comma.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-trailing-comma.epub -u` | no findings; VALID | `style-media-trailing-comma.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

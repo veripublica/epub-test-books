@@ -41,7 +41,7 @@ Invalid. The value has the allowed form, but it parses to `OEBPS/no-such-file.op
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-file-missing.epub -u --advisory` | no findings; VALID | `refines-file-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-file-missing.epub -u --advisory` | no findings; VALID | `refines-file-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-file-missing.epub -u` | no findings; VALID | `refines-file-missing.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.

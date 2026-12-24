@@ -36,7 +36,7 @@ Invalid. In a content document the EPUB prefix attribute is `epub:prefix`, and t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i prefix-rdfa-only.epub -u --advisory` | ERROR OPF-028; INVALID | `prefix-rdfa-only.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i prefix-rdfa-only.epub -u --advisory` | ERROR OPF-028; INVALID | `prefix-rdfa-only.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck prefix-rdfa-only.epub -u` | ERROR OPF-028; INVALID | `prefix-rdfa-only.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

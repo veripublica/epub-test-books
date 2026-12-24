@@ -50,7 +50,7 @@ Invalid. `META-INF/encryption.xml` is on the list of files that must never be en
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i encryption-declares-encryption-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `encryption-declares-encryption-xml.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i encryption-declares-encryption-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `encryption-declares-encryption-xml.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck encryption-declares-encryption-xml.epub -u` | no findings; VALID | `encryption-declares-encryption-xml.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

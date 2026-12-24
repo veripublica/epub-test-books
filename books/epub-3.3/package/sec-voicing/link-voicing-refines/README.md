@@ -38,7 +38,7 @@ Valid. The link has a `refines` that resolves to `dc:title` and an audio `media-
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i link-voicing-refines.epub -u --advisory` | no findings; VALID | `link-voicing-refines.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i link-voicing-refines.epub -u --advisory` | no findings; VALID | `link-voicing-refines.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-voicing-refines.epub -u` | no findings; VALID | `link-voicing-refines.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

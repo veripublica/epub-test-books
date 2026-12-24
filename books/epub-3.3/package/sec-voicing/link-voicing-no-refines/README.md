@@ -34,7 +34,7 @@ Invalid. The link has the `media-type` the keyword asks for, so the missing `ref
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i link-voicing-no-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `link-voicing-no-refines.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i link-voicing-no-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `link-voicing-no-refines.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-voicing-no-refines.epub -u` | ERROR RSC-005; INVALID | `link-voicing-no-refines.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

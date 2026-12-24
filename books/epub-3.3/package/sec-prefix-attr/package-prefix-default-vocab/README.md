@@ -43,7 +43,7 @@ Invalid. `m` maps to the URL of the Meta Properties Vocabulary, the default voca
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i package-prefix-default-vocab.epub -u --advisory` | ERROR OPF-007b; INVALID | `package-prefix-default-vocab.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i package-prefix-default-vocab.epub -u --advisory` | ERROR OPF-007b; INVALID | `package-prefix-default-vocab.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck package-prefix-default-vocab.epub -u` | ERROR OPF-007b; INVALID | `package-prefix-default-vocab.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

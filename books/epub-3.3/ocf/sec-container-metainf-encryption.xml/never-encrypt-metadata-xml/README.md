@@ -43,7 +43,7 @@ Invalid. `META-INF/metadata.xml` is on the list of files that must not be encryp
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i never-encrypt-metadata-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `never-encrypt-metadata-xml.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i never-encrypt-metadata-xml.epub -u --advisory` | ERROR SPEC-001; INVALID | `never-encrypt-metadata-xml.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck never-encrypt-metadata-xml.epub -u` | no findings; VALID | `never-encrypt-metadata-xml.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

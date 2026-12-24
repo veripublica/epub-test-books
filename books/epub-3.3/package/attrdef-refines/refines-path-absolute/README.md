@@ -41,7 +41,7 @@ Invalid. A value that starts with `/` is a path-absolute-URL string in the URL S
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-path-absolute.epub -u --advisory` | no findings; VALID | `refines-path-absolute.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-path-absolute.epub -u --advisory` | no findings; VALID | `refines-path-absolute.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-path-absolute.epub -u` | no findings; VALID | `refines-path-absolute.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.

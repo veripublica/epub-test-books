@@ -54,7 +54,7 @@ The EPUB 2 counterpart, `epub-2.0.1/ops/Section2.3/link-fragment-missing`, is in
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i link-fragment-missing.epub -u --advisory` | ERROR RSC-012; INVALID | `link-fragment-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i link-fragment-missing.epub -u --advisory` | ERROR RSC-012; INVALID | `link-fragment-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-fragment-missing.epub -u` | ERROR RSC-012; INVALID | `link-fragment-missing.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result. Both report the same message: RSC-012 is the fragment that names no element. A broken reference is worth reporting, but no rule in the specification makes it an error.

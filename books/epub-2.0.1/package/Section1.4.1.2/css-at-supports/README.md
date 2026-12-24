@@ -53,7 +53,7 @@ Invalid. A `text/css` file must conform to CSS 2.0, and a valid CSS2 style sheet
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i css-at-supports.epub -u --advisory` | ERROR CSS-008; INVALID | `css-at-supports.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i css-at-supports.epub -u --advisory` | ERROR CSS-008; INVALID | `css-at-supports.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-at-supports.epub -u` | no findings; VALID | `css-at-supports.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it accepts the `@supports` rule.

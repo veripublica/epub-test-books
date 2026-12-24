@@ -43,7 +43,7 @@ Valid. The island names its namespace, and `fallback-style` is one of the two al
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i island-fallback-style.epub -u --advisory` | no findings; VALID | `island-fallback-style.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i island-fallback-style.epub -u --advisory` | no findings; VALID | `island-fallback-style.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck island-fallback-style.epub -u` | ERROR OPF-043; INVALID | `island-fallback-style.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: it reports nothing. epubcheck does not: it reports OPF-043, a spine item with no fallback, and does not count `fallback-style` as the fallback OPF 2.0.1 Section 2.3.1.2 allows.

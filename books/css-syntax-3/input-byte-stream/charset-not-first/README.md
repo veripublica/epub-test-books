@@ -49,7 +49,7 @@ CSS result: The declaration must be the first bytes of the sheet. After a commen
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i charset-not-first.epub -u --advisory` | no findings; VALID | `charset-not-first.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i charset-not-first.epub -u --advisory` | no findings; VALID | `charset-not-first.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck charset-not-first.epub -u` | no findings; VALID | `charset-not-first.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -34,7 +34,7 @@ Invalid. The format has seconds (`ss`), and the value stops at minutes. `modifie
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i modified-no-seconds.epub -u --advisory` | ERROR RSC-005; INVALID | `modified-no-seconds.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i modified-no-seconds.epub -u --advisory` | ERROR RSC-005; INVALID | `modified-no-seconds.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck modified-no-seconds.epub -u` | ERROR RSC-005; INVALID | `modified-no-seconds.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

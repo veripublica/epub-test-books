@@ -37,7 +37,7 @@ Valid. `tours` is deprecated, and the specification keeps it, as with `dc-metada
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i tours-valid.epub -u --advisory` | no findings; VALID | `tours-valid.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i tours-valid.epub -u --advisory` | no findings; VALID | `tours-valid.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck tours-valid.epub -u` | no findings; VALID | `tours-valid.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

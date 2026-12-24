@@ -39,7 +39,7 @@ Valid. Section 5.9 lets an EPUB creator include a `guide`, the content model of 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i legacy-guide.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-guide.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i legacy-guide.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-guide.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck legacy-guide.epub -u` | USAGE OBS-001; VALID | `legacy-guide.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report USAGE OBS-001, "outdated", for the `guide`. The note in section 5.9 says checkers "should not alert EPUB creators about the presence of legacy features"; the note is not normative, and a usage message does not change the verdict.

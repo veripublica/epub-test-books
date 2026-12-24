@@ -1,0 +1,4 @@
+ERROR RSC-005: element "body" holds no <par> or <seq>; it must contain at least one [OEBPS/content.smil:3:3]
+USAGE OPF-097: 'audio.mp3' is declared in the manifest, but no content document references it [OEBPS/package.opf:32:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

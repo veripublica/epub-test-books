@@ -47,7 +47,7 @@ Invalid. The NCX's media type points to OPF 2.0.1 as its specification, and OPF 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i legacy-ncx-uid-mismatch.epub -u --advisory` | ERROR NCX-001, USAGE OBS-001; INVALID | `legacy-ncx-uid-mismatch.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i legacy-ncx-uid-mismatch.epub -u --advisory` | ERROR NCX-001, USAGE OBS-001; INVALID | `legacy-ncx-uid-mismatch.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck legacy-ncx-uid-mismatch.epub -u` | USAGE OBS-001, ERROR NCX-001; INVALID | `legacy-ncx-uid-mismatch.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages: NCX-001 for the `dtb:uid`, and USAGE OBS-001 for the NCX itself, as in `legacy-ncx`.

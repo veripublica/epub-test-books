@@ -34,7 +34,7 @@ Invalid. `extra.xhtml` is in the manifest and reachable by a hypertext link from
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i linked-not-in-spine.epub -u --advisory` | ERROR RSC-011; INVALID | `linked-not-in-spine.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i linked-not-in-spine.epub -u --advisory` | ERROR RSC-011; INVALID | `linked-not-in-spine.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck linked-not-in-spine.epub -u` | ERROR RSC-011; INVALID | `linked-not-in-spine.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark.

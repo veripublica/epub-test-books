@@ -49,7 +49,7 @@ The other reading takes MAY on its own as a permission that leaves other resourc
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i cover-image-xhtml.epub -u --advisory` | ERROR OPF-012; INVALID | `cover-image-xhtml.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i cover-image-xhtml.epub -u --advisory` | ERROR OPF-012; INVALID | `cover-image-xhtml.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck cover-image-xhtml.epub -u` | ERROR OPF-012; INVALID | `cover-image-xhtml.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message. OPF-012 is the property on a resource type it does not apply to.

@@ -39,7 +39,7 @@ Valid. The clause looks at the domain only, and the domain here is `example.org`
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i custom-attribute-w3-in-path.epub -u --advisory` | no findings; VALID | `custom-attribute-w3-in-path.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i custom-attribute-w3-in-path.epub -u --advisory` | no findings; VALID | `custom-attribute-w3-in-path.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck custom-attribute-w3-in-path.epub -u` | no findings; VALID | `custom-attribute-w3-in-path.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

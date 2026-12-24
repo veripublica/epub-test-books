@@ -34,7 +34,7 @@ Valid. The navigation document is an XHTML content document, and the sentence al
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i nav-in-spine.epub -u --advisory` | no findings; VALID | `nav-in-spine.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i nav-in-spine.epub -u --advisory` | no findings; VALID | `nav-in-spine.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck nav-in-spine.epub -u` | no findings; VALID | `nav-in-spine.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

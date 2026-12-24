@@ -38,7 +38,7 @@ Invalid. The JPEG has a natural width of 8 pixels, and the descriptor says 16. E
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i srcset-width-not-natural.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-width-not-natural.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i srcset-width-not-natural.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-width-not-natural.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-width-not-natural.epub -u` | no findings; VALID | `srcset-width-not-natural.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is a width descriptor that does not match the image's natural width. epubcheck does not: it reports nothing.

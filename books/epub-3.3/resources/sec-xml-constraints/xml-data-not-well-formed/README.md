@@ -45,7 +45,7 @@ No book in the library has an exempt XML data file that is not well-formed.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i xml-data-not-well-formed.epub -u --advisory` | FATAL RSC-016, USAGE OPF-097; INVALID | `xml-data-not-well-formed.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i xml-data-not-well-formed.epub -u --advisory` | FATAL RSC-016, USAGE OPF-097; INVALID | `xml-data-not-well-formed.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck xml-data-not-well-formed.epub -u` | USAGE OPF-097; VALID | `xml-data-not-well-formed.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: FATAL RSC-016 is `note.xml`, which is not well-formed. epubcheck does not: it does not parse `note.xml`. Both give USAGE OPF-097, which says no content document references `note.xml`; `script.js` fetches it, which neither follows. It does not change the verdict.

@@ -49,7 +49,7 @@ CSS result: The rule is dropped (an invalid selector); the sheet holds no rules.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i direction-type-namespace-undeclared.epub -u --advisory` | USAGE CSS-008; VALID | `direction-type-namespace-undeclared.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i direction-type-namespace-undeclared.epub -u --advisory` | USAGE CSS-008; VALID | `direction-type-namespace-undeclared.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck direction-type-namespace-undeclared.epub -u` | ERROR CSS-001; INVALID | `direction-type-namespace-undeclared.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports the dropped `direction` declaration as an error (CSS-001).

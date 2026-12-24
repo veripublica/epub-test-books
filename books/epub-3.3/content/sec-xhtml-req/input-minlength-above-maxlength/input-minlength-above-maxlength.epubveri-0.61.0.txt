@@ -1,0 +1,3 @@
+ERROR RSC-005: "minlength" (8) must not be more than "maxlength" (4) [OEBPS/content.xhtml:11:27]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

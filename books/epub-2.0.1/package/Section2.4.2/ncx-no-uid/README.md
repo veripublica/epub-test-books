@@ -34,7 +34,7 @@ Invalid. No meta in the NCX carries the OPF unique ID. The `head` still holds th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i ncx-no-uid.epub -u --advisory` | ERROR SPEC-016; INVALID | `ncx-no-uid.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i ncx-no-uid.epub -u --advisory` | ERROR SPEC-016; INVALID | `ncx-no-uid.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck ncx-no-uid.epub -u` | no findings; VALID | `ncx-no-uid.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-016 is an NCX `head` with no `dtb:uid`. epubcheck does not: it reports nothing.

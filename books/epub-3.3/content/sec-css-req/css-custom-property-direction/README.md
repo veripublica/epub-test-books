@@ -43,7 +43,7 @@ The sheet holds neither `direction` nor `unicode-bidi`. A custom property is a p
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i css-custom-property-direction.epub -u --advisory` | no findings; VALID | `css-custom-property-direction.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i css-custom-property-direction.epub -u --advisory` | no findings; VALID | `css-custom-property-direction.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-custom-property-direction.epub -u` | no findings; VALID | `css-custom-property-direction.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

@@ -49,7 +49,7 @@ The file exists, so only the depth check catches it. `sec-container-iri/href-abo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-above-root.epub -u --advisory` | no findings; VALID | `refines-above-root.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-above-root.epub -u --advisory` | no findings; VALID | `refines-above-root.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-above-root.epub -u` | no findings; VALID | `refines-above-root.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.

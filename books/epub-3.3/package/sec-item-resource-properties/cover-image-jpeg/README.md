@@ -41,7 +41,7 @@ Valid. One JPEG has the property. The library uses every other manifest property
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i cover-image-jpeg.epub -u --advisory` | no findings; VALID | `cover-image-jpeg.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i cover-image-jpeg.epub -u --advisory` | no findings; VALID | `cover-image-jpeg.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck cover-image-jpeg.epub -u` | no findings; VALID | `cover-image-jpeg.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

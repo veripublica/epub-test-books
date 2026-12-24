@@ -47,7 +47,7 @@ The other reading takes "reserved for configuration files, specifically those de
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i metainf-config-file.epub -u --advisory` | no findings; VALID | `metainf-config-file.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i metainf-config-file.epub -u --advisory` | no findings; VALID | `metainf-config-file.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck metainf-config-file.epub -u` | no findings; VALID | `metainf-config-file.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

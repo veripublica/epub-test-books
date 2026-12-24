@@ -36,7 +36,7 @@ Invalid. The island is XHTML, a Preferred Vocabulary, and uses ruby, an Extended
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i case-ruby-no-required-modules.epub -u --advisory` | ERROR SPEC-011; INVALID | `case-ruby-no-required-modules.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i case-ruby-no-required-modules.epub -u --advisory` | ERROR SPEC-011; INVALID | `case-ruby-no-required-modules.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck case-ruby-no-required-modules.epub -u` | no findings; VALID | `case-ruby-no-required-modules.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-011 is an `ops:case` that uses the ruby module with no `required-modules`. epubcheck does not: it reports nothing.

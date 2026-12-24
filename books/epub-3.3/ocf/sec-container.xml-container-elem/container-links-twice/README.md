@@ -45,7 +45,7 @@ Asked in [w3c/epub-specs#3144](https://github.com/w3c/epub-specs/discussions/314
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i container-links-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `container-links-twice.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i container-links-twice.epub -u --advisory` | ERROR RSC-005; INVALID | `container-links-twice.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-links-twice.epub -u` | ERROR RSC-005; INVALID | `container-links-twice.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message: RSC-005 is the second `links` element, which the content model does not allow.

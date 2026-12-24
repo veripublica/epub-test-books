@@ -41,7 +41,7 @@ Valid. `foo` is declared on the root element of the package document, in the for
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i package-prefix-declared.epub -u --advisory` | no findings; VALID | `package-prefix-declared.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i package-prefix-declared.epub -u --advisory` | no findings; VALID | `package-prefix-declared.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck package-prefix-declared.epub -u` | no findings; VALID | `package-prefix-declared.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

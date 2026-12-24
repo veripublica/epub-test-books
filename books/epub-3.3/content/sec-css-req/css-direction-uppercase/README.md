@@ -41,7 +41,7 @@ Invalid. Property names are ASCII case-insensitive, so `DIRECTION` is the `direc
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i css-direction-uppercase.epub -u --advisory` | ERROR CSS-001; INVALID | `css-direction-uppercase.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i css-direction-uppercase.epub -u --advisory` | ERROR CSS-001; INVALID | `css-direction-uppercase.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-direction-uppercase.epub -u` | ERROR CSS-001; INVALID | `css-direction-uppercase.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

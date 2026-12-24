@@ -43,7 +43,7 @@ Invalid. Each entry on its own is a feature token, but `camera` appears in two e
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i iframe-allow-duplicate.epub -u --advisory` | ERROR RSC-005; INVALID | `iframe-allow-duplicate.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i iframe-allow-duplicate.epub -u --advisory` | ERROR RSC-005; INVALID | `iframe-allow-duplicate.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck iframe-allow-duplicate.epub -u` | no findings; VALID | `iframe-allow-duplicate.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

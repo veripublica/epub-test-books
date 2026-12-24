@@ -69,7 +69,7 @@ Valid. `links` is the second child of `container`, and its one `link` has a path
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i container-links.epub -u --advisory` | no findings; VALID | `container-links.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i container-links.epub -u --advisory` | no findings; VALID | `container-links.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-links.epub -u` | no findings; VALID | `container-links.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

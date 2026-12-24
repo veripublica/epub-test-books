@@ -38,7 +38,7 @@ Invalid. Both candidates have the width descriptor 8. Each image is 8 pixels wid
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i srcset-same-width.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-same-width.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i srcset-same-width.epub -u --advisory` | ERROR RSC-005; INVALID | `srcset-same-width.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck srcset-same-width.epub -u` | no findings; VALID | `srcset-same-width.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

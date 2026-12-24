@@ -35,7 +35,7 @@ Invalid. `style.css` is in the manifest but is not an OPS Content Document. It i
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i tours-site-css.epub -u --advisory` | ERROR SPEC-017, USAGE ADV-010; INVALID | `tours-site-css.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i tours-site-css.epub -u --advisory` | ERROR SPEC-017, USAGE ADV-010; INVALID | `tours-site-css.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck tours-site-css.epub -u` | no findings; VALID | `tours-site-css.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-017 is a `site` that points to a style sheet, not an OPS Content Document. Its USAGE ADV-010 says no document loads `style.css`, which is true: only the `site` refers to it. epubcheck does not: it does not check what a `tours` `site` points to.

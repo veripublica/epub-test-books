@@ -43,7 +43,7 @@ This does not contradict `link-fragment-missing` and `text-src-fragment-missing`
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | no findings; VALID | `refines-document-fragment-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | no findings; VALID | `refines-document-fragment-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-document-fragment-missing.epub -u` | no findings; VALID | `refines-document-fragment-missing.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.

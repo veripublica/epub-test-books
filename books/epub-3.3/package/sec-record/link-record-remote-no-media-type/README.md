@@ -41,7 +41,7 @@ The other reading takes the `link` section's OPTIONAL as the rule for every remo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i link-record-remote-no-media-type.epub -u --advisory` | ERROR OPF-094; INVALID | `link-record-remote-no-media-type.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i link-record-remote-no-media-type.epub -u --advisory` | ERROR OPF-094; INVALID | `link-record-remote-no-media-type.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-record-remote-no-media-type.epub -u` | ERROR OPF-094; INVALID | `link-record-remote-no-media-type.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message. OPF-094 is the `record` link with no `media-type`; both apply the keyword's rule to a remote record too.

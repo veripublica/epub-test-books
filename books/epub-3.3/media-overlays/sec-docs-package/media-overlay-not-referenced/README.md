@@ -41,7 +41,7 @@ The other reading lets the second sentence of the clause govern only the attribu
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i media-overlay-not-referenced.epub -u --advisory` | ERROR MED_013; INVALID | `media-overlay-not-referenced.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i media-overlay-not-referenced.epub -u --advisory` | ERROR MED_013; INVALID | `media-overlay-not-referenced.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck media-overlay-not-referenced.epub -u` | ERROR MED_013; INVALID | `media-overlay-not-referenced.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message. MED_013 is the overlay named by `chapter.xhtml`'s item that does not refer to `chapter.xhtml`.

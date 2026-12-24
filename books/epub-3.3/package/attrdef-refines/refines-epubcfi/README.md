@@ -47,7 +47,7 @@ A checker that reads every fragment as an ID would look for an element with the 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-epubcfi.epub -u --advisory` | no findings; VALID | `refines-epubcfi.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-epubcfi.epub -u --advisory` | no findings; VALID | `refines-epubcfi.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-epubcfi.epub -u` | no findings; VALID | `refines-epubcfi.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark.

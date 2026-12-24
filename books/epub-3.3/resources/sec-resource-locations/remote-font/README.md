@@ -43,7 +43,7 @@ Valid. Fonts are on the list. The reference to the font sits in the style sheet,
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i remote-font.epub -u --advisory` | USAGE CSS-028; VALID | `remote-font.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i remote-font.epub -u --advisory` | USAGE CSS-028; VALID | `remote-font.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck remote-font.epub -u` | USAGE CSS-028, USAGE CSS-028; VALID | `remote-font.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. USAGE CSS-028 notes the `@font-face` rule. They report the same messages.

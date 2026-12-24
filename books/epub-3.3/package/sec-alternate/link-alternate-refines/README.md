@@ -36,7 +36,7 @@ Invalid. The `refines` resolves, so the keyword's own rule is the only defect. `
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i link-alternate-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `link-alternate-refines.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i link-alternate-refines.epub -u --advisory` | ERROR RSC-005; INVALID | `link-alternate-refines.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck link-alternate-refines.epub -u` | no findings; VALID | `link-alternate-refines.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is `refines` on an `alternate` link. epubcheck does not: it reports nothing. It rejects `refines` on a `record` link (`link-record-refines`), but not on an `alternate` link.

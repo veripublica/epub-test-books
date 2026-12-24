@@ -34,7 +34,7 @@ Invalid. `foo` is not one of the reserved prefixes for the package document (`a1
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i package-prefix-undeclared.epub -u --advisory` | ERROR OPF-028; INVALID | `package-prefix-undeclared.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i package-prefix-undeclared.epub -u --advisory` | ERROR OPF-028; INVALID | `package-prefix-undeclared.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck package-prefix-undeclared.epub -u` | ERROR OPF-028; INVALID | `package-prefix-undeclared.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

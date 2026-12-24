@@ -34,7 +34,7 @@ Invalid. The item is an Out-Of-Line XML Island (an XML document whose media type
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i island-no-required-namespace.epub -u --advisory` | ERROR SPEC-010; INVALID | `island-no-required-namespace.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i island-no-required-namespace.epub -u --advisory` | ERROR SPEC-010; INVALID | `island-no-required-namespace.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck island-no-required-namespace.epub -u` | ERROR OPF-043; INVALID | `island-no-required-namespace.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-010 is the missing `required-namespace`. epubcheck calls the book invalid, but for the wrong reason. It does not report the defect the book tests. Its only error is OPF-043, a spine item with no fallback, the same message it gives for the valid twin `island-fallback-style`, where it is marked wrong error: the island has `fallback-style`, the fallback OPF 2.0.1 Section 2.3.1.2 allows.

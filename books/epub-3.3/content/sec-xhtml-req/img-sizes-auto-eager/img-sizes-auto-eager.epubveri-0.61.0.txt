@@ -1,0 +1,3 @@
+ERROR RSC-005: "auto" in "sizes" needs an "img" with loading="lazy" whose "sizes" begins with "auto" [OEBPS/content.xhtml:11:78]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

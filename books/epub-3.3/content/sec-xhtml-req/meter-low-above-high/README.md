@@ -40,7 +40,7 @@ Invalid. `low` is 0.8 and `high` is 0.2. With no `min` or `max` the range is 0 t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i meter-low-above-high.epub -u --advisory` | ERROR RSC-005; INVALID | `meter-low-above-high.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i meter-low-above-high.epub -u --advisory` | ERROR RSC-005; INVALID | `meter-low-above-high.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck meter-low-above-high.epub -u` | no findings; VALID | `meter-low-above-high.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

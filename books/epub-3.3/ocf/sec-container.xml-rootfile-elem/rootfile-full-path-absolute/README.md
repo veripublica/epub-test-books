@@ -43,7 +43,7 @@ Invalid. A value starting with `/` is a path-absolute-URL string, not a path-rel
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i rootfile-full-path-absolute.epub -u --advisory` | ERROR RSC-026; INVALID | `rootfile-full-path-absolute.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i rootfile-full-path-absolute.epub -u --advisory` | ERROR RSC-026; INVALID | `rootfile-full-path-absolute.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rootfile-full-path-absolute.epub -u` | ERROR RSC-026; INVALID | `rootfile-full-path-absolute.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages: RSC-026 is the URL form.

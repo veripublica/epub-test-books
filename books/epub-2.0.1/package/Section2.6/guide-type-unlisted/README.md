@@ -34,7 +34,7 @@ Invalid. `intro` is not in the list of `type` values, so it must begin with `oth
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i guide-type-unlisted.epub -u --advisory` | ERROR SPEC-015; INVALID | `guide-type-unlisted.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i guide-type-unlisted.epub -u --advisory` | ERROR SPEC-015; INVALID | `guide-type-unlisted.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck guide-type-unlisted.epub -u` | no findings; VALID | `guide-type-unlisted.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-015 is a guide type that is neither OPF 2.0.1's nor begins with `other.`. epubcheck does not: it reports nothing.

@@ -34,7 +34,7 @@ Invalid. The in-scope `xml:lang` of both `dc:title` and the `meta` is the `packa
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i alternate-script-same-lang.epub -u --advisory` | ERROR RSC-005; INVALID | `alternate-script-same-lang.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i alternate-script-same-lang.epub -u --advisory` | ERROR RSC-005; INVALID | `alternate-script-same-lang.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck alternate-script-same-lang.epub -u` | no findings; VALID | `alternate-script-same-lang.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is an `alternate-script` in the same language as the property it refines. epubcheck does not: it reports nothing. It does not compare the in-scope languages of the two elements.

@@ -41,7 +41,7 @@ The document has no DOCTYPE. Section 2.1 forbids the XHTML DTD in a document wit
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i default-thead-tbody.epub -u --advisory` | no findings; VALID | `default-thead-tbody.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i default-thead-tbody.epub -u --advisory` | no findings; VALID | `default-thead-tbody.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck default-thead-tbody.epub -u` | no findings; VALID | `default-thead-tbody.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

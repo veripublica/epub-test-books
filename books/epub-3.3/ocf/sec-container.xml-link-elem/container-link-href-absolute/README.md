@@ -43,7 +43,7 @@ Invalid. `/OEBPS/package.opf` starts with U+002F (/), so it is not a path-relati
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i container-link-href-absolute.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-href-absolute.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i container-link-href-absolute.epub -u --advisory` | ERROR RSC-005; INVALID | `container-link-href-absolute.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck container-link-href-absolute.epub -u` | no findings; VALID | `container-link-href-absolute.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is a `link` `href` that starts with `/`. epubcheck does not: it reports nothing. It does not check the form of a `link` `href` in `container.xml`, though it rejects the same value in a `rootfile` (`rootfile-full-path-absolute`).

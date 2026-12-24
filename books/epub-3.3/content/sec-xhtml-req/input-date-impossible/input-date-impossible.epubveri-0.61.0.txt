@@ -1,0 +1,3 @@
+ERROR RSC-005: value of attribute "value" is invalid: "2026-02-30"; it must be a date, such as "2026-01-31" [OEBPS/content.xhtml:11:27]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

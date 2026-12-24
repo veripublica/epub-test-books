@@ -52,7 +52,7 @@ The first sentence of the section, "The text element references an element in an
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i text-src-fragment-missing.epub -u --advisory` | ERROR RSC-012; INVALID | `text-src-fragment-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i text-src-fragment-missing.epub -u --advisory` | ERROR RSC-012; INVALID | `text-src-fragment-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck text-src-fragment-missing.epub -u` | ERROR RSC-012; INVALID | `text-src-fragment-missing.epubcheck-5.4.0.txt` |
 
 Neither agrees with the expected result. Both report the same message: RSC-012 is the fragment that names no element. A broken reference is worth reporting, but no rule in the specification makes it an error.

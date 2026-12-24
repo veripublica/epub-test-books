@@ -39,7 +39,7 @@ Valid. Both package documents conform to EPUB 3.3. Unlike OCF 2.0.1, which says 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i rootfiles-two-epub3.epub -u --advisory` | WARNING RSC-019, WARNING RSC-017; VALID | `rootfiles-two-epub3.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i rootfiles-two-epub3.epub -u --advisory` | WARNING RSC-019, WARNING RSC-017; VALID | `rootfiles-two-epub3.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck rootfiles-two-epub3.epub -u` | WARNING RSC-019, WARNING RSC-017; VALID | `rootfiles-two-epub3.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

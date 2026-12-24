@@ -43,7 +43,7 @@ Invalid. `unicode-range` is not on the list, and OPS 2.0.1 uses "must not" in th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i font-face-unicode-range.epub -u --advisory` | ERROR SPEC-012, USAGE CSS-028; INVALID | `font-face-unicode-range.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i font-face-unicode-range.epub -u --advisory` | ERROR SPEC-012, USAGE CSS-028; INVALID | `font-face-unicode-range.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck font-face-unicode-range.epub -u` | USAGE CSS-028, USAGE CSS-028, USAGE CSS-028; VALID | `font-face-unicode-range.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-012 is a descriptor OPS 2.0.1 does not allow. epubcheck does not: it reports only USAGE CSS-028, a note that the sheet has an `@font-face` rule, which epubveri gives too.

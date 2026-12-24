@@ -39,7 +39,7 @@ Valid. Section 5.9 lets an EPUB creator include an OPF 2 `meta`, the content mod
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i legacy-opf2-meta.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-opf2-meta.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i legacy-opf2-meta.epub -u --advisory` | USAGE OBS-001; VALID | `legacy-opf2-meta.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck legacy-opf2-meta.epub -u` | USAGE OBS-001; VALID | `legacy-opf2-meta.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report USAGE OBS-001, "outdated", for the OPF 2 `meta`. The note in section 5.9 says checkers "should not alert EPUB creators about the presence of legacy features"; the note is not normative, and a usage message does not change the verdict.

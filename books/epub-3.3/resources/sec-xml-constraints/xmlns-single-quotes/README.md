@@ -43,7 +43,7 @@ Valid. XML lets an attribute value stand between single or between double quotes
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i xmlns-single-quotes.epub -u --advisory` | no findings; VALID | `xmlns-single-quotes.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i xmlns-single-quotes.epub -u --advisory` | no findings; VALID | `xmlns-single-quotes.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck xmlns-single-quotes.epub -u` | no findings; VALID | `xmlns-single-quotes.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

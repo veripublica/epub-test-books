@@ -53,7 +53,7 @@ CSS result: The rule `p:foo { margin: 0; }` is dropped (an invalid selector), th
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i import-after-invalid-rule-missing.epub -u --advisory` | ERROR RSC-007, USAGE ADV-019; INVALID | `import-after-invalid-rule-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i import-after-invalid-rule-missing.epub -u --advisory` | ERROR RSC-007, USAGE ADV-019; INVALID | `import-after-invalid-rule-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck import-after-invalid-rule-missing.epub -u` | ERROR RSC-007; INVALID | `import-after-invalid-rule-missing.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark.

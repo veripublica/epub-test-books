@@ -1,0 +1,3 @@
+FATAL RSC-016: content document is not well-formed XML: character reference '&#x110000;' is above U+10FFFF, the last Unicode code point [OEBPS/content.xhtml:11:34]
+— 1 fatal, 0 error(s), 0 warning(s): INVALID
+[exit 1]

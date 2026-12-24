@@ -35,7 +35,7 @@ Invalid. The `tour` has no `title`. The schema in Appendix A requires the attrib
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i tour-no-title.epub -u --advisory` | ERROR RSC-005; INVALID | `tour-no-title.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i tour-no-title.epub -u --advisory` | ERROR RSC-005; INVALID | `tour-no-title.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck tour-no-title.epub -u` | ERROR RSC-005; INVALID | `tour-no-title.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same message.

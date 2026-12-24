@@ -44,7 +44,7 @@ Invalid. 1 January 2027 is a Friday, so week-year 2027 has 52 weeks and maxweek 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i input-week-53-short-year.epub -u --advisory` | ERROR RSC-005; INVALID | `input-week-53-short-year.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i input-week-53-short-year.epub -u --advisory` | ERROR RSC-005; INVALID | `input-week-53-short-year.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck input-week-53-short-year.epub -u` | ERROR RSC-005; INVALID | `input-week-53-short-year.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

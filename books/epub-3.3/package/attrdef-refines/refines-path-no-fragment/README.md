@@ -36,7 +36,7 @@ Valid, with a warning that would fit. `content.xhtml` is a path-relative-scheme-
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i refines-path-no-fragment.epub -u --advisory` | WARNING RSC-017; VALID | `refines-path-no-fragment.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i refines-path-no-fragment.epub -u --advisory` | WARNING RSC-017; VALID | `refines-path-no-fragment.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-path-no-fragment.epub -u` | WARNING RSC-017; VALID | `refines-path-no-fragment.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages: WARNING RSC-017 says `refines` should use the fragment `#content`, the SHOULD of the clause.

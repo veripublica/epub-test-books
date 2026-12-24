@@ -57,7 +57,7 @@ The loop appends `screen` and discards the first comma. The input is not empty, 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i style-media-empty-entry.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-empty-entry.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i style-media-empty-entry.epub -u --advisory` | ERROR RSC-005; INVALID | `style-media-empty-entry.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck style-media-empty-entry.epub -u` | no findings; VALID | `style-media-empty-entry.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

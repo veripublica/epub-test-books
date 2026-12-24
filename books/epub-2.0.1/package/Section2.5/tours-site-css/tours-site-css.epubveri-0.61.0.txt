@@ -1,0 +1,4 @@
+ERROR SPEC-017: tour site 'style.css' refers to a 'text/css' item, which is not an OPS Content Document; OPF 2.0.1 requires an OPS Content Document in the manifest [OEBPS/package.opf:33:40]
+USAGE ADV-010: 'style.css' is declared in the manifest, but no document draws, applies or loads it [OEBPS/package.opf:27:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

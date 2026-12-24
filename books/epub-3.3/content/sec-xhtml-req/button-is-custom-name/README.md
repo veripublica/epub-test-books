@@ -40,7 +40,7 @@ Valid. `x-y` begins with a small letter and contains a hyphen. This is the valid
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i button-is-custom-name.epub -u --advisory` | no findings; VALID | `button-is-custom-name.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i button-is-custom-name.epub -u --advisory` | no findings; VALID | `button-is-custom-name.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck button-is-custom-name.epub -u` | no findings; VALID | `button-is-custom-name.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

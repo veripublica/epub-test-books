@@ -34,7 +34,7 @@ Invalid. The `seq` holds neither a `par` nor a `seq`. `body-empty` tests the sam
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i seq-empty.epub -u --advisory` | ERROR RSC-005; INVALID | `seq-empty.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i seq-empty.epub -u --advisory` | ERROR RSC-005; INVALID | `seq-empty.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck seq-empty.epub -u` | ERROR RSC-005; INVALID | `seq-empty.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages. epubcheck reports the content model, "element \"seq\" incomplete; expected element \"par\" or \"seq\"" (RSC-005).

@@ -59,7 +59,7 @@ CSS result: The first `@import` and `@layer a;` are kept, the second `@import` i
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i import-after-layer-between-missing.epub -u --advisory` | USAGE ADV-021; VALID | `import-after-layer-between-missing.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i import-after-layer-between-missing.epub -u --advisory` | USAGE ADV-021; VALID | `import-after-layer-between-missing.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck import-after-layer-between-missing.epub -u` | ERROR RSC-007; INVALID | `import-after-layer-between-missing.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: it drops the `@import` and gives only USAGE ADV-021, an advice that browsers ignore it. epubcheck does not: it reports the dropped `@import` as a reference to a missing file (RSC-007).

@@ -1,0 +1,4 @@
+WARNING RSC-019: a multiple-rendition publication should have a META-INF/metadata.xml file [META-INF/container.xml]
+WARNING RSC-017: at least one rendition selection attribute should be specified for each non-first rootfile element [META-INF/container.xml:5:5]
+— 0 error(s), 2 warning(s): VALID
+[exit 0]

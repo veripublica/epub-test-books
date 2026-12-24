@@ -48,7 +48,7 @@ Invalid. The sheet is decoded as windows-1252, which is neither UTF-8 nor UTF-16
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i charset-at-1024.epub -u --advisory` | ERROR CSS-004; INVALID | `charset-at-1024.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i charset-at-1024.epub -u --advisory` | ERROR CSS-004; INVALID | `charset-at-1024.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck charset-at-1024.epub -u` | no findings; VALID | `charset-at-1024.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result. epubcheck does not: it reports nothing.

@@ -34,7 +34,7 @@ Invalid. `style.opf` is in the manifest, so it is a file in the Publication, and
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.60.0 | `epubveri -i stylesheet-opf-extension.epub -u --advisory` | ERROR SPEC-014; INVALID | `stylesheet-opf-extension.epubveri-0.60.0.txt` |
+| epubveri 0.61.0 | `epubveri -i stylesheet-opf-extension.epub -u --advisory` | ERROR SPEC-014; INVALID | `stylesheet-opf-extension.epubveri-0.61.0.txt` |
 | epubcheck 5.4.0 | `epubcheck stylesheet-opf-extension.epub -u` | no findings; VALID | `stylesheet-opf-extension.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: SPEC-014 is a manifest item other than the package document with the `.opf` extension. epubcheck does not: it reports nothing.
