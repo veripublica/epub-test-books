@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid
 - Marks: epubcheck: wrong error
+- Deprecated: dc-metadata, x-metadata
 - Asked for by: the maintainer, to start the EPUB 2.0.1 sets
 - Issue: [#227](https://github.com/veripublica/epub-test-books/issues/227)
 

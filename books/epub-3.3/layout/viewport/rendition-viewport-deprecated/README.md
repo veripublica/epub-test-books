@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid, with a warning for the deprecated property
 - Marks: none
+- Deprecated: rendition:viewport
 - Asked for by: the maintainer, to start the fixed layouts section
 - Issue: [#260](https://github.com/veripublica/epub-test-books/issues/260)
 - Other clauses: `deprecated`

@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid
 - Marks: none
+- Deprecated: style attribute
 - Asked for by: the maintainer, to start the OPS 2.0.1 content document sets
 - Issue: [#303](https://github.com/veripublica/epub-test-books/issues/303)
 

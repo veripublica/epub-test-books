@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid, with a warning for the deprecated value
 - Marks: none
+- Deprecated: rendition:spread portrait
 - Asked for by: the maintainer, to start the fixed layouts section
 - Issue: [#249](https://github.com/veripublica/epub-test-books/issues/249)
 - Other clauses: `deprecated`

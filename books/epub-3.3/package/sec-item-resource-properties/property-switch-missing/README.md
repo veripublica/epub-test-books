@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: invalid
 - Marks: none
+- Deprecated: epub:switch
 - Asked for by: the maintainer, to cover EPUB 3.3 content document extensions
 - Issue: [#580](https://github.com/veripublica/epub-test-books/issues/580)
 

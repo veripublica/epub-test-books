@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid
 - Marks: none
+- Deprecated: -epub-text-combine
 - Asked for by: styloria, its proposal 4 (vertical and right-to-left books, 2026-10-28)
 - Issue: [#433](https://github.com/veripublica/epub-test-books/issues/433)
 

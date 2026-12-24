@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: invalid
 - Marks: none
+- Deprecated: epub:trigger
 - Asked for by: the maintainer, to cover EPUB 3.3 content document extensions
 - Issue: [#583](https://github.com/veripublica/epub-test-books/issues/583)
 

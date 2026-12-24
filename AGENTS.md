@@ -220,10 +220,10 @@ and on a tag also checks that the index was made for that tag.
 
 Index fields per book (`index.json`): `path`, `book`, `asset`, `sha256`,
 `title`, `question`, `clause`, `other_clauses`, `epub`, `expected_verdict`, `expected`, `marks`,
-`marked`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
+`marked`, `deprecated`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
 `version`, `verdict`, `messages`, `output`, and for `epubveri` also
 `findings`. They come from the set README's
-header lines (`- Expected:`, `- Marks:`, `- Asked for by:`, `- Issue:`) and
+header lines (`- Expected:`, `- Marks:`, `- Deprecated:`, `- Asked for by:`, `- Issue:`) and
 the newest verifier output files; `clause` and `other_clauses` come from the
 links in its Clause section.
 
@@ -239,6 +239,12 @@ The fields meant for programs:
 - `marked`: `{"epubveri": [...], "epubcheck": [...]}`, each list holding
   `missed`, `wrong error`, `intended` (the tool differs on purpose),
   `spec unclear` or nothing.
+- `deprecated`: the features the book tests that the EPUB version in `epub`
+  calls deprecated (`["epub:trigger"]`), or an empty list. A feature that only
+  a later version deprecates is not listed. A tool that has dropped these
+  features can leave the books out:
+  `jq -r '.books[] | select(.deprecated == []) | .book' books/index.json`.
+  The README line is optional; `release.py` holds the allowed names.
 - `clause`: the first specification section the README quotes, as `url` (with
   its anchor), `section` (the specification's own number, a string, or `null`)
   and `title`. The templates have `null`. Many sets need more than one section

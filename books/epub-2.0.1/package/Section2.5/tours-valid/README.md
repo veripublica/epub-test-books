@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: valid
 - Marks: none
+- Deprecated: tours
 - Asked for by: paskal, in #1062
 - Issue: [#1062](https://github.com/veripublica/epub-test-books/issues/1062)
 

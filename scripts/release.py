@@ -132,6 +132,38 @@ def verdict_word(expected: str | None) -> str:
     return word[0].lower() if word and word[0].lower() in ("valid", "invalid") else "unknown"
 
 
+OPS2 = "https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm"
+OPF2 = "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm"
+EPUB33 = "https://www.w3.org/TR/epub-33/"
+# The names a README's '- Deprecated:' line may use, by the EPUB version the
+# book targets, with the section that calls the feature deprecated (#1084). A
+# feature that only a later version deprecates does not count.
+DEPRECATED = {
+    "2.0.1": {
+        "tours": f"{OPF2}#Section2.5",
+        "dc-metadata": f"{OPF2}#Section2.2",
+        "x-metadata": f"{OPF2}#Section2.2",
+        "style attribute": f"{OPS2}#Section1.3.5",
+        "text/x-oeb1-css": f"{OPS2}#Section1.3.5",
+        "text/x-oeb1-document": f"{OPS2}#Section1.4.1.2",
+    },
+    "3.3": {
+        "epub:switch": f"{EPUB33}#sec-xhtml-content-switch",
+        "epub:trigger": f"{EPUB33}#sec-xhtml-epub-trigger",
+        "rendition:spread portrait": f"{EPUB33}#spread",
+        "rendition:spread-portrait": f"{EPUB33}#spread-overrides",
+        "rendition:viewport": f"{EPUB33}#viewport",
+        "-epub-text-combine": f"{EPUB33}#sec-css-prefixed",
+        "-epub-text-orientation: vertical-right": f"{EPUB33}#sec-css-prefixed",
+    },
+}
+
+
+def deprecated(text: str) -> list[str]:
+    """The deprecated features the book tests, from the README's line."""
+    return [w.strip() for w in (field(text, "Deprecated") or "").split(",") if w.strip()]
+
+
 TREE_EPUB = {"epub-2.0.1": "2.0.1", "epub-3.3": "3.3", "epub-3.4": "3.4"}
 
 
@@ -222,6 +254,7 @@ def library() -> list[dict]:
                 "expected": expected,
                 "marks": field(text, "Marks"),
                 "marked": marked(field(text, "Marks")),
+                "deprecated": deprecated(text),
                 "asked_by": field(text, "Asked for by"),
                 "issue": m.group(1) if m else None,
                 "issue_field": issue,
@@ -255,7 +288,7 @@ def render(version: str, entries: list[dict]) -> tuple[str, str]:
         issue = f"[#{e['issue'].rsplit('/', 1)[-1]}]({e['issue']})" if e["issue"] else ""
         rows.append(
             f"| {link} | {e['expected']} | {tool(e['epubveri'])} | "
-            f"{tool(e['epubcheck'])} | {e['marks']} | {issue} | "
+            f"{tool(e['epubcheck'])} | {e['marks']} | {', '.join(e['deprecated'])} | {issue} | "
             f"[.epub]({raw}/{e['book']}) |")
     md = f"""# Index of books
 
@@ -265,14 +298,15 @@ edit it by hand. The same list, for programs, is in `index.json`.
 Every book shows one thing. The expected result comes from the
 specification; the verifier columns are what each tool says, with the
 version in its README. A mark says where a tool differs from the expected
-result.
+result. "Deprecated" names the feature a book tests when the EPUB version it
+targets calls that feature deprecated.
 
 All books in one download, with the same files in each:
 [epub-test-books-{version}.zip]({dl}/epub-test-books-{version}.zip) or
 [epub-test-books-{version}.tar.gz]({dl}/epub-test-books-{version}.tar.gz)
 
-| Book | Expected | epubveri | epubcheck | Marks | Issue | Download |
-|------|----------|----------|-----------|-------|-------|----------|
+| Book | Expected | epubveri | epubcheck | Marks | Deprecated | Issue | Download |
+|------|----------|----------|-----------|-------|------------|-------|----------|
 """ + "\n".join(rows) + f"""
 
 {CREDIT}
@@ -406,6 +440,10 @@ def problems(entries: list[dict], release: bool = False) -> list[str]:
                                f"{e['expected_verdict']}, but '- Marks:' has no '{t}: {need}' (or intended, or spec unclear)")
         if e["marks"] and e["marks"] != "none" and not any(e["marked"].values()):
             out.append(f"{e['path']}: cannot read '- Marks: {e['marks']}' (want 'tool: mark, mark; tool: mark')")
+        for name in e["deprecated"]:
+            if name not in DEPRECATED.get(e["epub"], {}):
+                out.append(f"{e['path']}: '- Deprecated: {name}' is not a feature that release.py lists "
+                           f"as deprecated in EPUB {e['epub']}")
         if e["path"].split("/")[1] != "templates" and not e["issue"]:
             if release or (e.get("issue_field") or "").strip() != "pending":
                 out.append(f"{e['path']}: README has no issue link")

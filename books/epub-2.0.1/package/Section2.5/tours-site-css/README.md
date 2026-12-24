@@ -5,6 +5,7 @@
 - Origin: built here
 - Expected: invalid
 - Marks: epubcheck: missed
+- Deprecated: tours
 - Asked for by: paskal, in #1064
 - Issue: [#1064](https://github.com/veripublica/epub-test-books/issues/1064)
 
