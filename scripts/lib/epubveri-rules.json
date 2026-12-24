@@ -1967,6 +1967,9 @@
   "books/epub-3.3/package/attrdef-refines/refines-cycle/refines-cycle.epub": [
    "opf.meta.refines_cycle"
   ],
+  "books/epub-3.3/package/attrdef-refines/refines-epubcfi-no-path/refines-epubcfi-no-path.epub": [
+   "opf.package.opf_refines_target_exists"
+  ],
   "books/epub-3.3/package/attrdef-refines/refines-path-no-fragment/refines-path-no-fragment.epub": [
    "opf.meta.refines_should_use_fragment"
   ],

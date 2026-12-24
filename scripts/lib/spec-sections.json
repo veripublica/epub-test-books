@@ -887,6 +887,10 @@
   "section": "I.2",
   "title": "The application/epub+zip media type"
  },
+ "https://www.w3.org/TR/epub-33/#app-media-type-app-oebps-package": {
+  "section": "I.1",
+  "title": "The application/oebps-package+xml media type"
+ },
  "https://www.w3.org/TR/epub-33/#app-meta-property-vocab": {
   "section": "D.3",
   "title": "Meta properties vocabulary"

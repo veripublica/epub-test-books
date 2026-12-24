@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): refines-epubcfi-no-path.epub/OEBPS/package.opf(24,73): Error while parsing file: @refines missing target id: "epubcfi(/6/4!/4/2)"
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

@@ -259,6 +259,11 @@ def refines_target_missing(files: Files) -> Files:
     return _add_metadata(files, '<meta refines="#nope" property="schema:alternateName">A test book</meta>')
 
 
+def refines_value(files: Files, value: str, text: str = "A test book") -> Files:
+    """A meta whose refines holds the given value (veripublica/epubveri#157)."""
+    return _add_metadata(files, f'<meta refines="{value}" property="schema:alternateName">{text}</meta>')
+
+
 def link_href_manifest_id(files: Files) -> Files:
     return _add_metadata(files, '<link rel="record" href="#content" media-type="application/xhtml+xml"/>')
 
