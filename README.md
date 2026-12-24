@@ -30,7 +30,7 @@ books in a smaller download of their own.
 To use the books in CI, check out a release tag and read them in place:
 
 ```yaml
-- uses: actions/checkout@v4
+- uses: actions/checkout@v7
   with:
     repository: veripublica/epub-test-books
     ref: v0.16.0
