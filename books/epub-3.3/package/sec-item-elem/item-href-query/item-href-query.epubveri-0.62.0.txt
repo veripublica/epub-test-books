@@ -1,0 +1,3 @@
+ERROR RSC-033: manifest item 'extra' href 'extra.xhtml?x' must not have a query string [OEBPS/package.opf:29:22]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

@@ -1,0 +1,5 @@
+ERROR RSC-005: attribute "page-map" is not allowed on "spine" [OEBPS/package.opf:29:20]
+USAGE ADV-010: 'page-map.xml' is declared in the manifest, but no document draws, applies or loads it [OEBPS/package.opf:27:5]
+USAGE OPF-062: the Adobe 'page-map' spine extension is in use; it was never part of any EPUB specification [OEBPS/package.opf:29:3]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

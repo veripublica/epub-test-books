@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/attrdef-refines/refines-document-fragment-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, after milahu's report in [veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157)
 - Issue: [#1088](https://github.com/veripublica/epub-test-books/issues/1088)
 - Other clauses: EPUB 3.3 `sec-container-iri`
@@ -43,13 +43,16 @@ This does not contradict `link-fragment-missing` and `text-src-fragment-missing`
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.61.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | no findings; VALID | `refines-document-fragment-missing.epubveri-0.61.0.txt` |
+| epubveri 0.62.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | ERROR RSC-005; INVALID | `refines-document-fragment-missing.epubveri-0.62.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-document-fragment-missing.epub -u` | no findings; VALID | `refines-document-fragment-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.
+epubveri agrees with the expected result: RSC-005 is a fragment that no element of the document has. epubcheck does not: it reports nothing. It checks a `refines` that is only a fragment (`refines-target-missing`), but not this value.
 
-- **epubveri: missed.** [veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157).
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.61.0 gave no finding here and called this book VALID ([veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157)). 0.62.0 is the first release with the fix.
 
 ## Build
 

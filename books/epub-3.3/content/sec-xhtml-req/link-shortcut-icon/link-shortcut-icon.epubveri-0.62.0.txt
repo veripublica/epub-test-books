@@ -1,0 +1,3 @@
+USAGE OPF-097: 'image.jpg' is declared in the manifest, but no content document references it [OEBPS/package.opf:29:5]
+— 0 error(s), 0 warning(s): VALID
+[exit 0]

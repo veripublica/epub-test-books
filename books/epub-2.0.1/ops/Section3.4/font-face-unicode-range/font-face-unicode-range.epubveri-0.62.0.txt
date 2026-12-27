@@ -1,0 +1,4 @@
+ERROR SPEC-012: 'unicode-range' is a CSS2 @font-face descriptor, but OPS 2.0.1 §3.4 allows only font-family, font-style, font-variant, font-weight, font-size and src [OEBPS/style.css:1:59]
+USAGE CSS-028: style sheet declares a font with @font-face [OEBPS/style.css:1:1]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

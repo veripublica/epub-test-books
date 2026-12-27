@@ -1,0 +1,3 @@
+ERROR SPEC-014: manifest item 'OEBPS/style.opf' uses the .opf extension, which only the package document may use [OEBPS/package.opf:27:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

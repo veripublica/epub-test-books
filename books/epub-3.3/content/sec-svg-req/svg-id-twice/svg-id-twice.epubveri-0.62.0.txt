@@ -1,0 +1,4 @@
+ERROR RSC-005: Duplicate "id" value 'a' [OEBPS/picture.svg:2:114]
+ERROR RSC-005: Duplicate "id" value 'a' [OEBPS/picture.svg:2:163]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

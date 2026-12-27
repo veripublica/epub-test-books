@@ -1,5 +1,5 @@
 {
- "version": "0.61.0",
+ "version": "0.62.0",
  "rules": {
   "books/css-animations-1/keyframes/direction-in-keyframe/direction-in-keyframe.epub": [
    "css.property.direction_or_bidi"
@@ -578,6 +578,9 @@
   "books/epub-2.0.1/package/Section1.4.1.2/css-at-supports/css-at-supports.epub": [
    "css.css2.at_rule"
   ],
+  "books/epub-2.0.1/package/Section1.4.1.2/css-class-selector-hyphen-digit/css-class-selector-hyphen-digit.epub": [
+   "css.selector.class_not_identifier"
+  ],
   "books/epub-2.0.1/package/Section1.4.1.2/css-declaration-no-value/css-declaration-no-value.epub": [
    "css.declaration.missing_value"
   ],
@@ -635,6 +638,12 @@
   ],
   "books/epub-2.0.1/package/Section2.2.6/role-not-marc/role-not-marc.epub": [
    "opf.metadata.unknown_marc_relator"
+  ],
+  "books/epub-2.0.1/package/Section2.2.7/date-one-digit-month/date-one-digit-month.epub": [
+   "opf.metadata.date_not_w3cdtf"
+  ],
+  "books/epub-2.0.1/package/Section2.2.7/date-two-digits/date-two-digits.epub": [
+   "opf.metadata.date_not_w3cdtf"
   ],
   "books/epub-2.0.1/package/Section2.3/item-duplicate-href/item-duplicate-href.epub": [
    "opf.manifest_item.duplicate_resource",
@@ -734,7 +743,6 @@
   ],
   "books/epub-2.0.1/package/Section2.4.1.2/ncx-declared-xhtml/ncx-declared-xhtml.epub": [
    "opf.spine.toc_media_type_not_ncx",
-   "htm.doctype.epub2_unrecognized_public_id",
    "opf.content_document.schema_violation"
   ],
   "books/epub-2.0.1/package/Section2.4.1.2/ncx-missing/ncx-missing.epub": [
@@ -1770,6 +1778,9 @@
   "books/epub-3.3/ocf/sec-container-iri/href-above-root/href-above-root.epub": [
    "opf.content_document.reference_leaks_container_root"
   ],
+  "books/epub-3.3/ocf/sec-container-iri/svg-filter-file/svg-filter-file.epub": [
+   "opf.manifest_item.never_referenced"
+  ],
   "books/epub-3.3/ocf/sec-container-iri/url-to-missing-file/url-to-missing-file.epub": [
    "opf.content_document.reference_missing_resource"
   ],
@@ -1964,11 +1975,20 @@
    "opf.content_document.undeclared_resource",
    "opf.container.resource_not_in_manifest"
   ],
+  "books/epub-3.3/package/attrdef-refines/refines-above-root/refines-above-root.epub": [
+   "opf.meta.refines_leaks_container_root"
+  ],
   "books/epub-3.3/package/attrdef-refines/refines-cycle/refines-cycle.epub": [
    "opf.meta.refines_cycle"
   ],
-  "books/epub-3.3/package/attrdef-refines/refines-epubcfi-no-path/refines-epubcfi-no-path.epub": [
-   "opf.package.opf_refines_target_exists"
+  "books/epub-3.3/package/attrdef-refines/refines-document-fragment-missing/refines-document-fragment-missing.epub": [
+   "opf.meta.refines_fragment_missing"
+  ],
+  "books/epub-3.3/package/attrdef-refines/refines-file-missing/refines-file-missing.epub": [
+   "opf.meta.refines_target_missing"
+  ],
+  "books/epub-3.3/package/attrdef-refines/refines-path-absolute/refines-path-absolute.epub": [
+   "opf.meta.refines_not_path_relative"
   ],
   "books/epub-3.3/package/attrdef-refines/refines-path-no-fragment/refines-path-no-fragment.epub": [
    "opf.meta.refines_should_use_fragment"
@@ -2164,6 +2184,9 @@
    "opf.container.resource_not_in_manifest",
    "opf.container.resource_not_in_manifest"
   ],
+  "books/epub-3.3/package/sec-manifest-elem/svg-filter-not-in-manifest/svg-filter-not-in-manifest.epub": [
+   "opf.container.resource_not_in_manifest"
+  ],
   "books/epub-3.3/package/sec-meta-elem/meta-no-property/meta-no-property.epub": [
    "opf.package.schema_violation"
   ],
@@ -2193,6 +2216,12 @@
   ],
   "books/epub-3.3/package/sec-metadata-values/title-spaces/title-spaces.epub": [
    "opf.package.opf_title_not_empty"
+  ],
+  "books/epub-3.3/package/sec-opf-dcdate/date-one-digit-month/date-one-digit-month.epub": [
+   "opf.metadata.date_not_w3cdtf"
+  ],
+  "books/epub-3.3/package/sec-opf-dcdate/date-time-no-zone/date-time-no-zone.epub": [
+   "opf.metadata.date_not_w3cdtf"
   ],
   "books/epub-3.3/package/sec-opf-dcdate/date-twice/date-twice.epub": [
    "opf.package.opf_date_cardinality"
@@ -2397,6 +2426,11 @@
   ],
   "books/epub-3.3/resources/sec-resource-locations/remote-stylesheet/remote-stylesheet.epub": [
    "opf.content_document.remote_resource_restricted_context"
+  ],
+  "books/epub-3.3/resources/sec-resource-locations/remote-svg-filter/remote-svg-filter.epub": [
+   "opf.manifest_item.remote_never_referenced",
+   "opf.content_document.property_declared_unneeded",
+   "opf.manifest_item.never_referenced"
   ],
   "books/epub-3.3/resources/sec-xml-constraints/charref-above-10ffff/charref-above-10ffff.epub": [
    "content.malformed_xml"

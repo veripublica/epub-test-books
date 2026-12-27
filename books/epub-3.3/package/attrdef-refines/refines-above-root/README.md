@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/attrdef-refines/refines-above-root/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: the maintainer, beside the sets epubveri asked for after [veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157)
 - Issue: [#1087](https://github.com/veripublica/epub-test-books/issues/1087)
 - Other clauses: EPUB 3.3 `attrdef-refines`
@@ -49,13 +49,16 @@ The file exists, so only the depth check catches it. `sec-container-iri/href-abo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.61.0 | `epubveri -i refines-above-root.epub -u --advisory` | no findings; VALID | `refines-above-root.epubveri-0.61.0.txt` |
+| epubveri 0.62.0 | `epubveri -i refines-above-root.epub -u --advisory` | ERROR RSC-026; INVALID | `refines-above-root.epubveri-0.62.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-above-root.epub -u` | no findings; VALID | `refines-above-root.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing. They check a `refines` that is only a fragment (`refines-target-missing`), but not this value.
+epubveri agrees with the expected result: RSC-026 is a path that leaves the container. epubcheck does not: it reports nothing. It checks a `refines` that is only a fragment (`refines-target-missing`), but not this value.
 
-- **epubveri: missed.** [veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157) is about `refines` paths that are not checked.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.61.0 gave no finding here and called this book VALID ([veripublica/epubveri#157](https://github.com/veripublica/epubveri/issues/157)). 0.62.0 is the first release with the fix.
 
 ## Build
 

@@ -1,0 +1,3 @@
+ERROR RSC-007: 'missing.xhtml' points to 'OEBPS/missing.xhtml', which is not in the publication [OEBPS/content.xhtml:11:90]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]
