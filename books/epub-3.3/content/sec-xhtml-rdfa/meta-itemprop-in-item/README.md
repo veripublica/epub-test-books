@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <div itemscope="" itemtype="https://schema.org/Book"><meta itemprop="name" content="A test book."/></div> in its body. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<div itemscope="" itemtype="https://schema.org/Book">\<meta itemprop="name" content="A test book."/>\</div> in its body. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The meta has one key attribute, itemprop, with content, inside an item.
 

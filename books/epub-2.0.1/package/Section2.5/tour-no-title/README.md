@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 2 template with <tours><tour id="tour1" title="Tour"><site title="Content" href="content.xhtml"/></tour></tours> after spine in the package document (the valid set tours-valid), with one change: the tour element has no title attribute. Everything else is the EPUB 2 template, which raises no finding.
+The book is the EPUB 2 template with \<tours>\<tour id="tour1" title="Tour">\<site title="Content" href="content.xhtml"/>\</tour>\</tours> after spine in the package document (the valid set tours-valid), with one change: the tour element has no title attribute. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. The tour has no title. The schema in Appendix A requires the attribute as well.
 

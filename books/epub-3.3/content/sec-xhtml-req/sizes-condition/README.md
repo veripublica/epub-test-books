@@ -30,7 +30,7 @@ HTML Living Standard, [`sizes-attributes`](https://html.spec.whatwg.org/multipag
 
 > If present, the value must be a valid source size list.
 
-> <source-size-list> = auto | [ auto , ]? [ <source-size># , ]? <source-size-value>
+> `<source-size-list>` = auto | [ auto , ]? [ `<source-size>`# , ]? `<source-size-value>`
 
 ## Expected result
 

@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml gets <div itemscope="" itemtype="https://schema.org/Book" itemref="title"></div> and then <p id="title" itemprop="name">A test book.</p>. The p has no ancestor with itemscope; the item reaches it through itemref. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml gets \<div itemscope="" itemtype="https://schema.org/Book" itemref="title">\</div> and then \<p id="title" itemprop="name">A test book.\</p>. The p has no ancestor with itemscope; the item reaches it through itemref. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The div is an item, and its itemref names the p, so finding the properties of the item adds the p to pending and then to results, and its itemprop adds the property name to that item. It is the valid twin of microdata-itemprop-no-item (a p with the same itemprop and text, no id and no item) and the counterpart of microdata-itemref-no-itemscope. A checker that looks only for an itemscope ancestor rejects this book.
 

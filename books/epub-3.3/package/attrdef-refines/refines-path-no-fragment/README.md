@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In package.opf, the metadata gets <meta refines="content.xhtml" property="dcterms:title">Content</meta>: the refines names the content document by its path, with no fragment. Everything else is the EPUB 3 template, which raises no finding.
+In package.opf, the metadata gets \<meta refines="content.xhtml" property="dcterms:title">Content\</meta>: the refines names the content document by its path, with no fragment. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid, with a warning that would fit. content.xhtml is a path-relative-scheme-less-URL string, and it names a file in the container. The fragment form #content is only a SHOULD. Every refines in the library starts with #, so a checker that requires a fragment, or reads every value as an ID reference, would reject this book.
 

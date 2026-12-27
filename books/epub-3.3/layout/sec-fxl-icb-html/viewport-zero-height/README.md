@@ -29,7 +29,7 @@ EPUB 3.3, [`sec-fxl-icb-html`](https://www.w3.org/TR/epub-33/#sec-fxl-icb-html):
 
 [CSS 2.1, 4.3.1 Integers and real numbers](https://www.w3.org/TR/CSS2/syndata.html#numbers):
 
-> Real numbers and integers are specified in decimal notation only. An <integer> consists of one or more digits "0" to "9". A <number> can either be an <integer>, or it can be zero or more digits followed by a dot (.) followed by one or more digits. Both integers and real numbers may be preceded by a "-" or "+" to indicate the sign. -0 is equivalent to 0 and is not a negative number.
+> Real numbers and integers are specified in decimal notation only. An `<integer>` consists of one or more digits "0" to "9". A `<number>` can either be an `<integer>`, or it can be zero or more digits followed by a dot (.) followed by one or more digits. Both integers and real numbers may be preceded by a "-" or "+" to indicate the sign. -0 is equivalent to 0 and is not a negative number.
 
 ## Expected result
 

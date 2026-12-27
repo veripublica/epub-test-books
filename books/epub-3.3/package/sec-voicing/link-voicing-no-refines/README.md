@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The template's metadata gets <link rel="voicing" href="https://example.org/epub-test-books/title.mp3" media-type="audio/mpeg"/>, with no refines attribute. The audio is outside the container, as the remote record in link-hreflang-malformed is, so nothing joins the container or the manifest, and the book's content still has no audio. Everything else is the EPUB 3 template, which raises no finding.
+The template's metadata gets \<link rel="voicing" href="https://example.org/epub-test-books/title.mp3" media-type="audio/mpeg"/>, with no refines attribute. The audio is outside the container, as the remote record in link-hreflang-malformed is, so nothing joins the container or the manifest, and the book's content still has no audio. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The link has the media-type the keyword asks for, so the missing refines is the only defect. No book in the library uses voicing. The valid twin, with refines="#title", is link-voicing-refines.
 

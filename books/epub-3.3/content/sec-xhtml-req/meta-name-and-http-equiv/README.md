@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <meta name="author" http-equiv="X-UA-Compatible" content="IE=edge"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<meta name="author" http-equiv="X-UA-Compatible" content="IE=edge"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. A meta must have exactly one of name, http-equiv, charset and itemprop, and this one has two.
 

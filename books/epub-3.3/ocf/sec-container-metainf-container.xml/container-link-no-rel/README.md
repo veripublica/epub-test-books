@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with <links><link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/></links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link has no rel attribute. Everything else is the EPUB 3 template, which raises no finding.
+The book is the EPUB 3 template with \<links>\<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>\</links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link has no rel attribute. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The definition of link makes rel required, and container.xml must be valid to that definition.
 

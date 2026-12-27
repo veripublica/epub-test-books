@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml begins with a line break, and the XML declaration <?xml version="1.0" encoding="UTF-8"?> follows it. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml begins with a line break, and the XML declaration \<?xml version="1.0" encoding="UTF-8"?> follows it. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. An XML declaration may stand only at the very start of a document: the prolog begins with it, and the white space that may come before other parts of the prolog comes after it. After the line break, <?xml cannot be a processing instruction either, because production [17] leaves the target name xml, in any case, out of PITarget. So the document is not well-formed XML.
 

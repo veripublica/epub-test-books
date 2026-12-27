@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <meta name="author"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<meta name="author"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. A meta with name must also have content.
 

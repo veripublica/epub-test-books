@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-It is exempt-wasm-module with module.wasm replaced by note.xml, listed as application/vnd.epub-test-books.note+xml (the media type of the EPUB 2 island sets), and script.js becomes fetch("note.xml");, which only fetches the file; the WebAssembly.instantiate of the base book goes. note.xml holds <note xmlns="https://example.org/ns/note">A note., with no end tag. Everything else is the EPUB 3 template, which raises no finding.
+It is exempt-wasm-module with module.wasm replaced by note.xml, listed as application/vnd.epub-test-books.note+xml (the media type of the EPUB 2 island sets), and script.js becomes fetch("note.xml");, which only fetches the file; the WebAssembly.instantiate of the base book goes. note.xml holds \<note xmlns="https://example.org/ns/note">A note., with no end tag. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. application/vnd.epub-test-books.note+xml ends in +xml, so it is an XML-based media type, so section 3.9 applies to note.xml, and a document whose root element is never closed is not well-formed XML. As in exempt-wasm-module, the file is not in the spine and not embedded in a content document, so it is an exempt resource and needs no fallback. Section 3.9 applies to "any publication resource" of an XML-based type, so the class of resource does not matter.
 

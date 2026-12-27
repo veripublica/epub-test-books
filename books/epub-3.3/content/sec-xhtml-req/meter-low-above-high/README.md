@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml holds <p><meter value="0.5" low="0.8" high="0.2">Half</meter></p>. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml holds \<p>\<meter value="0.5" low="0.8" high="0.2">Half\</meter>\</p>. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. low is 0.8 and high is 0.2. With no min or max the range is 0 to 1, and value, low and high each lie inside it, so the only inequality that fails is low ≤ high. No meter set in the library has low or high; meter-value-above-maximum checks value against the range.
 

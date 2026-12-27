@@ -24,7 +24,7 @@ The container also holds `OEBPS/notes.txt`, which is not in the manifest. Does a
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010):
 
-> Any extra files in the ZIP archive (i.e., files within the ZIP archive that are not listed within the package files’ <manifest> element, such as META-INF files or alternate derived renditions of the publication) MUST NOT be used in the processing of the OPS publication.
+> Any extra files in the ZIP archive (i.e., files within the ZIP archive that are not listed within the package files’ `<manifest>` element, such as META-INF files or alternate derived renditions of the publication) MUST NOT be used in the processing of the OPS publication.
 
 ## Expected result
 

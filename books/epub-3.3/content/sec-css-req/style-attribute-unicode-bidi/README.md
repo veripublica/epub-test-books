@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml holds <p style="unicode-bidi: bidi-override">Content.</p>. Everything else is the EPUB 3 template.
+content.xhtml holds \<p style="unicode-bidi: bidi-override">Content.\</p>. Everything else is the EPUB 3 template.
 
 Expected result: Invalid. A style attribute holds style sheet rules, so EPUB 3.3's CSS requirements cover it (w3c/epub-specs#3115).
 

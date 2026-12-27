@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has prefix="foo: https://example.org/epub-test-books/vocab#" on html, with no namespace, and <p epub:type="foo:bar">. The book is prefix-declared with epub:prefix changed to prefix. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has prefix="foo: https://example.org/epub-test-books/vocab#" on html, with no namespace, and \<p epub:type="foo:bar">. The book is prefix-declared with epub:prefix changed to prefix. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. In a content document the EPUB prefix attribute is epub:prefix, and there is none, so foo is never declared for epub:type. The prefix attribute without a namespace is RDFa's, and on its own it is valid (sec-xhtml-rdfa sets use it); it declares nothing for epub:type. A checker that reads any attribute named prefix accepts the book.
 

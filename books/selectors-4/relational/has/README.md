@@ -25,7 +25,7 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 Selectors Level 4, [`relational`](https://www.w3.org/TR/selectors-4/#relational) (4.5. The Relational Pseudo-class: :has(); Working Draft, 22 January 2026):
 
-> The relational pseudo-class, :has(), is a functional pseudo-class taking a <relative-selector-list> as an argument. It represents an element if any of the relative selectors would match at least one element when anchored against this element.
+> The relational pseudo-class, :has(), is a functional pseudo-class taking a `<relative-selector-list>` as an argument. It represents an element if any of the relative selectors would match at least one element when anchored against this element.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

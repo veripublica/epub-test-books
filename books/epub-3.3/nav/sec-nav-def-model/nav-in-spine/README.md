@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The spine of the EPUB 3 template gains <itemref idref="nav"/> after the two existing itemref elements, so nav.xhtml is read last. Everything else is the EPUB 3 template, which raises no finding.
+The spine of the EPUB 3 template gains \<itemref idref="nav"/> after the two existing itemref elements, so nav.xhtml is read last. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The navigation document is an XHTML content document, and the sentence allows it in the spine. The toc nav still lists about.xhtml and content.xhtml in spine order. No book in the library lists its navigation document in the spine.
 

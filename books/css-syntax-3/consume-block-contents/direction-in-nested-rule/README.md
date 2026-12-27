@@ -29,7 +29,7 @@ CSS Syntax Level 3, [`consume-block-contents`](https://www.w3.org/TR/css-syntax-
 >
 > Consume a declaration from input, with nested set to true. If a declaration was returned, append it to decls, and discard a mark from input.
 >
-> Otherwise, restore a mark from input, then consume a qualified rule from input, with nested set to true, and <semicolon-token> as the stop token.
+> Otherwise, restore a mark from input, then consume a qualified rule from input, with nested set to true, and `<semicolon-token>` as the stop token.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

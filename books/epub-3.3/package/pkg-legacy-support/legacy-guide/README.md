@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The EPUB 3 package document has a legacy guide after spine: <guide><reference type="toc" title="Contents" href="content.xhtml"/></guide>, the guide of the EPUB 2 set guide-valid. Everything else is the EPUB 3 template, which raises no finding.
+The EPUB 3 package document has a legacy guide after spine: \<guide>\<reference type="toc" title="Contents" href="content.xhtml"/>\</guide>, the guide of the EPUB 2 set guide-valid. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. Section 5.9 lets an EPUB creator include a guide, the content model of package places it after spine, and it conforms to its OPF 2.0.1 definition. The EPUB 2 tree tests guide in EPUB 2 packages; this book shows whether a checker accepts it in an EPUB 3 package. The section's note says checkers "should not alert EPUB creators about the presence of legacy features".
 

@@ -24,11 +24,11 @@ The container also holds `META-INF/signatures.xml`, whose root element is `sigs`
 
 OCF 2.0.1, [section 3.5.4](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Digital Signatures – META-INF/signatures.xml (Optional); Recommended Specification, 4 September 2010):
 
-> This file is an XML document whose root element is <signatures>.
+> This file is an XML document whose root element is `<signatures>`.
 
 OCF 2.0.1, [section 3.5.4](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Digital Signatures – META-INF/signatures.xml (Optional); Recommended Specification, 4 September 2010):
 
-> A RELAX NG OCF schema describing the <signature> element that MUST be the root element of signatures.xml can be found in the Appendix A.
+> A RELAX NG OCF schema describing the `<signature>` element that MUST be the root element of signatures.xml can be found in the Appendix A.
 
 ## Expected result
 

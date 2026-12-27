@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The head of content.xhtml holds <link rel="stylesheet" href="style.css" sizes="8x8"/>. style.css (text/css in the manifest) holds p { margin: 0; }. Everything else is the EPUB 3 template, which raises no finding.
+The head of content.xhtml holds \<link rel="stylesheet" href="style.css" sizes="8x8"/>. style.css (text/css in the manifest) holds p { margin: 0; }. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. sizes="8x8" is a well-formed value, but stylesheet is neither icon nor apple-touch-icon. The library has the two valid sides of this sentence, link-shortcut-icon and link-apple-touch-icon, and no book where sizes is on another kind of link.
 

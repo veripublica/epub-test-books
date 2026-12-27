@@ -25,7 +25,7 @@ Expected result: Invalid. A keyframe accepts any CSS property except the animati
 
 CSS Animations Level 1, [`keyframes`](https://www.w3.org/TR/css-animations-1/#keyframes) (3. Keyframes; Working Draft, 2 March 2023):
 
-> The <declaration-list> inside of <keyframe-block> accepts any CSS property except those defined in this specification, but does accept the animation-timing-function property and interprets it specially.
+> The `<declaration-list>` inside of `<keyframe-block>` accepts any CSS property except those defined in this specification, but does accept the animation-timing-function property and interprets it specially.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

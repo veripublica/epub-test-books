@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The template gets the remote record link that link-hreflang-malformed uses, without its hreflang, plus refines="#content", pointing at the content document's manifest item, as in layout-with-refines: <link rel="record" refines="#content" href="https://example.org/epub-test-books/record.xml" media-type="application/xml"/>. Everything else is the EPUB 3 template, which raises no finding.
+The template gets the remote record link that link-hreflang-malformed uses, without its hreflang, plus refines="#content", pointing at the content document's manifest item, as in layout-with-refines: \<link rel="record" refines="#content" href="https://example.org/epub-test-books/record.xml" media-type="application/xml"/>. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The refines resolves, so the keyword's own rule is the only defect. record and alternate are the two link relationships that forbid refines; link-alternate-refines shows the other. The library has sets for package rendering properties used with refines (layout-with-refines, orientation-with-refines, spread-with-refines, flow-with-refines), but no other book has a link with refines. Without refines the book is valid.
 

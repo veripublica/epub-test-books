@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The template gets the remote record link that link-hreflang-malformed uses, without its hreflang, and with rel="alternate record": <link rel="alternate record" href="https://example.org/epub-test-books/record.xml" media-type="application/xml"/>. The remote resource is the package metadata in XML: a metadata record, and also an alternate representation of the package document. Everything else is the EPUB 3 template, which raises no finding.
+The template gets the remote record link that link-hreflang-malformed uses, without its hreflang, and with rel="alternate record": \<link rel="alternate record" href="https://example.org/epub-test-books/record.xml" media-type="application/xml"/>. The remote resource is the package metadata in XML: a metadata record, and also an alternate representation of the package document. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. alternate is paired with record. record is chosen as the second keyword because the resource is a metadata record and the link already has the media-type it needs; voicing would need a refines, which alternate forbids. No book in the library uses alternate. A twin with rel="alternate" alone is valid.
 

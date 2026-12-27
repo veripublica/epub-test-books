@@ -27,7 +27,7 @@ CSS Syntax Level 3, [`consume-declaration`](https://www.w3.org/TR/css-syntax-3/#
 
 > If decl’s name is a custom property name string, then set decl’s original text to the segment of the original source text string corresponding to the tokens of decl’s value.
 >
-> Otherwise, if decl’s value contains a top-level simple block with an associated token of <{-token>, and also contains any other non-<whitespace-token> value, return nothing. (That is, a top-level {}-block is only allowed as the entire value of a non-custom property.)
+> Otherwise, if decl’s value contains a top-level simple block with an associated token of <{-token>, and also contains any other non-`<whitespace-token>` value, return nothing. (That is, a top-level {}-block is only allowed as the entire value of a non-custom property.)
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

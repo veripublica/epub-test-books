@@ -25,7 +25,7 @@ Expected result: Valid. A [ starts a simple block that runs to its ]; the ; insi
 
 CSS Syntax Level 3, [`consume-simple-block`](https://www.w3.org/TR/css-syntax-3/#consume-simple-block) (5.5.9 Consume a simple block; Candidate Recommendation Draft, 1 October 2026):
 
-> <eof-token>
+> `<eof-token>`
 >
 > ending token
 >

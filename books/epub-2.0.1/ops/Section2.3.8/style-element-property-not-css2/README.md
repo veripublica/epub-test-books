@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The head of content.xhtml has <style type="text/css">p { column-count: 2; }</style>. Everything else is the EPUB 2 template, which raises no finding.
+The head of content.xhtml has \<style type="text/css">p { column-count: 2; }\</style>. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. A style element in an OPS document names its language with type, and text/css is CSS 2.0 in OPS. The style sheet inside it is held to CSS2 as a linked text/css file is, and a valid CSS2 style sheet holds only property names that CSS2 defines. column-count came later, in CSS Multi-column Layout 1. CSS2's rules for parsing errors do not make the style sheet valid. They tell a user agent what to ignore in an illegal style sheet, so that a reader written for CSS2 can skip what later CSS adds. The same rule in a linked text/css file is the set epub-2.0.1/package/Section1.4.1.2/css-property-not-css2.
 

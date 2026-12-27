@@ -37,13 +37,13 @@ Selectors Level 4, [`pseudo-element-states`](https://www.w3.org/TR/selectors-4/#
 
 Selectors Level 4, [`negation`](https://www.w3.org/TR/selectors-4/#negation) (4.3. The Negation (Matches-None) Pseudo-class: :not(); Working Draft, 22 January 2026):
 
-> The negation pseudo-class, :not(), is a functional pseudo-class taking a <complex-real-selector-list> as an argument. It represents an element that is not represented by its argument.
+> The negation pseudo-class, :not(), is a functional pseudo-class taking a `<complex-real-selector-list>` as an argument. It represents an element that is not represented by its argument.
 >
 > Note: In Selectors Level 3, only a single simple selector was allowed as the argument to :not().
 
 CSS Syntax Level 3, [`style-rules`](https://www.w3.org/TR/css-syntax-3/#style-rules) (8.1. Style rules; Candidate Recommendation Draft, 1 October 2026):
 
-> The prelude of the qualified rule is parsed as a <selector-list>. If this returns failure, the entire style rule is invalid.
+> The prelude of the qualified rule is parsed as a `<selector-list>`. If this returns failure, the entire style rule is invalid.
 
 CSS Syntax Level 3, [`css-stylesheets`](https://www.w3.org/TR/css-syntax-3/#css-stylesheets) (8. CSS stylesheets; Candidate Recommendation Draft, 1 October 2026):
 

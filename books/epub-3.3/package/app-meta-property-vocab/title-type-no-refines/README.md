@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The template's metadata gets <meta property="title-type">main</meta>, with no refines attribute. Everything else is the EPUB 3 template, which raises no finding.
+The template's metadata gets \<meta property="title-type">main\</meta>, with no refines attribute. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The "Extends" field of title-type names dc:title and makes no exception, so the meta needs a refines. No book uses title-type, and no book has a property from this section that needs refines and lacks it. A twin with id="title" on dc:title and refines="#title" on the meta is valid.
 

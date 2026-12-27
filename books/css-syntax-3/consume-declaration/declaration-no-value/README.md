@@ -25,7 +25,7 @@ Expected result: Valid. CSS Syntax makes a declaration named font-weight with an
 
 CSS Syntax Level 3, [`consume-declaration`](https://www.w3.org/TR/css-syntax-3/#consume-declaration) (5.5.6 Consume a declaration; Candidate Recommendation Draft, 1 October 2026):
 
-> Consume a list of component values from input, with nested, and with <semicolon-token> as the stop token, and set decl's value to the result.
+> Consume a list of component values from input, with nested, and with `<semicolon-token>` as the stop token, and set decl's value to the result.
 
 > If decl is valid in the current context, return it; otherwise return nothing.
 

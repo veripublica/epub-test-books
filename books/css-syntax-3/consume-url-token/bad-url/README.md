@@ -27,7 +27,7 @@ CSS Syntax Level 3, [`consume-url-token`](https://www.w3.org/TR/css-syntax-3/#co
 
 > whitespace
 >
-> Consume as much whitespace as possible. If the next input code point is U+0029 RIGHT PARENTHESIS ()) or EOF, consume it and return the <url-token> (if EOF was encountered, this is a parse error); otherwise, consume the remnants of a bad url, create a <bad-url-token>, and return it.
+> Consume as much whitespace as possible. If the next input code point is U+0029 RIGHT PARENTHESIS ()) or EOF, consume it and return the `<url-token>` (if EOF was encountered, this is a parse error); otherwise, consume the remnants of a bad url, create a `<bad-url-token>`, and return it.
 
 CSS Syntax Level 3, [`consume-remnants-of-bad-url`](https://www.w3.org/TR/css-syntax-3/#consume-remnants-of-bad-url) (4.3.15 Consume the remnants of a bad url; Candidate Recommendation Draft, 1 October 2026):
 

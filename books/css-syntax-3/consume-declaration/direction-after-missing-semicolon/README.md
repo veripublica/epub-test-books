@@ -25,7 +25,7 @@ Expected result: Valid. Without a semicolon after red, the color declaration run
 
 CSS Syntax Level 3, [`consume-declaration`](https://www.w3.org/TR/css-syntax-3/#consume-declaration) (5.5.6 Consume a declaration; Candidate Recommendation Draft, 1 October 2026):
 
-> Consume a list of component values from input, with nested, and with <semicolon-token> as the stop token, and set decl’s value to the result.
+> Consume a list of component values from input, with nested, and with `<semicolon-token>` as the stop token, and set decl’s value to the result.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

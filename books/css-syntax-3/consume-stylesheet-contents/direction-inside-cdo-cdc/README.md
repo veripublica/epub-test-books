@@ -13,9 +13,9 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml links one stylesheet, style.css. It holds <!-- p { direction: rtl; } -->. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml links one stylesheet, style.css. It holds \<!-- p { direction: rtl; } -->. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. At the top level of a stylesheet, <!-- and --> are tokens that are discarded; they do not start a comment. The rule between them is kept, with its direction declaration.
+Expected result: Invalid. At the top level of a stylesheet, \<!-- and --> are tokens that are discarded; they do not start a comment. The rule between them is kept, with its direction declaration.
 
 ## Question
 
@@ -25,9 +25,9 @@ Expected result: Invalid. At the top level of a stylesheet, <!-- and --> are tok
 
 CSS Syntax Level 3, [`consume-stylesheet-contents`](https://www.w3.org/TR/css-syntax-3/#consume-stylesheet-contents) (5.5.1 Consume a stylesheet’s contents; Candidate Recommendation Draft, 1 October 2026):
 
-> <CDO-token>
+> `<CDO-token>`
 >
-> <CDC-token>
+> `<CDC-token>`
 >
 > Discard a token from input.
 

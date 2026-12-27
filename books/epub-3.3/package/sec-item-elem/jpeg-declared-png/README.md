@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-It is the EPUB 3 template with <img src="image.png" alt="A small gray square."/> in content.xhtml. OEBPS/image.png is the library's generated 8×8 gray JPEG, and the manifest gives it as image/png. The file name and the media type agree; only the bytes do not. Everything else is the EPUB 3 template, which raises no finding.
+It is the EPUB 3 template with \<img src="image.png" alt="A small gray square."/> in content.xhtml. OEBPS/image.png is the library's generated 8×8 gray JPEG, and the manifest gives it as image/png. The file name and the media type agree; only the bytes do not. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. For image/png the core media types table gives [png] as the content type definition, and a JPEG does not conform to the PNG specification. The library reads the same sec-item-elem sentence in image-no-extension, which is valid because the file is a sound JPEG.
 

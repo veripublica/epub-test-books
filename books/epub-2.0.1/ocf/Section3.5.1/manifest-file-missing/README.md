@@ -24,7 +24,7 @@ The container has no `OEBPS/content.xhtml`, which the manifest lists. Does a val
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010):
 
-> The <manifest> element contained within the OPF root package file specifies the one and only manifest used for OPS processing; all items referenced in this manifest MUST be included in the ZIP archive.
+> The `<manifest>` element contained within the OPF root package file specifies the one and only manifest used for OPS processing; all items referenced in this manifest MUST be included in the ZIP archive.
 
 ## Expected result
 

@@ -25,7 +25,7 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 CSS Syntax Level 3, [`consume-block-contents`](https://www.w3.org/TR/css-syntax-3/#consume-block-contents) (5.5.5 Consume a block’s contents; Candidate Recommendation Draft, 1 October 2026):
 
-> <EOF-token>
+> `<EOF-token>`
 >
 > <}-token>
 >

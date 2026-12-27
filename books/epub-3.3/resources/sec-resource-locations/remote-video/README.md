@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-EPUB 3.3 lists four kinds of resource that may be hosted outside the container. remote-audio covers audio; this issue asks for a video, as remote-video in epub-3.3/resources/sec-resource-locations/. content.xhtml has <video src="https://example.org/epub-test-books/video.mp4" controls="controls"></video>, as remote-audio has its audio. The URL is a manifest item, video/mp4, and the content item has remote-resources. Everything else is the EPUB 3 template, which raises no finding.
+EPUB 3.3 lists four kinds of resource that may be hosted outside the container. remote-audio covers audio; this issue asks for a video, as remote-video in epub-3.3/resources/sec-resource-locations/. content.xhtml has \<video src="https://example.org/epub-test-books/video.mp4" controls="controls">\</video>, as remote-audio has its audio. The URL is a manifest item, video/mp4, and the content item has remote-resources. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. Video is on the list. Video is an exempt resource and needs no fallback, so the book tests only the location rule. The library has no book with a video at all.
 

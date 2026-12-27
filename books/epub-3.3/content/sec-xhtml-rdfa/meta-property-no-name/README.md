@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <meta property="dcterms:title" content="A test book."/> in its head. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<meta property="dcterms:title" content="A test book."/> in its head. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. With RDFa property on a meta, name is not required, and content is given.
 

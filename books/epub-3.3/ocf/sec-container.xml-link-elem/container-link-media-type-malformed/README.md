@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with <links><link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/></links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link has media-type="oebps-package+xml", the valid value without its type and /. Everything else is the EPUB 3 template, which raises no finding.
+The book is the EPUB 3 template with \<links>\<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>\</links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link has media-type="oebps-package+xml", the valid value without its type and /. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. RFC 2046 gives a media type as a type and a subtype, and RFC 2045, to which it refers for the syntax, separates them with /. oebps-package+xml has no type and no /. No book in the library has a media-type value without a / in a package document or container.xml; rootfile-wrong-media-type has a well-formed media type of the wrong kind.
 

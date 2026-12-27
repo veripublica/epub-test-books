@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml shows a generated gray JPEG with an image map that holds <area shape="rect" coords="5,0,0,5" href="about.xhtml" alt="About this book"/>. The book is area-coords-integers with the first and third numbers swapped. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml shows a generated gray JPEG with an image map that holds \<area shape="rect" coords="5,0,0,5" href="about.xhtml" alt="About this book"/>. The book is area-coords-integers with the first and third numbers swapped. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The first number, 5, is not less than the third, 0. The second, 0, is less than the fourth, 5, so only the first pair is out of order. The image map processing model swaps such numbers (4.8.14.2 image-map-processing-model, step 5), so the area gets the same clickable region as in area-coords-integers.
 

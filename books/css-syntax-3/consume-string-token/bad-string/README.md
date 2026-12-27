@@ -27,7 +27,7 @@ CSS Syntax Level 3, [`consume-string-token`](https://www.w3.org/TR/css-syntax-3/
 
 > newline
 >
-> This is a parse error. Reconsume the current input code point, create a <bad-string-token>, and return it.
+> This is a parse error. Reconsume the current input code point, create a `<bad-string-token>`, and return it.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

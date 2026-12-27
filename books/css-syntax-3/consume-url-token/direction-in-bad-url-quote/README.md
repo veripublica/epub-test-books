@@ -33,7 +33,7 @@ CSS Syntax Level 3, [`consume-url-token`](https://www.w3.org/TR/css-syntax-3/#co
 >
 > non-printable code point
 >
-> This is a parse error. Consume the remnants of a bad url, create a <bad-url-token>, and return it.
+> This is a parse error. Consume the remnants of a bad url, create a `<bad-url-token>`, and return it.
 
 CSS Syntax Level 3, [`consume-remnants-of-bad-url`](https://www.w3.org/TR/css-syntax-3/#consume-remnants-of-bad-url) (4.3.15 Consume the remnants of a bad url; Candidate Recommendation Draft, 1 October 2026):
 

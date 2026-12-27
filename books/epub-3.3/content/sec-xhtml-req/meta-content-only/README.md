@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <meta content="true"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<meta content="true"/> in its head. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. A meta needs exactly one of name, http-equiv, charset and itemprop, and this one has none.
 

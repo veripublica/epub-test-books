@@ -27,15 +27,15 @@ CSS Syntax Level 3, [`consume-url-token`](https://www.w3.org/TR/css-syntax-3/#co
 
 > U+0029 RIGHT PARENTHESIS ())
 >
-> Return the <url-token>.
+> Return the `<url-token>`.
 >
 > EOF
 >
-> This is a parse error. Return the <url-token>.
+> This is a parse error. Return the `<url-token>`.
 
 CSS Syntax Level 3, [`consume-block-contents`](https://www.w3.org/TR/css-syntax-3/#consume-block-contents) (5.5.5. Consume a block’s contents; Candidate Recommendation Draft, 1 October 2026):
 
-> <EOF-token>
+> `<EOF-token>`
 >
 > <}-token>
 >
@@ -45,17 +45,17 @@ CSS Syntax Level 3, [`consume-block-contents`](https://www.w3.org/TR/css-syntax-
 >
 > Consume a declaration from input, with nested set to true. If a declaration was returned, append it to decls, and discard a mark from input.
 >
-> Otherwise, restore a mark from input, then consume a qualified rule from input, with nested set to true, and <semicolon-token> as the stop token.
+> Otherwise, restore a mark from input, then consume a qualified rule from input, with nested set to true, and `<semicolon-token>` as the stop token.
 
 CSS Syntax Level 3, [`consume-declaration`](https://www.w3.org/TR/css-syntax-3/#consume-declaration) (5.5.6. Consume a declaration; Candidate Recommendation Draft, 1 October 2026):
 
-> If the next token is an <ident-token>, consume a token from input and set decl's name to the token’s value.
+> If the next token is an `<ident-token>`, consume a token from input and set decl's name to the token’s value.
 >
 > Otherwise, consume the remnants of a bad declaration from input, with nested, and return nothing.
 
 CSS Syntax Level 3, [`consume-qualified-rule`](https://www.w3.org/TR/css-syntax-3/#consume-qualified-rule) (5.5.3. Consume a qualified rule; Candidate Recommendation Draft, 1 October 2026):
 
-> <EOF-token>
+> `<EOF-token>`
 >
 > stop token (if passed)
 >

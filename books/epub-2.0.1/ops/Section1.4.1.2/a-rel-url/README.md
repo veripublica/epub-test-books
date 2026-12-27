@@ -31,7 +31,7 @@ OPS 2.0.1, [`Section1.4.1.2`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#
 
 XHTML Modularization 1.1, [`a_module_XHTML_Datatypes`](https://www.w3.org/TR/xhtml-modularization/dtd_module_defs.html#a_module_XHTML_Datatypes) (F.2.3. XHTML Datatypes):
 
-> <!ENTITY % LinkTypes.datatype "NMTOKENS" >
+> `<!ENTITY % LinkTypes.datatype "NMTOKENS" >`
 
 XML 1.0, Fifth Edition, [`nmtok`](https://www.w3.org/TR/xml/#nmtok) (3.3.1 Attribute Types):
 

@@ -27,7 +27,7 @@ CSS Syntax Level 3, [`consume-string-token`](https://www.w3.org/TR/css-syntax-3/
 
 > anything else
 >
-> Append the current input code point to the <string-token>’s value.
+> Append the current input code point to the `<string-token>`’s value.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

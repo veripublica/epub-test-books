@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In content.xhtml, the body holds the processing instruction <?XmL ?>. Everything else is the EPUB 2 template, which raises no finding.
+In content.xhtml, the body holds the processing instruction \<?XmL ?>. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. The target of a processing instruction may not be the letters x, m, l in any mix of case, and XmL is that name in mixed case. The document is not well-formed XML. A check that compares the target with xml and XML only would miss it.
 

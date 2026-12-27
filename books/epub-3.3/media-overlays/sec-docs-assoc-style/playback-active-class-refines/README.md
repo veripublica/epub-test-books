@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with one media overlay: content.smil pairs the paragraph p1 of content.xhtml with audio.mp3, three seconds of silent MP3, from 0:00:00 to 0:00:03. content.xhtml's manifest item has media-overlay="mo", and the package gives the overlay's duration and the total, both 0:00:03. In this set: The package declares media:active-class active and <meta property="media:playback-active-class" refines="#mo">playing</meta>, and content.xhtml links style.css, which defines p.active and html.playing.
+The book is the EPUB 3 template with one media overlay: content.smil pairs the paragraph p1 of content.xhtml with audio.mp3, three seconds of silent MP3, from 0:00:00 to 0:00:03. content.xhtml's manifest item has media-overlay="mo", and the package gives the overlay's duration and the total, both 0:00:03. In this set: The package declares media:active-class active and \<meta property="media:playback-active-class" refines="#mo">playing\</meta>, and content.xhtml links style.css, which defines p.active and html.playing.
 
 Expected result: Invalid. The class properties must not be used with refines.
 

@@ -25,9 +25,9 @@ Expected result: Invalid. A lone semicolon inside a block is discarded, so direc
 
 CSS Syntax Level 3, [`consume-block-contents`](https://www.w3.org/TR/css-syntax-3/#consume-block-contents) (5.5.5 Consume a block’s contents; Candidate Recommendation Draft, 1 October 2026):
 
-> <whitespace-token>
+> `<whitespace-token>`
 >
-> <semicolon-token>
+> `<semicolon-token>`
 >
 > Discard a token from input.
 

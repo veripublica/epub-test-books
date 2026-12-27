@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 content.xhtml links one stylesheet, style.css. It holds @supports foo { p { direction: rtl; } }. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Valid. foo is not in parentheses, so it does not match the @supports grammar, not even <general-enclosed>. The rule is invalid, and CSS ignores it with everything inside it. The parsed style sheet therefore holds no direction property, and EPUB 3.3 forbids only a declared one (w3c/epub-specs#3115).
+Expected result: Valid. foo is not in parentheses, so it does not match the @supports grammar, not even \<general-enclosed>. The rule is invalid, and CSS ignores it with everything inside it. The parsed style sheet therefore holds no direction property, and EPUB 3.3 forbids only a declared one (w3c/epub-specs#3115).
 
 ## Question
 
@@ -25,9 +25,9 @@ Expected result: Valid. foo is not in parentheses, so it does not match the @sup
 
 CSS Conditional Rules Module Level 3, [`at-supports`](https://www.w3.org/TR/css-conditional-3/#at-supports) (6. Feature queries: the @supports rule; Candidate Recommendation Draft, 15 August 2024):
 
-> <supports-in-parens> = ( <supports-condition> ) | <supports-feature> | <general-enclosed>
+> `<supports-in-parens>` = ( `<supports-condition>` ) | `<supports-feature>` | `<general-enclosed>`
 
-> Any @supports rule that does not parse according to the grammar above (that is, a rule that does not match this loose grammar which includes the <general-enclosed> production) is invalid. Style sheets must not use such a rule and processors must ignore such a rule (including all of its contents).
+> Any @supports rule that does not parse according to the grammar above (that is, a rule that does not match this loose grammar which includes the `<general-enclosed>` production) is invalid. Style sheets must not use such a rule and processors must ignore such a rule (including all of its contents).
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

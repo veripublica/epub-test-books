@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In content.xhtml, a new paragraph holds <a href="about.xhtml#nope">About this book</a>. about.xhtml is the template's first spine document, and it has no element with the ID nope. Everything else is the EPUB 2 template, which raises no finding.
+In content.xhtml, a new paragraph holds \<a href="about.xhtml#nope">About this book\</a>. about.xhtml is the template's first spine document, and it has no element with the ID nope. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid, on the reading that OPS 2.0.1 takes in the HTML 4.01 rules for links. OPS section 2.3 says the XHTML vocabulary follows XHTML 1.1, XHTML 1.1 points to XHTML Modularization, and Modularization takes the semantics of its elements from HTML 4. There, a link to an element names it by its fragment identifier, and a reference to a resource that is not there is an error. about.xhtml has no element nope, so the link names no destination anchor. Each step of the chain is stated in the specifications, and HTML 4.01 calls the missing target an error in so many words.
 

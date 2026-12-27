@@ -13,9 +13,9 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In content.xhtml, the body holds <div><p>One</p></div></div><p>Two</p></section>. Everything else is the EPUB 2 template, which raises no finding.
+In content.xhtml, the body holds \<div>\<p>One\</p>\</div>\</div>\<p>Two\</p>\</section>. Everything else is the EPUB 2 template, which raises no finding.
 
-Expected result: Invalid. The end tag </div> comes while body is the open element. Its name does not match, which breaks the well-formedness constraint Element Type Match, so the document is not well-formed XML.
+Expected result: Invalid. The end tag \</div> comes while body is the open element. Its name does not match, which breaks the well-formedness constraint Element Type Match, so the document is not well-formed XML.
 
 ## Question
 

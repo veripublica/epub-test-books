@@ -24,7 +24,7 @@ Expected result: Valid. The EPUB rootfile is the first rootfile of type applicat
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010):
 
-> The <rootfiles> element MUST contain at least one <rootfile> element that has a media-type of “application/oebps-package+xml”. Only one <rootfile> element with a media-type of “application/oebps-package+xml” SHOULD be included. The file referenced by the first <rootfile> element that has a media-type of “application/oebps-package+xml” will be considered the EPUB rootfile.
+> The `<rootfiles>` element MUST contain at least one `<rootfile>` element that has a media-type of “application/oebps-package+xml”. Only one `<rootfile>` element with a media-type of “application/oebps-package+xml” SHOULD be included. The file referenced by the first `<rootfile>` element that has a media-type of “application/oebps-package+xml” will be considered the EPUB rootfile.
 
 ## Expected result
 

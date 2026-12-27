@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with <links><link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/></links> after rootfiles in META-INF/container.xml (the valid set container-links), with that links element written twice in a row, each holding the same one link. Everything else is the EPUB 3 template, which raises no finding.
+The book is the EPUB 3 template with \<links>\<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>\</links> after rootfiles in META-INF/container.xml (the valid set container-links), with that links element written twice in a row, each holding the same one link. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The content model of container allows one links element at most. The Usage line of links says "Repeatable", which read alone would make the book valid; the specification's editor answered in w3c/epub-specs#3144 that the content model is meant and "Repeatable" is the outlier.
 

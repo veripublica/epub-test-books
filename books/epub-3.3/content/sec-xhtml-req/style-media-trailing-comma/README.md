@@ -33,17 +33,17 @@ HTML Living Standard, [`the-style-element`](https://html.spec.whatwg.org/multipa
 
 HTML Living Standard, [`mq`](https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#mq) (2.3.10 Media queries; checked 2026-12-03):
 
-> A string is a valid media query list if it matches the <media-query-list> production of Media Queries.
+> A string is a valid media query list if it matches the `<media-query-list>` production of Media Queries.
 
 Media Queries Level 4, [`mq-syntax`](https://www.w3.org/TR/mediaqueries-4/#mq-syntax) (3. Syntax):
 
-> To parse a <media-query-list> production, parse a comma-separated list of component values, then parse each entry in the returned list as a <media-query>.
+> To parse a `<media-query-list>` production, parse a comma-separated list of component values, then parse each entry in the returned list as a `<media-query>`.
 
 CSS Syntax Level 3, [`parse-comma-separated-list-of-component-values`](https://www.w3.org/TR/css-syntax-3/#parse-comma-separated-list-of-component-values) (5.4.10 Parse a comma-separated list of component values; Candidate Recommendation Draft, 1 October 2026):
 
 > While input is not empty:
 >
-> Consume a list of component values from input, with <comma-token> as the stop token, and append the result to groups.
+> Consume a list of component values from input, with `<comma-token>` as the stop token, and append the result to groups.
 >
 > Discard a token from input.
 

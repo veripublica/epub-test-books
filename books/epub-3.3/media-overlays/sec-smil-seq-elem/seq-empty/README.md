@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-Start from seq, and close the seq empty, <seq id="s1" epub:textref="content.xhtml#content" epub:type="chapter"/>, with the par that pairs p1 with the audio moved out beside it, as a child of body. The seq keeps its epub:textref, and the par still refers to content.xhtml. Everything else is the EPUB 3 template, which raises no finding.
+Start from seq, and close the seq empty, \<seq id="s1" epub:textref="content.xhtml#content" epub:type="chapter"/>, with the par that pairs p1 with the audio moved out beside it, as a child of body. The seq keeps its epub:textref, and the par still refers to content.xhtml. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The seq holds neither a par nor a seq. body-empty tests the same sentence on body; this is the seq content model, which a checker may test separately. seq-no-textref is a different defect, a seq without epub:textref.
 

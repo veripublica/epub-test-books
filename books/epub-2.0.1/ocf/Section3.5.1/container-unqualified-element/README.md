@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-container.xml has a <foo/> element after rootfiles. Everything else is the EPUB 2 template, which raises no finding.
+container.xml has a \<foo/> element after rootfiles. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. foo is in the container namespace, so it is not removed, and the schema does not allow it. An example in the specification, which is not normative, gives this case as non-conformant.
 
@@ -24,11 +24,11 @@ Expected result: Invalid. foo is in the container namespace, so it is not remove
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010):
 
-> Conforming container.xml files MUST be valid according to the RELAX NG OCF schema with the <container> element as the root element after removing all elements (and child nodes of these elements) and attributes from other namespaces.
+> Conforming container.xml files MUST be valid according to the RELAX NG OCF schema with the `<container>` element as the root element after removing all elements (and child nodes of these elements) and attributes from other namespaces.
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010), from an example, which is not normative:
 
-> is non-conformant due to the non-namespace-qualified use of the <foo> element.
+> is non-conformant due to the non-namespace-qualified use of the `<foo>` element.
 
 ## Expected result
 

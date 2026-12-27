@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In package.opf, the metadata gets <meta property="foo:bar">Content.</meta>. No prefix attribute is added to package. It is prefix-undeclared moved from content.xhtml to the package document. Everything else is the EPUB 3 template, which raises no finding.
+In package.opf, the metadata gets \<meta property="foo:bar">Content.\</meta>. No prefix attribute is added to package. It is prefix-undeclared moved from content.xhtml to the package document. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. foo is not one of the reserved prefixes for the package document (a11y, dcterms, marc, media, onix, rendition, schema, xsd), and nothing declares it. The library's undeclared-prefix sets are all in content documents; in its package documents every prefixed property uses a reserved prefix. The valid twin, with prefix="foo: https://example.org/epub-test-books/vocab#" added to package, is package-prefix-declared.
 

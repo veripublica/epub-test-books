@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-OEBPS/image.svg (image/svg+xml in the manifest) is a gray square whose rect holds <animate attributeName="x" from="0" to="10" dur="1s"/>, the element of svg-inline-animate. content.xhtml shows it with <img src="image.svg" alt="A gray square."/>, as in svg-text-not-nfc, with an ASCII title. Everything else is the EPUB 2 template, which raises no finding.
+OEBPS/image.svg (image/svg+xml in the manifest) is a gray square whose rect holds \<animate attributeName="x" from="0" to="10" dur="1s"/>, the element of svg-inline-animate. content.xhtml shows it with \<img src="image.svg" alt="A gray square."/>, as in svg-text-not-nfc, with an ASCII title. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. animate is an SVG animation element, and the sentence is about SVG in OPS, not only SVG inside an XHTML document; Section 2.5.2 covers an SVG file shown by an XHTML img. Section2.5.1 has only the two inline books, so a checker that applies the rule only to inline SVG passes both of them and accepts this one. Without the animate, the book is a valid stand-alone SVG image; no EPUB 2 set has one yet.
 

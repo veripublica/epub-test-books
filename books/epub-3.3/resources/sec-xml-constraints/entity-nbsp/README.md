@@ -13,9 +13,9 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml has <!DOCTYPE html> and holds &nbsp;. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml has \<!DOCTYPE html> and holds &nbsp;. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Invalid. <!DOCTYPE html> names no DTD and declares nothing, and XML itself has only amp, lt, gt, apos and quot. The document is not well-formed. &#160; gives the same character.
+Expected result: Invalid. \<!DOCTYPE html> names no DTD and declares nothing, and XML itself has only amp, lt, gt, apos and quot. The document is not well-formed. &#160; gives the same character.
 
 ## Question
 

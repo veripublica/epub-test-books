@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-Start from custom-attribute-w3-domain, and change the namespace from https://www.w3.org/ns/epub-test-books to https://www.idpf.org/ns/epub-test-books: <p xmlns:x="https://www.idpf.org/ns/epub-test-books" x:data="1">. Everything else is the EPUB 3 template, which raises no finding.
+Start from custom-attribute-w3-domain, and change the namespace from https://www.w3.org/ns/epub-test-books to https://www.idpf.org/ns/epub-test-books: \<p xmlns:x="https://www.idpf.org/ns/epub-test-books" x:data="1">. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The namespace's domain, www.idpf.org, includes idpf.org, so the attribute is not a custom attribute, and HTML does not define it. The clause lists two strings; custom-attribute-w3-domain and custom-attribute-its-namespace test w3.org, and no set tests idpf.org. The namespace is not the EPUB one (http://www.idpf.org/2007/ops), so a checker that blocks only unknown epub: attributes would accept it.
 

@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-OEBPS/image.svg (image/svg+xml in the manifest) is a gray square that also holds <script type="text/ecmascript">var a = 1;</script>, the element of svg-inline-script. content.xhtml shows it with <img src="image.svg" alt="A gray square."/>, as in svg-text-not-nfc, with an ASCII title. Everything else is the EPUB 2 template, which raises no finding.
+OEBPS/image.svg (image/svg+xml in the manifest) is a gray square that also holds \<script type="text/ecmascript">var a = 1;\</script>, the element of svg-inline-script. content.xhtml shows it with \<img src="image.svg" alt="A gray square."/>, as in svg-text-not-nfc, with an ASCII title. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. script is an SVG scripting feature, and the sentence is about SVG in OPS, not only SVG inside an XHTML document; Section 2.5.2 covers an SVG file shown by an XHTML img. This is the stand-alone counterpart of svg-inline-script. The same file with animate is asked for in a separate issue.
 

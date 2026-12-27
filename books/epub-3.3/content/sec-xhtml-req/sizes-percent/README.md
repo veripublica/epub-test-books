@@ -30,7 +30,7 @@ HTML Living Standard, [`sizes-attributes`](https://html.spec.whatwg.org/multipag
 
 > If present, the value must be a valid source size list.
 
-> Percentages are not allowed in a <source-size-value>, to avoid confusion about what it would be relative to.
+> Percentages are not allowed in a `<source-size-value>`, to avoid confusion about what it would be relative to.
 
 ## Expected result
 

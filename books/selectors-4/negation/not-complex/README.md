@@ -25,7 +25,7 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 Selectors Level 4, [`negation`](https://www.w3.org/TR/selectors-4/#negation) (4.3. The Negation (Matches-None) Pseudo-class: :not(); Working Draft, 22 January 2026):
 
-> The negation pseudo-class, :not(), is a functional pseudo-class taking a <complex-real-selector-list> as an argument. It represents an element that is not represented by its argument.
+> The negation pseudo-class, :not(), is a functional pseudo-class taking a `<complex-real-selector-list>` as an argument. It represents an element that is not represented by its argument.
 >
 > Note: In Selectors Level 3, only a single simple selector was allowed as the argument to :not().
 

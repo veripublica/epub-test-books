@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The package document's guide holds <reference type="intro" title="Contents" href="content.xhtml"/>. The book is guide-valid with type="toc" changed to type="intro". Everything else is the EPUB 2 template, which raises no finding.
+The package document's guide holds \<reference type="intro" title="Contents" href="content.xhtml"/>. The book is guide-valid with type="toc" changed to type="intro". Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. intro is not in the list of type values, so it must begin with other., and it does not. The specification's own example writes it other.intro.
 

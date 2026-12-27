@@ -29,7 +29,7 @@ Selectors Level 4, [`attrnmsp`](https://www.w3.org/TR/selectors-4/#attrnmsp) (6.
 
 CSS Syntax Level 3, [`style-rules`](https://www.w3.org/TR/css-syntax-3/#style-rules) (8.1. Style rules; Candidate Recommendation Draft, 1 October 2026):
 
-> The prelude of the qualified rule is parsed as a <selector-list>. If this returns failure, the entire style rule is invalid.
+> The prelude of the qualified rule is parsed as a `<selector-list>`. If this returns failure, the entire style rule is invalid.
 
 CSS Syntax Level 3, [`css-stylesheets`](https://www.w3.org/TR/css-syntax-3/#css-stylesheets) (8. CSS stylesheets; Candidate Recommendation Draft, 1 October 2026):
 

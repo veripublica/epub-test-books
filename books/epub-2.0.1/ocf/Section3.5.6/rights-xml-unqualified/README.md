@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The container also holds META-INF/rights.xml: an XML declaration, <?xml version="1.0" encoding="UTF-8"?>, then <rights><note>Rights information.</note></rights> with no namespace. Everything else is the EPUB 2 template, which raises no finding.
+The container also holds META-INF/rights.xml: an XML declaration, \<?xml version="1.0" encoding="UTF-8"?>, then \<rights>\<note>Rights information.\</note>\</rights> with no namespace. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Valid. The file is well-formed and uses no namespace prefix, so it meets the MUST. Namespace-qualified elements are only a SHOULD here; a warning would fit. For metadata.xml the same wording is a MUST (section 3.5.3, "its contents MUST be valid XML with namespace-qualified elements"), which makes metadata-xml-unqualified invalid; this book shows whether a checker applies that rule to rights.xml too. The file is written as metadata-xml-unqualified writes its metadata.xml, with rights as the root.
 

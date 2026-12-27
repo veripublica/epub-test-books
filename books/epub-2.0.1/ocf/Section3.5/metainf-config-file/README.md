@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The container also holds META-INF/options.xml, a small well-formed XML file: <?xml version="1.0" encoding="UTF-8"?>, then <options xmlns="https://example.org/epub-test-books/ns"/>. The conformance section of OCF 2.0.1 asks every XML file in the container for an XML declaration, as in rights-xml-unqualified. It is not in the manifest and nothing refers to it. Everything else is the EPUB 2 template, which raises no finding.
+The container also holds META-INF/options.xml, a small well-formed XML file: \<?xml version="1.0" encoding="UTF-8"?>, then \<options xmlns="https://example.org/epub-test-books/ns"/>. The conformance section of OCF 2.0.1 asks every XML file in the container for an XML declaration, as in rights-xml-unqualified. It is not in the manifest and nothing refers to it. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Valid. OCF 2.0.1 expects files at the META-INF/ level other than the ones it names, and tells reading systems to ignore them. No sentence forbids a container to hold one. Section 3.1 keeps files used by the publication rendition out of META-INF, and options.xml is not used by it: it is not in the manifest and nothing links to it. extra-file-in-root and extra-unlisted-file show the same for a stray file outside META-INF.
 

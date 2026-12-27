@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-It is img-jpeg with the image renamed image.png and declared image/png: content.xhtml holds <img src="image.png" alt="A small gray square."/>, and the file is still the generated 8×8 gray JPEG. The file name and the media type agree; only the bytes do not. Everything else is the EPUB 2 template, which raises no finding.
+It is img-jpeg with the image renamed image.png and declared image/png: content.xhtml holds \<img src="image.png" alt="A small gray square."/>, and the file is still the generated 8×8 gray JPEG. The file name and the media type agree; only the bytes do not. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. image/png is an OPS Core Media Type whose reference is RFC 2083, the PNG specification, and a JPEG does not conform to it. The library applies the same OPF sentence to text/css in the css-* sets of package/Section1.4.1.2 (for example css-property-not-css2, invalid). No book in the library declares a JPEG as image/png. Two sets come near. media-type-image-jpg (#49, EPUB 3) declares a JPEG as image/jpg, which is not a core media type. object-type-mismatch has an object type of image/png for a JPEG whose manifest item says image/jpeg. Here both image/jpeg and image/png are core media types; only the bytes do not match.
 

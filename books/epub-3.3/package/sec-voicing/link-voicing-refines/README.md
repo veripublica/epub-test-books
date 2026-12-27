@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-dc:title gets id="title", and the metadata gets <link rel="voicing" refines="#title" href="https://example.org/epub-test-books/title.mp3" media-type="audio/mpeg"/>. The audio is outside the container, as the remote record in link-hreflang-malformed is, so nothing joins the container or the manifest, and the book's content still has no audio. Everything else is the EPUB 3 template, which raises no finding.
+dc:title gets id="title", and the metadata gets \<link rel="voicing" refines="#title" href="https://example.org/epub-test-books/title.mp3" media-type="audio/mpeg"/>. The audio is outside the container, as the remote record in link-hreflang-malformed is, so nothing joins the container or the manifest, and the book's content still has no audio. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The link has a refines that resolves to dc:title and an audio media-type. No book in the library has a valid link with refines; record and alternate forbid it, voicing requires it. A checker that rejects refines on every link would reject this book. link-voicing-no-refines is the invalid twin, with no refines.
 

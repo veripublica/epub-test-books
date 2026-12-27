@@ -24,7 +24,7 @@ Expected result: Valid. Elements from other namespaces are removed before the sc
 
 OCF 2.0.1, [section 3.5.1](https://idpf.org/epub/20/spec/OCF_2.0.1_draft.doc) (Container – META-INF/container.xml (Required); Recommended Specification, 4 September 2010):
 
-> Conforming container.xml files MUST be valid according to the RELAX NG OCF schema with the <container> element as the root element after removing all elements (and child nodes of these elements) and attributes from other namespaces.
+> Conforming container.xml files MUST be valid according to the RELAX NG OCF schema with the `<container>` element as the root element after removing all elements (and child nodes of these elements) and attributes from other namespaces.
 
 ## Expected result
 

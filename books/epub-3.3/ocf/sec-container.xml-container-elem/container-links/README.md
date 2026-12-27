@@ -16,9 +16,9 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 In META-INF/container.xml, after rootfiles, the container gains:
 
 xml
-<links>
-  <link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>
-</links>
+\<links>
+  \<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>
+\</links>
 
 
 The href names the package document, the file the rootfile also names. Everything else is the EPUB 3 template, which raises no finding.

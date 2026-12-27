@@ -25,11 +25,11 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 Selectors Level 4, [`matches`](https://www.w3.org/TR/selectors-4/#matches) (4.2. The Matches-Any Pseudo-class: :is(); Working Draft, 22 January 2026):
 
-> The matches-any pseudo-class, :is(), is a functional pseudo-class taking a <forgiving-selector-list> as its sole argument. If the argument, after parsing, is an empty list, the pseudo-class is valid but matches nothing.
+> The matches-any pseudo-class, :is(), is a functional pseudo-class taking a `<forgiving-selector-list>` as its sole argument. If the argument, after parsing, is an empty list, the pseudo-class is valid but matches nothing.
 
-Selectors Level 4, [`forgiving-selector`](https://www.w3.org/TR/selectors-4/#forgiving-selector) (16.1. <forgiving-selector-list> and <forgiving-relative-selector-list>; Working Draft, 22 January 2026):
+Selectors Level 4, [`forgiving-selector`](https://www.w3.org/TR/selectors-4/#forgiving-selector) (16.1. `<forgiving-selector-list>` and `<forgiving-relative-selector-list>`; Working Draft, 22 January 2026):
 
-> The <forgiving-selector-list> production instead parses each selector in the list individually, simply ignoring ones that fail to parse, so the remaining selectors can still be used.
+> The `<forgiving-selector-list>` production instead parses each selector in the list individually, simply ignoring ones that fail to parse, so the remaining selectors can still be used.
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

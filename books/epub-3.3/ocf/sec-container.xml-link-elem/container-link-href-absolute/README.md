@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 3 template with <links><link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/></links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link href is /OEBPS/package.opf. Everything else is the EPUB 3 template, which raises no finding.
+The book is the EPUB 3 template with \<links>\<link href="OEBPS/package.opf" rel="related" media-type="application/oebps-package+xml"/>\</links> after rootfiles in META-INF/container.xml (the valid set container-links), with one change: the link href is /OEBPS/package.opf. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. /OEBPS/package.opf starts with U+002F (/), so it is not a path-relative-URL string. It is the link counterpart of rootfile-full-path-absolute.
 

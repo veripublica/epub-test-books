@@ -15,7 +15,7 @@ This book is a set of epub-test-books, a library of small EPUB files that each s
 
 style.css holds p { -epub-text-combine: horizontal 2; }. Everything else is the EPUB 3 template, which raises no finding.
 
-Expected result: Valid. horizontal <number> is a value of the deprecated -epub-text-combine.
+Expected result: Valid. horizontal \<number> is a value of the deprecated -epub-text-combine.
 
 ## Question
 
@@ -29,7 +29,7 @@ EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 
 EPUB 3.3, [`sec-css-prefixed`](https://www.w3.org/TR/epub-33/#sec-css-prefixed):
 
-> Name: -epub-text-combine (deprecated) Value: none | horizontal | horizontal <number>
+> Name: -epub-text-combine (deprecated) Value: none | horizontal | horizontal `<number>`
 
 ## Expected result
 

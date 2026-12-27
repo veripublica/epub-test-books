@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The EPUB 3 package has a legacy NCX: OEBPS/toc.ncx, the NCX of the EPUB 2 template with dtb:uid set to this book's unique identifier, a manifest item <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>, and <spine toc="ncx">. Everything else is the EPUB 3 template, which raises no finding.
+The EPUB 3 package has a legacy NCX: OEBPS/toc.ncx, the NCX of the EPUB 2 template with dtb:uid set to this book's unique identifier, a manifest item \<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>, and \<spine toc="ncx">. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. Section 5.9 lets an EPUB creator include an NCX, the spine's toc attribute names it, and it conforms to its OPF 2.0.1 definition. The name of the uid meta needs a word: OPF 2.0.1 says dtb:id, while its own example and Z39.86-2005 section 8.4.1 use dtb:uid. The library's EPUB 2 template follows the example (ncx-no-uid notes the question), and this book does the same. The EPUB 2 tree tests the NCX in EPUB 2 packages; this book shows whether a checker accepts it in an EPUB 3 package. The section's note says checkers "should not alert EPUB creators about the presence of legacy features". The invalid counterpart, with a dtb:uid that differs from the unique identifier, is legacy-ncx-uid-mismatch.
 

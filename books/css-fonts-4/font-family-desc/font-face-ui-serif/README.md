@@ -25,15 +25,15 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 CSS Fonts Module Level 4, [`font-family-desc`](https://www.w3.org/TR/css-fonts-4/#font-family-desc) (4.2. Font family: the font-family descriptor; Working Draft, 12 November 2026):
 
-> Name: font-family For: @font-face Value: <font-family-name> Initial: N/A
+> Name: font-family For: @font-face Value: `<font-family-name>` Initial: N/A
 
-CSS Fonts Module Level 4, [`font-family-name-syntax`](https://www.w3.org/TR/css-fonts-4/#font-family-name-syntax) (2.1.1. Syntax of <font-family-name>; Working Draft, 12 November 2026):
+CSS Fonts Module Level 4, [`font-family-name-syntax`](https://www.w3.org/TR/css-fonts-4/#font-family-name-syntax) (2.1.1. Syntax of `<font-family-name>`; Working Draft, 12 November 2026):
 
-> Font family names that happen to be the same as a font-family keyword value (e.g. CSS-wide keywords such as inherit, or <generic-font-family> keywords such as serif) must be quoted to prevent confusion with the keywords of the same names. UAs must not consider these keywords as matching the <font-family-name> type.
+> Font family names that happen to be the same as a font-family keyword value (e.g. CSS-wide keywords such as inherit, or `<generic-font-family>` keywords such as serif) must be quoted to prevent confusion with the keywords of the same names. UAs must not consider these keywords as matching the `<font-family-name>` type.
 
-CSS Fonts Module Level 4, [`generic-family-name-syntax`](https://www.w3.org/TR/css-fonts-4/#generic-family-name-syntax) (2.1.2. Syntax of <generic-font-family>; Working Draft, 12 November 2026):
+CSS Fonts Module Level 4, [`generic-family-name-syntax`](https://www.w3.org/TR/css-fonts-4/#generic-family-name-syntax) (2.1.2. Syntax of `<generic-font-family>`; Working Draft, 12 November 2026):
 
-> <generic-font-incomplete> = ui-serif | ui-sans-serif | ui-monospace | ui-rounded
+> `<generic-font-incomplete>` = ui-serif | ui-sans-serif | ui-monospace | ui-rounded
 
 EPUB 3.3, [`sec-css-req`](https://www.w3.org/TR/epub-33/#sec-css-req):
 

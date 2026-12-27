@@ -29,7 +29,7 @@ EPUB 3.3, [`sec-container-iri`](https://www.w3.org/TR/epub-33/#sec-container-iri
 
 What the attribute names: SVG 2, [`VertexMarkerProperties`](https://www.w3.org/TR/SVG2/painting.html#VertexMarkerProperties):
 
-> Indicates that the 'marker' element referenced by the <marker-ref> value will be drawn at the given vertex or vertices.
+> Indicates that the 'marker' element referenced by the `<marker-ref>` value will be drawn at the given vertex or vertices.
 
 ## Expected result
 

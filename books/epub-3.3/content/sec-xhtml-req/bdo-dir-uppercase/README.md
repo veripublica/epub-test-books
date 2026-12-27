@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The paragraph of content.xhtml is wrapped in <bdo dir="RTL">. Everything else is the EPUB 3 template, which raises no finding.
+The paragraph of content.xhtml is wrapped in \<bdo dir="RTL">. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. bdo has its dir attribute, and RTL is an ASCII case-insensitive match for rtl.
 

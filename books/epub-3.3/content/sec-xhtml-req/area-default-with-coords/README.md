@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml shows a generated gray JPEG with an image map that holds <area shape="default" coords="0,0,5,5" href="about.xhtml" alt="About this book"/>. The book is area-shape-default with the coords of area-coords-integers added. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml shows a generated gray JPEG with an image map that holds \<area shape="default" coords="0,0,5,5" href="about.xhtml" alt="About this book"/>. The book is area-shape-default with the coords of area-coords-integers added. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. shape="default" puts the area in the default state, which must not have coords. The value itself is a valid list of floating-point numbers, so the presence of the attribute is the only defect. area-shape-default (valid) has no coords, and area-no-shape-no-coords tests the opposite rule, a state that needs coords; no area set has an attribute its state forbids.
 

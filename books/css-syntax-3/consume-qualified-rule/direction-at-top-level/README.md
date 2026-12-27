@@ -25,7 +25,7 @@ Expected result: Valid. At the top level, direction: rtl; starts a qualified rul
 
 CSS Syntax Level 3, [`consume-qualified-rule`](https://www.w3.org/TR/css-syntax-3/#consume-qualified-rule) (5.5.3 Consume a qualified rule; Candidate Recommendation Draft, 1 October 2026):
 
-> <EOF-token>
+> `<EOF-token>`
 >
 > stop token (if passed)
 >

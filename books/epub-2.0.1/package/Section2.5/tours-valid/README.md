@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In the EPUB 2 template's package document, after spine, the package gains <tours><tour id="tour1" title="Tour"><site title="Content" href="content.xhtml"/></tour></tours>. content.xhtml is in the manifest and the spine. Everything else is the EPUB 2 template, which raises no finding.
+In the EPUB 2 template's package document, after spine, the package gains \<tours>\<tour id="tour1" title="Tour">\<site title="Content" href="content.xhtml"/>\</tour>\</tours>. content.xhtml is in the manifest and the spine. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Valid. tours is deprecated, and the specification keeps it, as with dc-metadata-deprecated. The schema in Appendix A places tours after spine and before guide. The tour has a title, and its site has a title and an href to an OPS Content Document in the manifest. No book in the library has a tours element.
 

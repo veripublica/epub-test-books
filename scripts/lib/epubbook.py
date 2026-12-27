@@ -69,7 +69,8 @@ def load_set(path: str, *, title: str, description: str, subject: str,
     info = SetInfo(path=path, title=title, description=description,
                    subject=subject, contributor=contributor)
     text = (info.book_dir / "README.md").read_text(encoding="utf-8")
-    info.about = parse_blocks(section(text, "About this book"))
+    # A README writes "\<" where GitHub would take "<" for an HTML tag.
+    info.about = parse_blocks(section(text, "About this book").replace("\\<", "<"))
     dates = re.findall(r"^- (\d{4}-\d{2}-\d{2}):", section(text, "History"),
                        re.M)
     if not dates:

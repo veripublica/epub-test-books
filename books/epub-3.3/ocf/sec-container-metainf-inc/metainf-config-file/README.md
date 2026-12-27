@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The container also holds META-INF/options.xml, a small well-formed XML file, <options xmlns="https://example.org/epub-test-books/ns"/>. It is not in the manifest and nothing refers to it. Everything else is the EPUB 3 template, which raises no finding.
+The container also holds META-INF/options.xml, a small well-formed XML file, \<options xmlns="https://example.org/epub-test-books/ns"/>. It is not in the manifest and nothing refers to it. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid, on the reading that "specifically" names the files the specification defines and does not exclude others. No sentence puts a MUST on EPUB creators against another configuration file in META-INF, and the Reading Systems sentence presumes such files occur. The file is not in the manifest, and nothing in the publication refers to it, as the last two sentences require. The sentence on "all other files" keeps files other than configuration files out of META-INF; options.xml is a configuration file, a file for reading systems that the publication does not use. The sentence comes from [w3c/epub-specs#1205](https://github.com/w3c/epub-specs/issues/1205), which replaced "Files other than the ones listed in that section MAY be included in the META-INF directory" with the present wording. In that thread a participant gave a licence file and a reading-system vendor's fixed-layout metadata file, neither in the manifest, as files that "would be okay as 'configuration' files in META-INF", so the list was meant to be open.
 

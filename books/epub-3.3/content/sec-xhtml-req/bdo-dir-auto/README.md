@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The paragraph of content.xhtml is wrapped in <bdo dir="auto">. Everything else is the EPUB 3 template, which raises no finding.
+The paragraph of content.xhtml is wrapped in \<bdo dir="auto">. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. auto is a keyword of dir, but HTML says it must not be specified on bdo.
 

@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The head of content.xhtml holds <style>p { direction: rtl; }</style>. Everything else is the EPUB 3 template, which raises no finding.
+The head of content.xhtml holds \<style>p { direction: rtl; }\</style>. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The style element holds a CSS style sheet, and that style sheet includes the direction property.
 

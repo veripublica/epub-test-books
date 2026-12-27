@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In the package document, dc:title gets id="title", and a new <meta refines="#title" property="alternate-script">テストブック</meta> follows it. Neither element has xml:lang, so both take en from xml:lang="en" on package. Everything else is the EPUB 3 template, which raises no finding.
+In the package document, dc:title gets id="title", and a new \<meta refines="#title" property="alternate-script">テストブック\</meta> follows it. Neither element has xml:lang, so both take en from xml:lang="en" on package. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The in-scope xml:lang of both dc:title and the meta is the package element's en. A checker has to resolve the inherited language of each element and compare them. No other book in the library uses alternate-script. With xml:lang="ja" on the meta the book would be valid.
 

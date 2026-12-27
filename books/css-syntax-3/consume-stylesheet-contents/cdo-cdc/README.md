@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml links one stylesheet, style.css. It holds <!-- p { margin: 0; } -->. Everything else is the EPUB 3 template, which raises no finding.
+content.xhtml links one stylesheet, style.css. It holds \<!-- p { margin: 0; } -->. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and it is UTF-8, so EPUB 3.3 asks nothing more of it. A parse error is not one of its requirements.
 
@@ -25,9 +25,9 @@ Expected result: Valid. The sheet holds neither direction nor unicode-bidi, and 
 
 CSS Syntax Level 3, [`consume-stylesheet-contents`](https://www.w3.org/TR/css-syntax-3/#consume-stylesheet-contents) (5.5.1 Consume a stylesheet’s contents; Candidate Recommendation Draft, 1 October 2026):
 
-> <CDO-token>
+> `<CDO-token>`
 >
-> <CDC-token>
+> `<CDC-token>`
 >
 > Discard a token from input.
 

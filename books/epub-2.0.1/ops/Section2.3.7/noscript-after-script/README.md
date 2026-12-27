@@ -12,7 +12,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-content.xhtml holds <script type="text/javascript">var a = 1;</script> and then <noscript><p>No script.</p></noscript>: noscript-before-script with the two elements in the other order. Everything else is the EPUB 2 template, which raises no finding.
+content.xhtml holds \<script type="text/javascript">var a = 1;\</script> and then \<noscript>\<p>No script.\</p>\</noscript>: noscript-before-script with the two elements in the other order. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Valid. The noscript comes after the closing tag of its script, and its content is a block element, as XHTML 1.1 asks. This is the valid twin of noscript-before-script; no other EPUB 2 set has a noscript.
 

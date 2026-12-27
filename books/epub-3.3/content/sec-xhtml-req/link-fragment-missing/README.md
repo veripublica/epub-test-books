@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-In content.xhtml, a new paragraph holds <a href="about.xhtml#nope">About this book</a>. about.xhtml is the template's first spine document, and it has no element with the ID nope. Everything else is the EPUB 3 template, which raises no finding.
+In content.xhtml, a new paragraph holds \<a href="about.xhtml#nope">About this book\</a>. about.xhtml is the template's first spine document, and it has no element with the ID nope. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Valid. The href is a valid URL and the file it names exists. No rule asks that the fragment of a link in a content document name an element; only the toc, landmarks and page-list navs have such a rule. The link is still broken for a reader, so a tool may report it.
 

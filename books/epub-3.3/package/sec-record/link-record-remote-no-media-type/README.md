@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The template gets the remote record link that link-hreflang-malformed uses, without its hreflang and without its media-type: <link rel="record" href="https://example.org/epub-test-books/record.xml"/>. Everything else is the EPUB 3 template, which raises no finding.
+The template gets the remote record link that link-hreflang-malformed uses, without its hreflang and without its media-type: \<link rel="record" href="https://example.org/epub-test-books/record.xml"/>. Everything else is the EPUB 3 template, which raises no finding.
 
 Expected result: Invalid. The record keyword's own sentence asks for media-type "when this keyword is specified", with no exception for a record outside the container. The link element section gives the general rule for every linked resource, and the keyword's sentence is the narrower rule, which wins for record. Read the other way, the keyword's sentence would only repeat what the link section already requires inside the container. EPUB 3.4 (Candidate Recommendation Draft, 18 December 2026) keeps both sentences unchanged.
 

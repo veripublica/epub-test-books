@@ -13,7 +13,7 @@
 
 This book is a set of epub-test-books, a library of small EPUB files that each show one rule or one defect.
 
-The book is the EPUB 2 template with <tours><tour id="tour1" title="Tour"><site title="Content" href="content.xhtml"/></tour></tours> after spine in the package document (the valid set tours-valid), with OEBPS/style.css added to the container and to the manifest as <item id="css" href="style.css" media-type="text/css"/>, and the site href changed to style.css, as in guide-href-css and ncx-src-css. Everything else is the EPUB 2 template, which raises no finding.
+The book is the EPUB 2 template with \<tours>\<tour id="tour1" title="Tour">\<site title="Content" href="content.xhtml"/>\</tour>\</tours> after spine in the package document (the valid set tours-valid), with OEBPS/style.css added to the container and to the manifest as \<item id="css" href="style.css" media-type="text/css"/>, and the site href changed to style.css, as in guide-href-css and ncx-src-css. Everything else is the EPUB 2 template, which raises no finding.
 
 Expected result: Invalid. style.css is in the manifest but is not an OPS Content Document. It is the tours counterpart of guide-href-css and ncx-src-css.
 
