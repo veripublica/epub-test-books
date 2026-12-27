@@ -707,6 +707,10 @@
   "section": "2.4.5",
   "title": "Conforming SVG Stand-Alone Files"
  },
+ "https://www.w3.org/TR/SVG2/painting.html#VertexMarkerProperties": {
+  "section": "13.7.2",
+  "title": "Vertex markers: the ‘marker-start’, ‘marker-mid’ and ‘marker-end’ properties"
+ },
  "https://www.w3.org/TR/SVG2/struct.html#IDAttribute": {
   "section": "5.11.2",
   "title": "Attributes common to all elements: ‘id’"
@@ -766,6 +770,10 @@
  "https://www.w3.org/TR/css-fonts-4/#generic-family-name-syntax": {
   "section": "2.1.2",
   "title": "Syntax of <generic-font-family>"
+ },
+ "https://www.w3.org/TR/css-masking-1/#the-mask-image": {
+  "section": "7.1",
+  "title": "Mask Image Source: the mask-image property"
  },
  "https://www.w3.org/TR/css-namespaces-3/#syntax": {
   "section": "3.1",
@@ -866,6 +874,10 @@
  "https://www.w3.org/TR/css-syntax-3/#style-rules": {
   "section": "8.1",
   "title": "Style rules"
+ },
+ "https://www.w3.org/TR/css-ui-3/#cursor": {
+  "section": "6.1.1",
+  "title": "Styling the Cursor: the cursor property"
  },
  "https://www.w3.org/TR/css-variables-1/#defining-variables": {
   "section": "2",
@@ -1426,6 +1438,10 @@
  "https://www.w3.org/TR/epub-rs-33/#sec-container-metainf-inc": {
   "section": "4.1.3",
   "title": "META-INF directory"
+ },
+ "https://www.w3.org/TR/filter-effects-1/#FilterProperty": {
+  "section": "5",
+  "title": "Graphic filters: the filter property"
  },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",
