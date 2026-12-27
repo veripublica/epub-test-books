@@ -1,0 +1,5 @@
+ERROR RSC-005: playOrder '1' differs from another element naming the same target [OEBPS/toc.ncx:12:5]
+ERROR RSC-005: playOrder '3' differs from another element naming the same target [OEBPS/toc.ncx:20:5]
+USAGE ADV-009: two navigation entries point to 'about.xhtml' with no fragment to tell them apart: 'About this book' and 'About this book, again'. Whichever the reader picks, they land in the same place [OEBPS/toc.ncx:20:5]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

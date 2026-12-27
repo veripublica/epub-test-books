@@ -1,0 +1,9 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): playorder-repeated.epub/OEBPS/toc.ncx(12,38): Error while parsing file: identical playOrder values for navPoint/navTarget/pageTarget that do not refer to same target
+ERROR(RSC-005): playorder-repeated.epub/OEBPS/toc.ncx(16,38): Error while parsing file: identical playOrder values for navPoint/navTarget/pageTarget that do not refer to same target
+
+Check finished with errors
+Messages: 0 fatals / 2 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

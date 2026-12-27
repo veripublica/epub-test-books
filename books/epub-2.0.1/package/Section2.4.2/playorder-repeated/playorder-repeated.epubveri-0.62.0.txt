@@ -1,0 +1,4 @@
+ERROR RSC-005: identical playOrder value '1' on elements that do not refer to the same target [OEBPS/toc.ncx:12:5]
+ERROR RSC-005: identical playOrder value '1' on elements that do not refer to the same target [OEBPS/toc.ncx:16:5]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

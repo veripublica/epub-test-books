@@ -1,0 +1,5 @@
+ERROR RSC-006: remote resource 'https://example.org/epub-test-books/image.jpg' is not allowed in this context [OEBPS/package.opf:30:5]
+WARNING OPF-018: stylesheet declares the "remote-resources" property but uses no remote resource [OEBPS/style.css]
+USAGE OPF-097: 'https://example.org/epub-test-books/image.jpg' is declared in the manifest, but no content document references it [OEBPS/package.opf:30:5]
+— 1 error(s), 1 warning(s): INVALID
+[exit 1]

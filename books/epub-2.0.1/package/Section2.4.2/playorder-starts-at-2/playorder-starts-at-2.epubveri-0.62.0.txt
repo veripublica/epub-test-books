@@ -1,0 +1,5 @@
+ERROR RSC-005: no element carries playOrder "1"; the sequence must start at 1 [OEBPS/toc.ncx:12:5]
+ERROR RSC-005: playOrder '2' has no predecessor '1' [OEBPS/toc.ncx:12:5]
+ERROR RSC-005: no element carries playOrder "1"; the sequence must start at 1 [OEBPS/toc.ncx:16:5]
+— 3 error(s), 0 warning(s): INVALID
+[exit 1]

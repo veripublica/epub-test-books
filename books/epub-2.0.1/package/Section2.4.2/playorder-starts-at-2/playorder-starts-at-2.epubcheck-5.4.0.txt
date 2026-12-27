@@ -1,0 +1,10 @@
+Validating using EPUB version 2.0.1 rules.
+ERROR(RSC-005): playorder-starts-at-2.epub/OEBPS/toc.ncx(12,38): Error while parsing file: the first playOrder value is not 1
+ERROR(RSC-005): playorder-starts-at-2.epub/OEBPS/toc.ncx(12,38): Error while parsing file: playOrder sequence has gaps
+ERROR(RSC-005): playorder-starts-at-2.epub/OEBPS/toc.ncx(16,38): Error while parsing file: the first playOrder value is not 1
+
+Check finished with errors
+Messages: 0 fatals / 3 errors / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

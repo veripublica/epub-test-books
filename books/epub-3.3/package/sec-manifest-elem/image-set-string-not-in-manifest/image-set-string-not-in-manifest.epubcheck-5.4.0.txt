@@ -1,0 +1,7 @@
+Validating using EPUB version 3.4 rules.
+USAGE(OPF-003): image-set-string-not-in-manifest.epub/./image-set-string-not-in-manifest.epub(-1,-1): Item "OEBPS/image.jpg" exists in the EPUB, but is not declared in the OPF manifest.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 0]

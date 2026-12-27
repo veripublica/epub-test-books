@@ -1,0 +1,10 @@
+Validating using EPUB version 3.4 rules.
+WARNING(OPF-018): image-set-string-remote.epub/OEBPS/style.css(0,0): The "remote-resources" property was declared in the Package Document, but no reference to remote resources has been found.
+ERROR(RSC-006): image-set-string-remote.epub/OEBPS/package.opf(30,100): Remote resource reference is not allowed in this context; resource "https://example.org/epub-test-books/image.jpg" must be located in the EPUB container.
+USAGE(OPF-097): image-set-string-remote.epub/OEBPS/package.opf(30,100): Resource "https://example.org/epub-test-books/image.jpg" is listed in the manifest, but no reference to it was found in content documents.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 1 warning / 0 infos / 1 usage
+
+EPUBCheck completed
+[exit 1]
