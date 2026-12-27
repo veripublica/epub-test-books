@@ -21,8 +21,8 @@ your kind of tool and at the features you support: a reader may leave out an
 optional feature, or refuse a broken book, and still be right. The invalid
 books are a good way to see how your tool handles an error.
 
-The latest release, v0.16.0, holds the two templates, one for EPUB 3 and one
-for EPUB 2, and 1065 sets: the EPUB container, the package document, the
+The latest release, v0.17.0, holds the two templates, one for EPUB 3 and one
+for EPUB 2, and 1098 sets: the EPUB container, the package document, the
 navigation document, publication resources, content documents, fixed layout
 and media overlays in EPUB 3; the container, content documents, and the
 package and NCX in EPUB 2; the CSS that EPUB style sheets use; and 18 sets
@@ -40,7 +40,7 @@ To use the books in CI, check out a release tag and read them in place:
 - uses: actions/checkout@v7
   with:
     repository: veripublica/epub-test-books
-    ref: v0.16.0
+    ref: v0.17.0
     path: epub-test-books
 ```
 

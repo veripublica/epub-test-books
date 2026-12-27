@@ -690,6 +690,9 @@
    "opf.manifest_item.references_package",
    "opf.manifest_item.never_referenced_epub2"
   ],
+  "books/epub-2.0.1/package/Section2.3/script-file-not-in-manifest/script-file-not-in-manifest.epub": [
+   "opf.container.resource_not_in_manifest"
+  ],
   "books/epub-2.0.1/package/Section2.3.1.1/fallback-circular/fallback-circular.epub": [
    "opf.manifest_item.fallback_cycle",
    "opf.manifest_item.never_referenced_epub2",
