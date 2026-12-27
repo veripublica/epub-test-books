@@ -415,6 +415,10 @@
   "section": "2.2.12",
   "title": "<language> </language>"
  },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2.2": {
+  "section": "2.2.2",
+  "title": "<creator> </creator>"
+ },
  "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2.6": {
   "section": "2.2.6",
   "title": "<contributor> </contributor>"
@@ -643,6 +647,18 @@
   "section": null,
   "title": "RFC 2046: Multipurpose Internet Mail Extensions (MIME) Part Two: Media Types"
  },
+ "https://www.rfc-editor.org/rfc/rfc3339#appendix-A": {
+  "section": null,
+  "title": "RFC 3339: Date and Time on the Internet: Timestamps"
+ },
+ "https://www.rfc-editor.org/rfc/rfc5545#section-3.3.4": {
+  "section": null,
+  "title": "RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar)"
+ },
+ "https://www.rfc-editor.org/rfc/rfc5545#section-3.3.5": {
+  "section": null,
+  "title": "RFC 5545: Internet Calendaring and Scheduling Core Object Specification (iCalendar)"
+ },
  "https://www.rfc-editor.org/rfc/rfc7303#section-9.6": {
   "section": null,
   "title": "RFC 7303: XML Media Types"
@@ -798,6 +814,10 @@
  "https://www.w3.org/TR/css-fonts-4/#generic-family-name-syntax": {
   "section": "2.1.2",
   "title": "Syntax of <generic-font-family>"
+ },
+ "https://www.w3.org/TR/css-images-4/#image-set-notation": {
+  "section": "2.4",
+  "title": "Resolution/Type Negotiation: the image-set() notation"
  },
  "https://www.w3.org/TR/css-masking-1/#the-mask-image": {
   "section": "7.1",
@@ -1058,6 +1078,10 @@
  "https://www.w3.org/TR/epub-33/#sec-container-metainf-inc": {
   "section": "4.2.6.1",
   "title": "Inclusion in OCF abstract container"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-container-metainf-metadata.xml": {
+  "section": "4.2.6.3.4",
+  "title": "Metadata file (metadata.xml)"
  },
  "https://www.w3.org/TR/epub-33/#sec-container.xml-container-elem": {
   "section": "4.2.6.3.1.1",
