@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+WARNING(OPF-053): date-basic-format.epub/OEBPS/package.opf(9,32): Date value "20100101" does not follow recommended syntax as per http://www.w3.org/TR/NOTE-datetime:20100101.
+
+Check finished with warnings
+Messages: 0 fatals / 0 errors / 1 warning / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 0]
