@@ -419,6 +419,10 @@
   "section": "2.2.6",
   "title": "<contributor> </contributor>"
  },
+ "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.2.7": {
+  "section": "2.2.7",
+  "title": "<date> </date>"
+ },
  "https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.3": {
   "section": "2.3",
   "title": "Manifest"
@@ -683,6 +687,10 @@
   "section": "4.1.1",
   "title": "Tokenization"
  },
+ "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#value-def-identifier": {
+  "section": "4.1.3",
+  "title": "Characters and case"
+ },
  "https://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html#value-def-uri": {
   "section": "4.3.4",
   "title": "URL + URN = URI"
@@ -707,13 +715,33 @@
   "section": "2.4.5",
   "title": "Conforming SVG Stand-Alone Files"
  },
+ "https://www.w3.org/TR/SVG2/painting.html#SpecifyingPaint": {
+  "section": "13.2",
+  "title": "Specifying paint"
+ },
  "https://www.w3.org/TR/SVG2/painting.html#VertexMarkerProperties": {
   "section": "13.7.2",
   "title": "Vertex markers: the ‘marker-start’, ‘marker-mid’ and ‘marker-end’ properties"
  },
+ "https://www.w3.org/TR/SVG2/pservers.html#LinearGradientElementHrefAttribute": {
+  "section": "14.2.2.1",
+  "title": "Attributes"
+ },
+ "https://www.w3.org/TR/SVG2/pservers.html#PatternElementHrefAttribute": {
+  "section": "14.3.1",
+  "title": "Attributes"
+ },
+ "https://www.w3.org/TR/SVG2/pservers.html#RadialGradientElementHrefAttribute": {
+  "section": "14.2.3.1",
+  "title": "Attributes"
+ },
  "https://www.w3.org/TR/SVG2/struct.html#IDAttribute": {
   "section": "5.11.2",
   "title": "Attributes common to all elements: ‘id’"
+ },
+ "https://www.w3.org/TR/SVG2/text.html#TextPathElementHrefAttribute": {
+  "section": "11.8.2",
+  "title": "Attributes"
  },
  "https://www.w3.org/TR/css-animations-1/#keyframes": {
   "section": "3",
@@ -1442,6 +1470,10 @@
  "https://www.w3.org/TR/filter-effects-1/#FilterProperty": {
   "section": "5",
   "title": "Graphic filters: the filter property"
+ },
+ "https://www.w3.org/TR/filter-effects-1/#elementdef-feimage": {
+  "section": "9.15",
+  "title": "Filter primitive feImage"
  },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",
