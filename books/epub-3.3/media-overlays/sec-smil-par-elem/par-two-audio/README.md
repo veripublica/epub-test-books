@@ -34,7 +34,7 @@ Invalid. `par` may hold at most one `audio`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i par-two-audio.epub -u --advisory` | ERROR RSC-005; INVALID | `par-two-audio.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i par-two-audio.epub -u --advisory` | ERROR RSC-005; INVALID | `par-two-audio.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck par-two-audio.epub -u` | ERROR RSC-005; INVALID | `par-two-audio.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

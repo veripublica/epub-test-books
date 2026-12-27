@@ -41,14 +41,14 @@ The manifest item and the `remote-resources` property are there, so only the loc
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i remote-svg-filter.epub -u --advisory` | ERROR RSC-006, WARNING OPF-018, USAGE OPF-097; INVALID | `remote-svg-filter.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i remote-svg-filter.epub -u --advisory` | ERROR RSC-006; INVALID | `remote-svg-filter.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck remote-svg-filter.epub -u` | WARNING OPF-018, ERROR RSC-006, USAGE OPF-097; INVALID | `remote-svg-filter.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. They report RSC-006 at the manifest item, not at the attribute.
+Both agree with the expected result, so there is nothing to mark. epubveri reports RSC-006 at the attribute, epubcheck at the manifest item.
 
-WARNING OPF-018 says that the `remote-resources` property is not needed, and USAGE OPF-097 that no content document references the file. Neither is true of this book: both tools do not read the `filter` attribute.
+epubcheck also says with WARNING OPF-018 that the `remote-resources` property is not needed, and with USAGE OPF-097 that no content document references the file. Neither is true of this book: epubcheck does not read the `filter` attribute.
 
-Every epubveri finding here is in its default output, except the USAGE message, which needs `-u`. None is an `--advisory` finding.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 

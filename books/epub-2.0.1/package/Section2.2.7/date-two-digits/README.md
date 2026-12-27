@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.2.7/date-two-digits/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1104](https://github.com/veripublica/epub-test-books/issues/1104)
 
@@ -36,15 +36,16 @@ Invalid. A date without a time starts with a required 4-digit year.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i date-two-digits.epub -u --advisory` | USAGE ADV-011; VALID | `date-two-digits.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i date-two-digits.epub -u --advisory` | ERROR OPF-054; INVALID | `date-two-digits.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck date-two-digits.epub -u` | no findings; VALID | `date-two-digits.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. epubveri names the fault, but only as advice, and calls the book valid. epubcheck reports nothing.
+epubveri agrees with the expected result: OPF-054 is the form of the date. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
 
-ADV-011 is an `--advisory` finding. It is not in epubveri's default output.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave only the advice ADV-011 and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

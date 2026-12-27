@@ -43,7 +43,7 @@ A note about the missing zone is fine at usage level. A warning would say that t
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i date-time-no-zone.epub -u --advisory` | USAGE ADV-011; VALID | `date-time-no-zone.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i date-time-no-zone.epub -u --advisory` | USAGE ADV-011; VALID | `date-time-no-zone.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck date-time-no-zone.epub -u` | no findings; VALID | `date-time-no-zone.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. epubveri's note says that the value is not in the W3C format, which is true, and it is only advice.

@@ -34,7 +34,7 @@ Valid. The root element is a SHOULD, and the same sentence allows other root ele
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i metadata-xml-other-root.epub -u --advisory` | no findings; VALID | `metadata-xml-other-root.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i metadata-xml-other-root.epub -u --advisory` | no findings; VALID | `metadata-xml-other-root.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck metadata-xml-other-root.epub -u` | no findings; VALID | `metadata-xml-other-root.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report nothing.

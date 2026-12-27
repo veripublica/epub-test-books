@@ -38,7 +38,7 @@ The exceptions are the DTDs of SVG 1.1, XHTML 1.1, DTBook and the NCX. The speci
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i doctype-xhtml10-dtd-not-in-manifest.epub -u --advisory` | ERROR HTM-004; INVALID | `doctype-xhtml10-dtd-not-in-manifest.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i doctype-xhtml10-dtd-not-in-manifest.epub -u --advisory` | ERROR HTM-004; INVALID | `doctype-xhtml10-dtd-not-in-manifest.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck doctype-xhtml10-dtd-not-in-manifest.epub -u` | ERROR HTM-004; INVALID | `doctype-xhtml10-dtd-not-in-manifest.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. Both report the DOCTYPE itself (HTM-004), not the missing manifest item.

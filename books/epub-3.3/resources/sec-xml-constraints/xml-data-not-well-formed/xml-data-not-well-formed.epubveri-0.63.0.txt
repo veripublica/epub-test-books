@@ -1,0 +1,4 @@
+FATAL RSC-016: XML resource is not well-formed: the root node was opened but never closed [OEBPS/note.xml:1:1]
+USAGE OPF-097: 'note.xml' is declared in the manifest, but no content document references it [OEBPS/package.opf:30:5]
+— 1 fatal, 0 error(s), 0 warning(s): INVALID
+[exit 1]

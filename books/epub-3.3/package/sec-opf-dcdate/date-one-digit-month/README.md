@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/sec-opf-dcdate/date-one-digit-month/build.py`
 - Origin: built here
 - Expected: valid, with a warning for the date
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1105](https://github.com/veripublica/epub-test-books/issues/1105)
 - Other clauses: W3C Date and Time Formats `NOTE-datetime`
@@ -41,15 +41,16 @@ In EPUB 2 the format is required: `epub-2.0.1/package/Section2.2.7/date-one-digi
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i date-one-digit-month.epub -u --advisory` | USAGE ADV-011; VALID | `date-one-digit-month.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i date-one-digit-month.epub -u --advisory` | WARNING OPF-053; VALID | `date-one-digit-month.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck date-one-digit-month.epub -u` | no findings; VALID | `date-one-digit-month.epubcheck-5.4.0.txt` |
 
-Both call the book valid, as expected, but neither gives the warning. epubveri names the fault, but only as advice. epubcheck reports nothing.
+epubveri agrees with the expected result: it calls the book valid and gives the warning (OPF-053). epubcheck calls the book valid too, but does not give the warning.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
 
-ADV-011 is an `--advisory` finding. It is not in epubveri's default output.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave only the advice ADV-011. 0.63.0 is the first release with the fix.
 
 ## Build
 

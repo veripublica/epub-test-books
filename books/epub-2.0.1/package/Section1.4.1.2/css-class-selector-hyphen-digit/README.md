@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section1.4.1.2/css-class-selector-hyphen-digit/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1107](https://github.com/veripublica/epub-test-books/issues/1107)
 - Other clauses: OPS 2.0.1 `Section1.3.7`, CSS2 `valid-style-sheet`, CSS2 `value-def-identifier`
@@ -49,15 +49,16 @@ CSS 2.1 allows a hyphen first, but not a hyphen followed by a digit, so the valu
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i css-class-selector-hyphen-digit.epub -u --advisory` | USAGE ADV-012; VALID | `css-class-selector-hyphen-digit.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i css-class-selector-hyphen-digit.epub -u --advisory` | ERROR CSS-008; INVALID | `css-class-selector-hyphen-digit.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck css-class-selector-hyphen-digit.epub -u` | no findings; VALID | `css-class-selector-hyphen-digit.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. epubveri names the fault, but only as advice, and calls the book valid. epubcheck reports nothing.
+epubveri agrees with the expected result: CSS-008 is the class selector that is no CSS2 identifier. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
 
-ADV-012 is an `--advisory` finding. It is not in epubveri's default output.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave only the advice ADV-012 and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

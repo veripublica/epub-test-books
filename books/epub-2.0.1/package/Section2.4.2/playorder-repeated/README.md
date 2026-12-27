@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.4.2/playorder-repeated/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error; epubcheck: wrong error
+- Marks: epubcheck: wrong error
 - Asked for by: epubveri, which reports these values as errors, as epubcheck does
 - Issue: [#1127](https://github.com/veripublica/epub-test-books/issues/1127)
 - Other clauses: Z39.86-2005 section 8.4.3
@@ -43,15 +43,16 @@ OPF 2.0 asked the NCX to "comply with the additional normative requirements" of 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i playorder-repeated.epub -u --advisory` | ERROR RSC-005, ERROR RSC-005; INVALID | `playorder-repeated.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i playorder-repeated.epub -u --advisory` | WARNING RSC-017, WARNING RSC-017; VALID | `playorder-repeated.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck playorder-repeated.epub -u` | ERROR RSC-005, ERROR RSC-005; INVALID | `playorder-repeated.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report the repeated value as an error (RSC-005).
+epubveri agrees with the expected result. It gives a warning (RSC-017), which fits the "should". epubcheck does not agree: it reports the repeated value as an error (RSC-005).
 
-- **epubveri: wrong error.** No issue; its maintainers asked for this book.
 - **epubcheck: wrong error.** No upstream issue.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 reported RSC-005 here and called this book INVALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

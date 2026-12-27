@@ -1,0 +1,3 @@
+ERROR OPF-054: dc:date value '2010-1-1' is not in the form EPUB 2 requires: YYYY, YYYY-MM or YYYY-MM-DD, with a time after it if there is one [OEBPS/package.opf:9:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

@@ -1,0 +1,5 @@
+WARNING RSC-017: playOrder '1' differs from another element naming the same target; the values should reflect the reading order [OEBPS/toc.ncx:12:5]
+WARNING RSC-017: playOrder '3' differs from another element naming the same target; the values should reflect the reading order [OEBPS/toc.ncx:20:5]
+USAGE ADV-009: two navigation entries point to 'about.xhtml' with no fragment to tell them apart: 'About this book' and 'About this book, again'. Whichever the reader picks, they land in the same place [OEBPS/toc.ncx:20:5]
+— 0 error(s), 2 warning(s): VALID
+[exit 0]

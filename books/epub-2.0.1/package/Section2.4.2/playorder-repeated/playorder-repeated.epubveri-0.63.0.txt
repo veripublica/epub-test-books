@@ -1,0 +1,4 @@
+WARNING RSC-017: identical playOrder value '1' on elements that do not refer to the same target; the values should reflect the reading order [OEBPS/toc.ncx:12:5]
+WARNING RSC-017: identical playOrder value '1' on elements that do not refer to the same target; the values should reflect the reading order [OEBPS/toc.ncx:16:5]
+— 0 error(s), 2 warning(s): VALID
+[exit 0]

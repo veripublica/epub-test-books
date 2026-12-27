@@ -43,7 +43,7 @@ The text of ISO 8601-1:2019 is not public, so it is not quoted here. RFC 3339 co
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i date-ordinal.epub -u --advisory` | USAGE ADV-011; VALID | `date-ordinal.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i date-ordinal.epub -u --advisory` | USAGE ADV-011; VALID | `date-ordinal.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck date-ordinal.epub -u` | no findings; VALID | `date-ordinal.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. epubveri's note says that the value is not in the W3C format, which is true, and it is only advice.

@@ -1,0 +1,4 @@
+ERROR NCX-001: the NCX's dtb:uid 'urn:uuid:00000000-0000-5000-8000-000000000000' differs from the package's unique identifier 'urn:uuid:c0a4c6c6-c7c3-5f33-bbef-56f6503c44a5' [OEBPS/toc.ncx:5:5]
+USAGE OBS-001: usage of OPF 2 NCX navigation is outdated [OEBPS/toc.ncx]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

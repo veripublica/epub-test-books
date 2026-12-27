@@ -49,7 +49,7 @@ The file exists, so only the depth check catches it. `sec-container-iri/href-abo
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i refines-above-root.epub -u --advisory` | ERROR RSC-026; INVALID | `refines-above-root.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i refines-above-root.epub -u --advisory` | ERROR RSC-026; INVALID | `refines-above-root.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-above-root.epub -u` | no findings; VALID | `refines-above-root.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-026 is a path that leaves the container. epubcheck does not: it reports nothing. It checks a `refines` that is only a fragment (`refines-target-missing`), but not this value.

@@ -1,0 +1,3 @@
+ERROR RSC-005: the "sizes" attribute is only allowed on a "link" whose "rel" names "icon" or "apple-touch-icon" [OEBPS/content.xhtml:7:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

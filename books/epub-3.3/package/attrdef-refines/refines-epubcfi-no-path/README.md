@@ -47,7 +47,7 @@ Read literally, the container sentence of EPUB 3.3 would fail every relative URL
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i refines-epubcfi-no-path.epub -u --advisory` | no findings; VALID | `refines-epubcfi-no-path.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i refines-epubcfi-no-path.epub -u --advisory` | no findings; VALID | `refines-epubcfi-no-path.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-epubcfi-no-path.epub -u` | ERROR RSC-005; INVALID | `refines-epubcfi-no-path.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: it reports nothing. epubcheck does not: it looks for an element whose ID is `epubcfi(/6/4!/4/2)` and reports that it is missing (RSC-005). It does not report the same reference with its path written out (`refines-epubcfi`).

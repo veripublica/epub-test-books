@@ -1,0 +1,3 @@
+ERROR RSC-005: value of attribute "datetime" is invalid: "2026-02-30"; it must be a date, a time, a duration or a time zone as HTML writes them, such as "2026-01-31", "14:30" or "PT2H30M" [OEBPS/content.xhtml:11:21]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

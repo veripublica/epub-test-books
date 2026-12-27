@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.2.6/contributor-role-not-marc/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1101](https://github.com/veripublica/epub-test-books/issues/1101)
 - Other clauses: OPF 2.0.1 `Section1.4.1.2`
@@ -41,13 +41,16 @@ Invalid. A value that is not a MARC code must begin with `oth.`, for a contribut
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i contributor-role-not-marc.epub -u --advisory` | no findings; VALID | `contributor-role-not-marc.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i contributor-role-not-marc.epub -u --advisory` | ERROR OPF-052; INVALID | `contributor-role-not-marc.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck contributor-role-not-marc.epub -u` | no findings; VALID | `contributor-role-not-marc.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: OPF-052 is the role that is not a MARC code. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

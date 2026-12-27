@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.3/script-file-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, after `script-file-not-in-manifest`
 - Issue: [#1115](https://github.com/veripublica/epub-test-books/issues/1115)
 - Other clauses: OCF 2.0.1 section 3.5.1
@@ -41,13 +41,16 @@ No single sentence says that the target of a `script` must exist; the result fol
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i script-file-missing.epub -u --advisory` | no findings; VALID | `script-file-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i script-file-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `script-file-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck script-file-missing.epub -u` | no findings; VALID | `script-file-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. Both report nothing and call the book valid.
+epubveri agrees with the expected result: RSC-007 is the missing script file. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

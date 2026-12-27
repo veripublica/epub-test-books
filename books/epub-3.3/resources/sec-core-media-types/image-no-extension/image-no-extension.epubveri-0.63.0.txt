@@ -1,0 +1,3 @@
+WARNING PKG-022: image 'OEBPS/image' has no file extension; its format is 'image/jpeg' [OEBPS/image]
+— 0 error(s), 1 warning(s): VALID
+[exit 0]

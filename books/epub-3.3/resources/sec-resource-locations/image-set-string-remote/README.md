@@ -41,12 +41,12 @@ Invalid. The string stands for a URL, and images are not among the types that ma
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i image-set-string-remote.epub -u --advisory` | ERROR RSC-006, WARNING OPF-018, USAGE OPF-097; INVALID | `image-set-string-remote.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i image-set-string-remote.epub -u --advisory` | ERROR RSC-006; INVALID | `image-set-string-remote.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck image-set-string-remote.epub -u` | WARNING OPF-018, ERROR RSC-006, USAGE OPF-097; INVALID | `image-set-string-remote.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. Both report the remote image at its manifest item. WARNING OPF-018 and USAGE OPF-097 say that nothing uses a remote resource; the style sheet does, but neither tool reads the string.
+Both agree with the expected result, so there is nothing to mark. epubveri reports the remote image where the style sheet names it, epubcheck at its manifest item. epubcheck also says with WARNING OPF-018 and USAGE OPF-097 that nothing uses a remote resource; the style sheet does, but epubcheck does not read the string.
 
-Every epubveri finding here is in its default output, except the USAGE message, which needs `-u`. None is an `--advisory` finding.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 

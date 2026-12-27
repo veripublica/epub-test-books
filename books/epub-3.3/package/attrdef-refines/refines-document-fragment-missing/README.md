@@ -43,7 +43,7 @@ This does not contradict `link-fragment-missing` and `text-src-fragment-missing`
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | ERROR RSC-005; INVALID | `refines-document-fragment-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i refines-document-fragment-missing.epub -u --advisory` | ERROR RSC-005; INVALID | `refines-document-fragment-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-document-fragment-missing.epub -u` | no findings; VALID | `refines-document-fragment-missing.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is a fragment that no element of the document has. epubcheck does not: it reports nothing. It checks a `refines` that is only a fragment (`refines-target-missing`), but not this value.

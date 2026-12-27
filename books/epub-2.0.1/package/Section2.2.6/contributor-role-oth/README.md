@@ -41,7 +41,7 @@ This is the valid twin of `contributor-role-not-marc`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i contributor-role-oth.epub -u --advisory` | no findings; VALID | `contributor-role-oth.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i contributor-role-oth.epub -u --advisory` | no findings; VALID | `contributor-role-oth.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck contributor-role-oth.epub -u` | no findings; VALID | `contributor-role-oth.epubcheck-5.4.0.txt` |
 
 Both agree with the expected result, so there is nothing to mark. They report the same messages.

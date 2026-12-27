@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/ocf/sec-container-iri/image-set-string-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, whose next release asks about `url()` inside `image-set()` but not about the string form
 - Issue: [#1123](https://github.com/veripublica/epub-test-books/issues/1123)
 - Other clauses: CSS Images 4 `image-set-notation`
@@ -41,15 +41,16 @@ Invalid. The string stands for a URL, and parsed it gives the content URL of no 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i image-set-string-missing.epub -u --advisory` | no findings; VALID | `image-set-string-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i image-set-string-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `image-set-string-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck image-set-string-missing.epub -u` | no findings; VALID | `image-set-string-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: RSC-007 is the missing file that the string names. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue for the string form; [w3c/epubcheck#1743](https://github.com/w3c/epubcheck/issues/1743) is about `url()` inside `image-set()`.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

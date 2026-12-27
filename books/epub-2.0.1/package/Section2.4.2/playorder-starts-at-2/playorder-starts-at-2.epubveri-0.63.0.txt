@@ -1,0 +1,5 @@
+USAGE RSC-025: no element carries playOrder "1"; the sequence usually starts at 1 [OEBPS/toc.ncx:12:5]
+USAGE RSC-025: playOrder '2' has no predecessor '1' [OEBPS/toc.ncx:12:5]
+USAGE RSC-025: no element carries playOrder "1"; the sequence usually starts at 1 [OEBPS/toc.ncx:16:5]
+— 0 error(s), 0 warning(s): VALID
+[exit 0]

@@ -1,0 +1,3 @@
+ERROR RSC-005: property "title-type" must refine a "title" property [OEBPS/package.opf:24:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

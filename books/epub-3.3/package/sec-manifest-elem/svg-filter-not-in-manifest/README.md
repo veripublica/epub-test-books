@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/sec-manifest-elem/svg-filter-not-in-manifest/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for the SVG attributes that name a file, which its next release checks
 - Issue: [#1098](https://github.com/veripublica/epub-test-books/issues/1098)
 - Other clauses: Filter Effects 1 `FilterProperty`
@@ -41,15 +41,16 @@ The definition of a publication resource is "A resource that contains content or
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i svg-filter-not-in-manifest.epub -u --advisory` | USAGE OPF-003; VALID | `svg-filter-not-in-manifest.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i svg-filter-not-in-manifest.epub -u --advisory` | ERROR RSC-008, USAGE OPF-003; INVALID | `svg-filter-not-in-manifest.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-filter-not-in-manifest.epub -u` | USAGE OPF-003; VALID | `svg-filter-not-in-manifest.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. USAGE OPF-003 says that the container holds a file the manifest does not list, but neither tool reports that the page uses it.
+epubveri agrees with the expected result: RSC-008 is the file that the `filter` attribute names and the manifest does not list. epubcheck does not: USAGE OPF-003 says that the container holds a file the manifest does not list, but not that the page uses it.
 
-- **epubveri: missed.** It is corrected after 0.62.0 ([veripublica/epubveri@efac7a8](https://github.com/veripublica/epubveri/commit/efac7a8)), in no release yet.
 - **epubcheck: missed.** No upstream issue.
 
-Every epubveri finding here is in its default output, except the USAGE message, which needs `-u`. None is an `--advisory` finding.
+The epubveri USAGE message here needs `-u`. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave only USAGE OPF-003 and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

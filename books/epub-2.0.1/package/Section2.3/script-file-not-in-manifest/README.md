@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.3/script-file-not-in-manifest/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification; built after the answer in w3c/epub-specs#3147
 - Issue: [#1114](https://github.com/veripublica/epub-test-books/issues/1114)
 - Other clauses: OPF 2.0.1 `Section1.4.1.2`
@@ -41,15 +41,16 @@ OPS 2.0.1 section 2.3.7, on `script`, does not mention the manifest, so this was
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i script-file-not-in-manifest.epub -u --advisory` | USAGE OPF-003; VALID | `script-file-not-in-manifest.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i script-file-not-in-manifest.epub -u --advisory` | ERROR RSC-008, USAGE OPF-003; INVALID | `script-file-not-in-manifest.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck script-file-not-in-manifest.epub -u` | USAGE OPF-003; VALID | `script-file-not-in-manifest.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. Both say with USAGE OPF-003 that the container holds a file the manifest does not list, but neither says that the book uses it, and both call the book valid.
+epubveri agrees with the expected result: RSC-008 is the script file that the manifest does not list. epubcheck does not: USAGE OPF-003 says that the container holds a file the manifest does not list, but not that the book uses it, and epubcheck calls the book valid.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
 
-USAGE messages need `-u`. No epubveri finding here is an `--advisory` finding.
+The epubveri USAGE message here needs `-u`. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave only USAGE OPF-003 and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

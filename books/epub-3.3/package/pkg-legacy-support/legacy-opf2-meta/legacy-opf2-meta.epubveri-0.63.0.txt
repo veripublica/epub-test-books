@@ -1,0 +1,3 @@
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:18:5]
+— 0 error(s), 0 warning(s): VALID
+[exit 0]

@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/ocf/sec-container-iri/svg-textpath-file-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1108](https://github.com/veripublica/epub-test-books/issues/1108)
 - Other clauses: SVG 2 `TextPathElementHrefAttribute`
@@ -41,13 +41,16 @@ Invalid. The value holds a relative URL, and parsed without its fragment it give
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i svg-textpath-file-missing.epub -u --advisory` | no findings; VALID | `svg-textpath-file-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i svg-textpath-file-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `svg-textpath-file-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-textpath-file-missing.epub -u` | no findings; VALID | `svg-textpath-file-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: RSC-007 is the missing file that the `textPath` names. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

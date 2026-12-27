@@ -45,12 +45,12 @@ This is the valid twin of `image-set-string-missing` and `image-set-string-not-i
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i image-set-string.epub -u --advisory` | USAGE OPF-097; VALID | `image-set-string.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i image-set-string.epub -u --advisory` | no findings; VALID | `image-set-string.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck image-set-string.epub -u` | USAGE OPF-097; VALID | `image-set-string.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. USAGE OPF-097 says that no content document references `image.jpg`. The style sheet does; neither tool reads the string.
+Both agree with the expected result, so there is nothing to mark. epubveri reports nothing. epubcheck says with USAGE OPF-097 that no content document references `image.jpg`. The style sheet does, but epubcheck does not read the string.
 
-Every epubveri finding here is in its default output, except the USAGE message, which needs `-u`. None is an `--advisory` finding.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 

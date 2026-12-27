@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/package/sec-opf-dcdate/date-week/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error; epubcheck: wrong error
+- Marks: epubcheck: wrong error
 - Asked for by: epubveri, for the forms of ISO 8601 that its date check does not know
 - Issue: [#1119](https://github.com/veripublica/epub-test-books/issues/1119)
 - Other clauses: RFC 3339 Appendix A
@@ -43,15 +43,16 @@ The text of ISO 8601-1:2019 is not public, so it is not quoted here. RFC 3339 co
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i date-week.epub -u --advisory` | WARNING OPF-053; VALID | `date-week.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i date-week.epub -u --advisory` | USAGE ADV-011; VALID | `date-week.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck date-week.epub -u` | WARNING OPF-053; VALID | `date-week.epubcheck-5.4.0.txt` |
 
-Both give the expected verdict, valid, but both warn that the date does not follow the recommended syntax, and it does.
+epubveri agrees with the expected result. Its note ADV-011 says that the value is not in the W3C format, which is true, and it is only advice. epubcheck gives the expected verdict, valid, but warns that the date does not follow the recommended syntax, and it does.
 
-- **epubveri: wrong error.** The message is a warning. No issue; its maintainers asked for this book.
 - **epubcheck: wrong error.** The message is a warning, and it names W3C Date and Time Formats as the recommended syntax. No upstream issue.
 
-Every epubveri finding here is in its default output. None is an `--advisory` finding.
+ADV-011 is an `--advisory` finding. It is not in epubveri's default output.
+
+epubveri 0.62.0 gave the warning OPF-053 here. 0.63.0 is the first release with the fix.
 
 ## Build
 

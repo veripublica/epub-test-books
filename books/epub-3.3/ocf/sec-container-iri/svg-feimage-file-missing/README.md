@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/ocf/sec-container-iri/svg-feimage-file-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for places where it still follows epubcheck instead of the specification
 - Issue: [#1112](https://github.com/veripublica/epub-test-books/issues/1112)
 - Other clauses: Filter Effects 1 `elementdef-feimage`
@@ -41,13 +41,16 @@ Invalid. The value holds a relative URL, and parsed it gives the content URL of 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i svg-feimage-file-missing.epub -u --advisory` | no findings; VALID | `svg-feimage-file-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i svg-feimage-file-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `svg-feimage-file-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-feimage-file-missing.epub -u` | no findings; VALID | `svg-feimage-file-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: RSC-007 is the missing file that the `feImage` names. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** No issue; its maintainers asked for this book.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

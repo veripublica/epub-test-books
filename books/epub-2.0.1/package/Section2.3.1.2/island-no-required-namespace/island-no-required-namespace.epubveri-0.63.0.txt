@@ -1,0 +1,3 @@
+ERROR SPEC-010: manifest item 'note' is an XML island ('application/vnd.epub-test-books.note+xml') with no required-namespace attribute; OPF 2.0.1 requires one [OEBPS/package.opf:27:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

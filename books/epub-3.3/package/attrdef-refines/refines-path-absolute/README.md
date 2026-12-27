@@ -41,7 +41,7 @@ Invalid. A value that starts with `/` is a path-absolute-URL string in the URL S
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i refines-path-absolute.epub -u --advisory` | ERROR RSC-005; INVALID | `refines-path-absolute.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i refines-path-absolute.epub -u --advisory` | ERROR RSC-005; INVALID | `refines-path-absolute.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck refines-path-absolute.epub -u` | no findings; VALID | `refines-path-absolute.epubcheck-5.4.0.txt` |
 
 epubveri agrees with the expected result: RSC-005 is a value that starts with `/`. epubcheck does not: it reports nothing. It checks a `refines` that is only a fragment (`refines-target-missing`), but not this value.

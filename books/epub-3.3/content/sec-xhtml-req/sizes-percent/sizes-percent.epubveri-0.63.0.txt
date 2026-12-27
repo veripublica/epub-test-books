@@ -1,0 +1,3 @@
+ERROR RSC-005: value of attribute "sizes" is invalid: "50%"; it must be lengths separated by commas, each but the last after a media condition, such as "(max-width: 30em) 100vw, 50vw" [OEBPS/content.xhtml:11:78]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

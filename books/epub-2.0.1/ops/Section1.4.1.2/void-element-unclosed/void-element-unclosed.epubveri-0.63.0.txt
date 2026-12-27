@@ -1,0 +1,4 @@
+FATAL RSC-016: content document is not well-formed XML: unclosed <br> at line 9; XHTML requires <br/> [OEBPS/content.xhtml:9:14]
+ERROR RSC-005: stray text is not allowed directly in "br"; wrap it in an element [OEBPS/content.xhtml:9:13]
+— 1 fatal, 1 error(s), 0 warning(s): INVALID
+[exit 1]

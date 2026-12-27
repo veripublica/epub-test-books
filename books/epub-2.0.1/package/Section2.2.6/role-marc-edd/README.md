@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-2.0.1/package/Section2.2.6/role-marc-edd/build.py`
 - Origin: built here
 - Expected: valid
-- Marks: epubveri: wrong error; epubcheck: wrong error
+- Marks: epubcheck: wrong error
 - Asked for by: epubveri, after it found that its own list lacked the newer codes
 - Issue: [#1116](https://github.com/veripublica/epub-test-books/issues/1116)
 - Other clauses: OPF 2.0.1 `Section1.4.1.2`, `Section2.2.2`
@@ -47,17 +47,18 @@ This is the valid twin of `role-not-marc`.
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i role-marc-edd.epub -u --advisory` | ERROR OPF-052; INVALID | `role-marc-edd.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i role-marc-edd.epub -u --advisory` | no findings; VALID | `role-marc-edd.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck role-marc-edd.epub -u` | ERROR OPF-052; INVALID | `role-marc-edd.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result. Both say that `edd` is not a valid role.
+epubveri agrees with the expected result: it reports nothing. epubcheck does not: it says that `edd` is not a valid role (OPF-052).
 
-- **epubveri: wrong error.** No issue; its maintainers asked for this book.
 - **epubcheck: wrong error.** No upstream issue for this code. Its list was last brought up to date for [w3c/epubcheck#1521](https://github.com/w3c/epubcheck/issues/1521), closed on 7 July 2023, before `edd` was added.
 
-Neither verifier checks the role of a `dc:contributor` (`contributor-role-not-marc`), so the book uses `dc:creator`.
+epubcheck does not check the role of a `dc:contributor` (`contributor-role-not-marc`), so the book uses `dc:creator`.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 reported OPF-052 here and called this book INVALID. 0.63.0 is the first release with the fix.
 
 ## Build
 

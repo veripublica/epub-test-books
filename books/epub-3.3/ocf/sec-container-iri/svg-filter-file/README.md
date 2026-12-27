@@ -45,12 +45,12 @@ SVG is a core media type, so the file needs no fallback, and it is not in the sp
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i svg-filter-file.epub -u --advisory` | USAGE OPF-097; VALID | `svg-filter-file.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i svg-filter-file.epub -u --advisory` | no findings; VALID | `svg-filter-file.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-filter-file.epub -u` | USAGE OPF-097; VALID | `svg-filter-file.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. USAGE OPF-097 says that no content document references `filters.svg`. The `filter` attribute does; neither tool reads it.
+Both agree with the expected result, so there is nothing to mark. epubveri reports nothing. epubcheck says with USAGE OPF-097 that no content document references `filters.svg`. The `filter` attribute does, but epubcheck does not read it.
 
-Every epubveri finding here is in its default output, except the USAGE message, which needs `-u`. None is an `--advisory` finding.
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
 
 ## Build
 

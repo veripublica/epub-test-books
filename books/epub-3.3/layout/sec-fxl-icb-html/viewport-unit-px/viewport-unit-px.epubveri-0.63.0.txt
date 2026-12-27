@@ -1,0 +1,4 @@
+ERROR HTM_057: viewport 'width' value '1200px' is not valid; it must be a positive number written in digits (such as 1200 or 1200.5) or device-width [OEBPS/content.xhtml:7:5]
+ERROR HTM_057: viewport 'height' value '600px' is not valid; it must be a positive number written in digits (such as 1200 or 1200.5) or device-height [OEBPS/content.xhtml:7:5]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

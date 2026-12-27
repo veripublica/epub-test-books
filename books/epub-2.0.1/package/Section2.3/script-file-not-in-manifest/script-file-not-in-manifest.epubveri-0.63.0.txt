@@ -1,0 +1,4 @@
+ERROR RSC-008: resource 'script.js' is not declared in the manifest [OEBPS/content.xhtml:7:5]
+USAGE OPF-003: file 'OEBPS/script.js' is in the container but not listed in the manifest [OEBPS/package.opf]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

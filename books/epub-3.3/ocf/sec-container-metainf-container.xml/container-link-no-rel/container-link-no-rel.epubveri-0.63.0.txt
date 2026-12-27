@@ -1,0 +1,3 @@
+ERROR RSC-005: element "link" is missing the required attribute "rel" [META-INF/container.xml:7:5]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

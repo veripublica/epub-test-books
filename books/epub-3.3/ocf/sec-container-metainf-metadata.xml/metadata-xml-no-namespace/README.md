@@ -36,10 +36,10 @@ In OCF 2.0.1 the same rule is a MUST, so `metadata-xml-unqualified`, the EPUB 2 
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i metadata-xml-no-namespace.epub -u --advisory` | no findings; VALID | `metadata-xml-no-namespace.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i metadata-xml-no-namespace.epub -u --advisory` | WARNING RSC-017; VALID | `metadata-xml-no-namespace.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck metadata-xml-no-namespace.epub -u` | no findings; VALID | `metadata-xml-no-namespace.epubcheck-5.4.0.txt` |
 
-Both agree with the expected result, so there is nothing to mark. Neither gives a warning.
+Both agree with the expected result, so there is nothing to mark. epubveri gives a warning (RSC-017), which fits the SHOULD. epubcheck reports nothing.
 
 Every epubveri finding here is in its default output. None is an `--advisory` finding.
 

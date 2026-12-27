@@ -4,7 +4,7 @@
 - Built by: `scripts/epub-3.3/ocf/sec-container-iri/svg-mask-file-missing/build.py`
 - Origin: built here
 - Expected: invalid
-- Marks: epubveri: missed; epubcheck: missed
+- Marks: epubcheck: missed
 - Asked for by: epubveri, for the SVG attributes that name a file, which its next release checks
 - Issue: [#1093](https://github.com/veripublica/epub-test-books/issues/1093)
 - Other clauses: CSS Masking 1 `the-mask-image`
@@ -41,13 +41,16 @@ Invalid. The value holds a relative URL, and parsed without its fragment it give
 
 | Verifier | Command | Result | Output |
 |----------|---------|--------|--------|
-| epubveri 0.62.0 | `epubveri -i svg-mask-file-missing.epub -u --advisory` | no findings; VALID | `svg-mask-file-missing.epubveri-0.62.0.txt` |
+| epubveri 0.63.0 | `epubveri -i svg-mask-file-missing.epub -u --advisory` | ERROR RSC-007; INVALID | `svg-mask-file-missing.epubveri-0.63.0.txt` |
 | epubcheck 5.4.0 | `epubcheck svg-mask-file-missing.epub -u` | no findings; VALID | `svg-mask-file-missing.epubcheck-5.4.0.txt` |
 
-Neither agrees with the expected result: both report nothing.
+epubveri agrees with the expected result: RSC-007 is the missing file that the `mask` attribute names. epubcheck does not: it reports nothing.
 
-- **epubveri: missed.** It is corrected after 0.62.0 ([veripublica/epubveri@efac7a8](https://github.com/veripublica/epubveri/commit/efac7a8)), in no release yet.
 - **epubcheck: missed.** No upstream issue.
+
+Every epubveri finding here is in its default output. None is an `--advisory` finding.
+
+epubveri 0.62.0 gave no finding here and called this book VALID. 0.63.0 is the first release with the fix.
 
 ## Build
 
