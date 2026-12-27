@@ -3,6 +3,7 @@
 """Run both verifiers on every .epub in a set folder and keep their output.
 
     python3 scripts/check.py books/templates/epub3-minimal
+    python3 scripts/check.py books/templates/epub3-minimal --tool epubcheck    only that one
 
 For each book, writes next to it:
     <book>.epubveri-<version>.txt    epubveri -i <book> -u --advisory
@@ -24,12 +25,25 @@ import sys
 from pathlib import Path
 
 
+COMMANDS = {
+    "epubveri": lambda book: ["epubveri", "-i", book, "-u", "--advisory"],
+    "epubcheck": lambda book: ["epubcheck", book, "-u"],
+}
+
+
 def version(cmd: list[str], pattern: str) -> str:
     out = subprocess.run(cmd, capture_output=True, text=True).stdout
     m = re.search(pattern, out)
     if not m:
         raise SystemExit(f"cannot read the version from {' '.join(cmd)}")
     return m.group(1)
+
+
+def installed(tool: str) -> str:
+    """The version of the verifier on this machine."""
+    if tool == "epubveri":
+        return version(["epubveri", "-V"], r"epubveri (\S+)")
+    return version(["epubcheck", "--version"], r"EPUBCheck v(\S+)")
 
 
 def run(cmd: list[str], cwd: Path) -> str:
@@ -70,22 +84,22 @@ def keep(path: Path, text: str) -> str:
 
 
 def main() -> None:
-    if len(sys.argv) != 2:
+    a = sys.argv[1:]
+    if len(a) == 3 and a[1] == "--tool" and a[2] in COMMANDS:
+        tools = [a[2]]
+    elif len(a) == 1:
+        tools = list(COMMANDS)
+    else:
         raise SystemExit(__doc__)
-    folder = Path(sys.argv[1]).resolve()
+    folder = Path(a[0]).resolve()
     books = sorted(folder.glob("*.epub"))
     if not books:
         raise SystemExit(f"no .epub in {folder}")
-    v_veri = version(["epubveri", "-V"], r"epubveri (\S+)")
-    v_check = version(["epubcheck", "--version"], r"EPUBCheck v(\S+)")
+    versions = {tool: installed(tool) for tool in tools}
     for book in books:
-        n = book.name
-        for tool, ver, cmd in (
-            ("epubveri", v_veri, ["epubveri", "-i", n, "-u", "--advisory"]),
-            ("epubcheck", v_check, ["epubcheck", n, "-u"]),
-        ):
+        for tool, ver in versions.items():
             out = folder / f"{book.stem}.{tool}-{ver}.txt"
-            text = run(cmd, folder)
+            text = run(COMMANDS[tool](book.name), folder)
             print(f"{out.name}: {keep(out, text)}")
             lines = text.strip().splitlines()
             summary = [ln for ln in lines if "Messages:" in ln or "VALID" in ln]

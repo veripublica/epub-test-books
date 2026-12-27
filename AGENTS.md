@@ -172,6 +172,11 @@ instead of overwriting. One difference is allowed: epubcheck 5.4.0 lists the
 patterns of a "must be a string matching the regular expression" message in
 no fixed order, so a run that differs only in that order counts as unchanged.
 
+`release.py check <tag> --full` rebuilds every book, and runs a verifier again
+only on the books that are new or changed since the last release tag, or on
+every book when that verifier's version is new. It needs the tags in the
+clone. `check.py <folder> --tool <name>` runs one verifier.
+
 Verifiers: [epubveri](https://github.com/veripublica/epubveri) (latest
 release) run as `epubveri -i <book> -u --advisory`;
 [epubcheck](https://github.com/w3c/epubcheck) (latest release, 5.4.0 at

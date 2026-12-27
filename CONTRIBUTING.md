@@ -157,6 +157,9 @@ Every release, in this order:
 3. `python3 scripts/release.py check vX.Y.Z --full` passes. It fails if the
    index was made for another release or does not match the books, if a
    rebuild changes a book's bytes, or if a verifier output is not current.
+   Every book is rebuilt. A verifier runs again only on the books that are
+   new or changed since the last release, and on every book when its own
+   version is new: the same book and the same version give the same result.
 4. The tag goes on that commit. CI checks the index against the tag again.
 5. The GitHub release carries two archives with the same files,
    `epub-test-books-vX.Y.Z.zip` and `epub-test-books-vX.Y.Z.tar.gz`

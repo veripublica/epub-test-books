@@ -11,8 +11,11 @@ The index names the release it was made for. `check` fails when the
 committed index was made for another release or differs from what `index`
 would write now, so a release can never ship with a stale index (CONTRIBUTING
 §7). `check` without `--full` needs only Python, and CI runs it; `--full`
-also rebuilds every book and reruns both verifiers, which needs epubveri
-and epubcheck installed.
+also rebuilds every book, and runs a verifier again where its result can have
+changed since the last release: on a book that is new or has other bytes, and
+on every book when the verifier's version is new. It needs epubveri, epubcheck
+and the last release's tag. The same book and the same version give the same
+result, so nothing else is run.
 
 Release assets: `epub-test-books-vX.Y.Z.zip` and
 `epub-test-books-vX.Y.Z.tar.gz`, with the same files in the same order: in
@@ -35,12 +38,16 @@ import gzip
 import hashlib
 import io
 import json
+import os
 import re
 import subprocess
 import sys
 import tarfile
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+import check as verifiers
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = ROOT / "books"
@@ -472,6 +479,51 @@ def cmd_index(version: str) -> None:
 
 # --- check -------------------------------------------------------------------
 
+def git(*args: str) -> str:
+    r = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True)
+    if r.returncode:
+        raise SystemExit(f"git {' '.join(args)}: {r.stderr.strip()}")
+    return r.stdout
+
+
+def last_release(version: str) -> str:
+    """The newest release tag before `version` in this commit's history."""
+    return git("describe", "--tags", "--abbrev=0", "--match", "v*",
+               "--exclude", version, "HEAD").strip()
+
+
+def to_verify(base: str, folders: list[Path]) -> list[tuple[Path, str]]:
+    """The (folder, verifier) pairs whose result can differ from release `base`:
+    a book there is new or has other bytes, or its output for the installed
+    version is missing, new or edited."""
+    changed = set(git("diff", "--name-only", "-z", base, "--", "books").split("\0"))
+    changed |= set(git("ls-files", "-o", "-z", "--", "books").split("\0"))
+    installed = {tool: verifiers.installed(tool) for tool in verifiers.COMMANDS}
+    pairs = []
+    for folder in folders:
+        books = sorted((ROOT / folder).glob("*.epub"))
+        for tool, ver in installed.items():
+            outputs = [b.with_name(f"{b.stem}.{tool}-{ver}.txt") for b in books]
+            if (any(f.relative_to(ROOT).as_posix() in changed for f in books + outputs)
+                    or not all(f.exists() for f in outputs)):
+                pairs.append((folder, tool))
+    return pairs
+
+
+def rebuild(script: Path) -> None:
+    subprocess.run([sys.executable, str(script)], check=True, stdout=subprocess.DEVNULL)
+
+
+def verify(pair: tuple[Path, str]) -> str | None:
+    folder, tool = pair
+    r = subprocess.run([sys.executable, str(ROOT / "scripts/check.py"),
+                        str(ROOT / folder), "--tool", tool], capture_output=True, text=True)
+    if r.returncode or ": written" in r.stdout:
+        return (f"{folder}: the {tool} output is not current "
+                f"({(r.stdout + r.stderr).strip().splitlines()[-1]})")
+    return None
+
+
 def cmd_check(version: str, full: bool) -> None:
     bad: list[str] = []
     if not re.fullmatch(r"v\d+\.\d+\.\d+", version):
@@ -493,18 +545,21 @@ def cmd_check(version: str, full: bool) -> None:
                        f"{version}, or a book changed): run `release.py index {version}`")
     if full:
         before = {e["book"]: e["sha256"] for e in entries}
-        for script in sorted((ROOT / "scripts").rglob("build.py")):
-            subprocess.run([sys.executable, str(script)], check=True,
-                           stdout=subprocess.DEVNULL)
+        cores = os.cpu_count() or 1
+        with ThreadPoolExecutor(max(1, cores - 2)) as pool:
+            list(pool.map(rebuild, sorted((ROOT / "scripts").rglob("build.py"))))
         for e in library():
             if before.get(e["book"]) != e["sha256"]:
                 bad.append(f"{e['book']}: a rebuild changed its bytes")
-        for folder in sorted({Path(e["path"]) for e in entries}):
-            r = subprocess.run([sys.executable, str(ROOT / "scripts/check.py"),
-                                str(ROOT / folder)], capture_output=True, text=True)
-            if r.returncode or "written" in r.stdout:
-                bad.append(f"{folder}: verifier outputs are not current "
-                           f"({(r.stdout + r.stderr).strip().splitlines()[-1]})")
+        base = last_release(version)
+        folders = sorted({Path(e["path"]) for e in entries})
+        pairs = to_verify(base, folders)
+        for tool in verifiers.COMMANDS:
+            print(f"{tool}: {sum(t == tool for _, t in pairs)} of {len(folders)} "
+                  f"folders to run, the rest as in {base}", flush=True)
+        # epubcheck uses more than one core by itself, so half of them.
+        with ThreadPoolExecutor(max(1, cores // 2)) as pool:
+            bad += filter(None, pool.map(verify, pairs))
     if bad:
         raise SystemExit("release check failed:\n- " + "\n- ".join(bad))
     print(f"release check passed for {version}: {len(entries)} books"
