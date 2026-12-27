@@ -7,7 +7,7 @@
 - Marks: none
 - Asked for by: epubveri, for the shapes its 0.53.0 release deals with that had no book here
 - Issue: [#746](https://github.com/veripublica/epub-test-books/issues/746)
-- Other clauses: OPF 2.0.1 `Section1.4.1.2`
+- Other clauses: OPF 2.0.1 `Section1.4.1.2`, `Section2.4`
 
 ## About this book
 
@@ -31,9 +31,15 @@ OPF 2.0.1, [`Section1.4.1.2`](https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#
 
 > the OPF Package Document includes one and only one manifest entry corresponding to each other file in the OPS Publication excluding the file or files that make up the OPF Package Document itself; and
 
+OPF 2.0.1, [`Section2.4`](https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.4):
+
+> All OPS Content Documents that are part of the publication (i.e. are listed in the manifest) which are potentially reachable by any reference mechanism allowed in this specification must be included in the spine. Such reference mechanisms include, as a partial list, hypertext links within OPS Content Documents, and references by the NCX, Tours and Guide.
+
 ## Expected result
 
 Invalid. The book links to the document, so it is part of the publication, and the manifest must list it.
+
+The text can also be read the other way: section 2.4 calls a document part of the publication when it is listed in the manifest, and this one is not. This was asked in [w3c/epub-specs#3147](https://github.com/w3c/epub-specs/discussions/3147). The specification's editor [answered](https://github.com/w3c/epub-specs/discussions/3147#discussioncomment-20803057) that the link makes the document reachable, and that this "requires the linked document to be both in the manifest and spine". A collaborator of the repository [added](https://github.com/w3c/epub-specs/discussions/3147#discussioncomment-20803424) that "it was clearly meant to be non-conforming".
 
 ## Verifier results
 
@@ -57,3 +63,4 @@ Every epubveri finding here is in its default output, except the USAGE messages,
 ## History
 
 - 2026-12-03: First version.
+- 2026-12-27: The Clause section also quotes OPF 2.0.1 section 2.4, and the expected result names the discussion in which its reading was confirmed (w3c/epub-specs#3147). The expected result is unchanged.
