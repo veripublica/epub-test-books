@@ -55,9 +55,17 @@
   "section": "7.3.1.7",
   "title": "Navigable target names"
  },
+ "https://html.spec.whatwg.org/multipage/dom.html#attr-lang": {
+  "section": "3.2.6.2",
+  "title": "The lang and xml:lang attributes"
+ },
  "https://html.spec.whatwg.org/multipage/dom.html#global-attributes": {
   "section": "3.2.6",
   "title": "Global attributes"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#language": {
+  "section": "3.2.6.2",
+  "title": "The lang and xml:lang attributes"
  },
  "https://html.spec.whatwg.org/multipage/dom.html#metadata-content": {
   "section": "3.2.5.2.1",
@@ -782,6 +790,10 @@
  "https://www.w3.org/TR/WCAG21/#page-titled": {
   "section": "2.4.2",
   "title": "Page Titled"
+ },
+ "https://www.w3.org/TR/accname-1.2/#comp_label": {
+  "section": "4.3.2",
+  "title": "Computation steps"
  },
  "https://www.w3.org/TR/css-animations-1/#keyframes": {
   "section": "3",
@@ -1511,6 +1523,10 @@
   "section": "7.4.3.2",
   "title": "Syntax"
  },
+ "https://www.w3.org/TR/epub-a11y-11/#acc-ver": {
+  "section": "3.5.2",
+  "title": "Publication conformance"
+ },
  "https://www.w3.org/TR/epub-a11y-11/#other-conformance-claims": {
   "section": "3.5.2.1",
   "title": "Other conformance claims"
@@ -1523,6 +1539,10 @@
   "section": "3.5.2",
   "title": "Publication conformance"
  },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-disc-linked-rec": {
+  "section": "2.3",
+  "title": "Linked metadata records"
+ },
  "https://www.w3.org/TR/epub-a11y-11/#sec-disc-package": {
   "section": "2.2",
   "title": "Package metadata"
@@ -1531,11 +1551,27 @@
   "section": "3.5.3.1",
   "title": "Evaluator name"
  },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-page-list": {
+  "section": "3.4.1.3.2",
+  "title": "Page list"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-page-nav-applicability": {
+  "section": "3.4.1.2",
+  "title": "Applicability"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-page-src": {
+  "section": "3.4.1.3.1",
+  "title": "Pagination source"
+ },
  "https://www.w3.org/TR/epub-a11y-11/#sec-wcag-conf": {
   "section": "3.3.1",
   "title": "WCAG conformance requirements"
  },
  "https://www.w3.org/TR/epub-a11y-11/#wcag-lvl": {
+  "section": "3.5.2",
+  "title": "Publication conformance"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#wcag-ver": {
   "section": "3.5.2",
   "title": "Publication conformance"
  },
@@ -1807,8 +1843,20 @@
   "section": "5.2.2.1",
   "title": "none"
  },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#hazard-unknown": {
+  "section": "5.2.3.1",
+  "title": "unknown"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#motionSimulation": {
+  "section": "5.2.1.2",
+  "title": "motionSimulation"
+ },
  "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#noFlashingHazard": {
   "section": "5.2.2.2",
   "title": "noFlashingHazard"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#sound": {
+  "section": "5.2.1.3",
+  "title": "sound"
  }
 }

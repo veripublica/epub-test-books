@@ -77,6 +77,10 @@ and through it WCAG 2.1 and the vocabulary of accessibility metadata values
 - The accessibility result is the list of findings to expect, or
   `no finding`. It is never "conforms" or "accessible": a book with no
   finding has not been shown to be accessible.
+- A finding is named by epubveri's `A11Y-nnn` id. Where epubveri has no rule
+  for it, it is named by its clause, such as `sec-page-list`.
+- Where epubveri does not report an expected finding, the README says
+  `- Accessibility marks: epubveri: missed`. `- Marks:` stays about EPUB.
 - A rule that can be reported wrongly also gets its near miss, a book that
   looks like the defect and is not.
 

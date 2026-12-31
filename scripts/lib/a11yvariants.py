@@ -7,8 +7,10 @@ Every change asserts that it found what it expected.
 
 from __future__ import annotations
 
+import json
 import re
 
+import navvariants as nv
 import packagevariants as pv
 
 Files = pv.Files
@@ -73,3 +75,39 @@ image_no_alternative = pv.book_has_image_no_alt
 
 def image_decorative(files: Files) -> Files:
     return pv._replace(files, NO_MEDIA, "It has one small decorative image, no audio or video, and no known hazards.")
+
+
+def linked_record_only(files: Files) -> Files:
+    """The template's schema: properties in OEBPS/record.json, which a link
+    references, and none in the package document."""
+    values: dict[str, list[str]] = {}
+    for name, value in SCHEMA.findall(dict(files)[pv.OPF]):
+        values.setdefault(name, []).append(value)
+    assert len(values) == 5, values
+    record = {"@context": "https://schema.org", "@type": "Book"} | {
+        k: v if len(v) > 1 else v[0] for k, v in values.items()}
+    files = pv._edit(files, lambda s: re.sub(r' *<meta property="schema:[^\n]*</meta>\n', "", s))
+    files = pv._add_metadata(files, '<link rel="record" href="record.json" media-type="application/ld+json"/>')
+    return files + [("OEBPS/record.json", json.dumps(record, indent=2, ensure_ascii=False) + "\n")]
+
+
+def epub2_image_no_alternative(files: Files) -> Files:
+    """pv.book_has_image_no_alt for an EPUB 2 package document."""
+    mode = '<meta name="schema:accessMode" content="%s"/>'
+    files = pv._replace(files, mode % "textual", f'{mode % "textual"}\n    {mode % "visual"}')
+    return pv._replace(files, NO_MEDIA, "It has one small gray image without a text alternative, "
+                                        "no audio or video, and no known hazards.")
+
+
+def paged(epub3) -> str:
+    """content.xhtml with page break markers for pages 1 and 2."""
+    return doc(epub3, "\n".join(
+        f'    <p><span epub:type="pagebreak" role="doc-pagebreak" id="page{n}" aria-label="{n}"/>'
+        f"The text of page {n}.</p>" for n in (1, 2)))
+
+
+def page_list(files: Files, *pages: int) -> Files:
+    """A page list in nav.xhtml that links these page break markers."""
+    items = "".join(f'        <li><a href="content.xhtml#page{n}">{n}</a></li>\n' for n in pages)
+    return nv._add_nav(files, '    <nav epub:type="page-list" role="doc-pagelist">\n      <h2>Pages</h2>\n'
+                              f"      <ol>\n{items}      </ol>\n    </nav>\n")

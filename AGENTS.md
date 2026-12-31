@@ -62,7 +62,8 @@ Rules every book follows:
 - **No tool's rule id as a key.** Sets are filed by specification clause;
   rule ids appear only in the set README. The accessibility sets name their
   expected findings by epubveri's `A11Y-nnn` ids, because there is no shared
-  list; each README quotes the clause behind the id.
+  list; each README quotes the clause behind the id. A finding that epubveri
+  has no rule for is named by its clause (`sec-page-list`).
 - **No settling by bundle** (CONTRIBUTING §6).
 - **No set on unsettled specification text.** It waits (CONTRIBUTING §4).
 - **No executable files under `books/`.**
@@ -257,8 +258,9 @@ The fields meant for programs:
   The README line is optional; `release.py` holds the allowed names.
 - `accessibility`: `null`, except for a set under `books/epub-a11y-1.1/`.
   There, `standard`, `expected` (the ids of the findings an accessibility
-  check should give; an empty list is "no finding", which does not mean that
-  the book is accessible), and `epubveri` with its `version`, `findings` and
+  check should give, or the clause where epubveri has no rule; an empty list is "no finding", which does not mean that
+  the book is accessible), `marked` (`{"epubveri": ["missed"]}` where epubveri
+  does not report an expected finding), and `epubveri` with its `version`, `findings` and
   `output`. `expected_verdict` and `marks` are about EPUB only.
 - `clause`: the first specification section the README quotes, as `url` (with
   its anchor), `section` (the specification's own number, a string, or `null`)

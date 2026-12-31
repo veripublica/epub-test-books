@@ -140,6 +140,7 @@ def verdict_word(expected: str | None) -> str:
 
 
 A11Y_FINDING = re.compile(r"^  (A11Y-\d+): ", re.M)
+A11Y_EXPECTED = re.compile(r"A11Y-\d+|sec-[\w-]+")   # an epubveri id, or the clause where it has no rule
 A11Y_STANDARD = {"epub-a11y-1.1": "EPUB Accessibility 1.1"}
 
 
@@ -153,8 +154,9 @@ def accessibility(folder: Path, stem: str, text: str) -> dict | None:
         return None
     line = field(text, "Accessibility") or ""
     ids = [w.strip() for w in line.split(",")]
-    expected = [] if line == "no finding" else ids if all(re.fullmatch(r"A11Y-\d+", i) for i in ids) else None
-    out = {"standard": standard, "expected": expected, "epubveri": None}
+    expected = [] if line == "no finding" else ids if all(A11Y_EXPECTED.fullmatch(i) for i in ids) else None
+    out = {"standard": standard, "expected": expected,
+           "marked": {"epubveri": marked(field(text, "Accessibility marks"))["epubveri"]}, "epubveri": None}
     files = sorted(folder.glob(f"{stem}.{verifiers.A11Y}-*.txt"),
                    key=lambda p: vkey(p.name[len(stem) + len(verifiers.A11Y) + 2:-4]))
     if files:
@@ -328,6 +330,8 @@ def render(version: str, entries: list[dict]) -> tuple[str, str]:
         expected = e["expected"]
         if e["accessibility"]:
             expected += "; accessibility: " + (", ".join(e["accessibility"]["expected"]) or "no finding")
+            if e["accessibility"]["marked"]["epubveri"]:
+                expected += f" (epubveri: {', '.join(e['accessibility']['marked']['epubveri'])})"
         rows.append(
             f"| {link} | {expected} | {tool(e['epubveri'])} | "
             f"{tool(e['epubcheck'])} | {e['marks']} | {', '.join(e['deprecated'])} | {issue} | "
@@ -345,7 +349,8 @@ targets calls that feature deprecated.
 
 A book under `epub-a11y-1.1` has a second expected result, for accessibility:
 the findings an accessibility check should give. It is separate from the EPUB
-result, and "no finding" does not mean that the book is accessible.
+result, and "no finding" does not mean that the book is accessible. A finding
+that epubveri has no rule for is named by its clause, such as `sec-page-list`.
 
 All books in one download, with the same files in each:
 [epub-test-books-{version}.zip]({dl}/epub-test-books-{version}.zip) or
@@ -490,9 +495,16 @@ def problems(entries: list[dict], release: bool = False) -> list[str]:
         if a11y:
             got = a11y["epubveri"]
             if a11y["expected"] is None:
-                out.append(f"{e['path']}: the '- Accessibility:' line must be 'no finding' or a list of A11Y ids")
+                out.append(f"{e['path']}: the '- Accessibility:' line must be 'no finding' or a list of A11Y ids or clauses")
             elif not got or got["findings"] is None:
                 out.append(f"{e['book']}: no accessibility output")
+            elif a11y["marked"]["epubveri"] not in ([], ["missed"]):
+                out.append(f"{e['path']}: '- Accessibility marks:' can only be 'epubveri: missed'")
+            elif a11y["marked"]["epubveri"]:
+                # Missed: it reports a part of what is expected, and nothing else.
+                if not set(got["findings"]) < set(a11y["expected"]):
+                    out.append(f"{e['path']}: marked as missed for accessibility, but epubveri reports "
+                               f"{got['findings'] or 'nothing'}, expected {a11y['expected'] or 'none'}")
             elif sorted(got["findings"]) != sorted(a11y["expected"]):
                 out.append(f"{e['path']}: accessibility findings {got['findings'] or 'none'}, "
                            f"expected {a11y['expected'] or 'none'}")
