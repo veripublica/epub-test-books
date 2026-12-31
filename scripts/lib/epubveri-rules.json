@@ -2652,6 +2652,67 @@
   "books/epub-3.4/resources/sec-exempt-resources/css-foreign-image/css-foreign-image.epub": [
    "css.url.foreign_resource_no_fallback"
   ],
+  "books/epub-a11y-1.1/sec-disc-package/discovery-metadata-epub2-form/discovery-metadata-epub2-form.epub": [
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element",
+   "opf.metadata.outdated_meta_element"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/area-no-alt/area-no-alt.epub": [
+   "htm.area.link_without_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/epub2-img-no-alt/epub2-img-no-alt.epub": [
+   "opf.content_document.schema_violation"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-aria-label/img-aria-label.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-aria-label-empty/img-aria-label-empty.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-aria-label-spaces/img-aria-label-spaces.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-aria-labelledby/img-aria-labelledby.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-aria-labelledby-missing-id/img-aria-labelledby-missing-id.epub": [
+   "opf.content_document.idref_unresolved",
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-figcaption-and-text/img-figcaption-and-text.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-figcaption-empty/img-figcaption-empty.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-no-text-alternative/img-no-text-alternative.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-role-presentation/img-role-presentation.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/img-title-empty/img-title-empty.epub": [
+   "opf.content_document.img_missing_alt"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/input-image-label/input-image-label.epub": [
+   "htm.input_image.alt_missing"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/input-image-no-name/input-image-no-name.epub": [
+   "htm.input_image.alt_missing"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/nav-title-empty/nav-title-empty.epub": [
+   "opf.content_document.empty_title"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/title-empty/title-empty.epub": [
+   "opf.content_document.empty_title"
+  ],
+  "books/epub-a11y-1.1/sec-wcag-conf/title-spaces/title-spaces.epub": [
+   "opf.content_document.empty_title"
+  ],
   "books/selectors-4/attrnmsp/attribute-namespace-undeclared/attribute-namespace-undeclared.epub": [
    "css.selector.undeclared_namespace_prefix"
   ],
