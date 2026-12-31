@@ -1,0 +1,11 @@
+— 0 error(s), 0 warning(s): VALID
+Accessibility (EPUB Accessibility 1.1, WCAG 2.1 A/AA): 1 problem(s) found; 6 point(s) need a person
+  A11Y-006: the conformance claim 'epub accessibility 1.1 - WCAG 2.1 Level AA' does not match the required pattern, such as 'EPUB Accessibility 1.1 - WCAG 2.1 Level AA', in case and spacing (EPUB Accessibility 1.1 § 3.5.2) [OEBPS/package.opf:24:5]
+  For a person to check:
+  - Are headings, lists and tables marked up as what they are? (WCAG 2.1, 1.3.1)
+  - Does the reading order make sense, in each file and in the spine? (WCAG 2.1, 1.3.2)
+  - Does each document title say what the document is? (WCAG 2.1, 2.4.2)
+  - Is the purpose of each link clear from its text or context? (WCAG 2.1, 2.4.4)
+  - Are passages in another language marked with their language? (WCAG 2.1, 3.1.2)
+  - Is what the accessibility metadata says true of this book? (EPUB Accessibility 1.1 § 2.2)
+[exit 0]

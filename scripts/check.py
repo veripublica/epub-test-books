@@ -9,6 +9,10 @@ For each book, writes next to it:
     <book>.epubveri-<version>.txt    epubveri -i <book> -u --advisory
     <book>.epubcheck-<version>.txt   epubcheck <book> -u
 
+and, for a set under books/epub-a11y-*/ only:
+    <book>.accessibility-epubveri-<version>.txt
+                                     epubveri -i <book> -u --advisory --accessibility
+
 Old outputs are never edited (CONTRIBUTING §5); a book rebuilt by a
 correction has its output for the same version deleted and run again. If a
 file for this version already exists and the new run differs, the script
@@ -29,6 +33,15 @@ COMMANDS = {
     "epubveri": lambda book: ["epubveri", "-i", book, "-u", "--advisory"],
     "epubcheck": lambda book: ["epubcheck", book, "-u"],
 }
+# Only for the accessibility sets: the same run, with epubveri's second list.
+A11Y = "accessibility-epubveri"
+ACCESSIBILITY = {A11Y: lambda book: [*COMMANDS["epubveri"](book), "--accessibility"]}
+ALL = COMMANDS | ACCESSIBILITY
+
+
+def tools_for(folder: Path) -> list[str]:
+    """The runs a set folder needs."""
+    return list(ALL if any(p.startswith("epub-a11y-") for p in folder.parts) else COMMANDS)
 
 
 def version(cmd: list[str], pattern: str) -> str:
@@ -41,7 +54,7 @@ def version(cmd: list[str], pattern: str) -> str:
 
 def installed(tool: str) -> str:
     """The version of the verifier on this machine."""
-    if tool == "epubveri":
+    if tool in ("epubveri", A11Y):
         return version(["epubveri", "-V"], r"epubveri (\S+)")
     return version(["epubcheck", "--version"], r"EPUBCheck v(\S+)")
 
@@ -85,10 +98,10 @@ def keep(path: Path, text: str) -> str:
 
 def main() -> None:
     a = sys.argv[1:]
-    if len(a) == 3 and a[1] == "--tool" and a[2] in COMMANDS:
+    if len(a) == 3 and a[1] == "--tool" and a[2] in ALL:
         tools = [a[2]]
     elif len(a) == 1:
-        tools = list(COMMANDS)
+        tools = tools_for(Path(a[0]).resolve())
     else:
         raise SystemExit(__doc__)
     folder = Path(a[0]).resolve()
@@ -99,7 +112,7 @@ def main() -> None:
     for book in books:
         for tool, ver in versions.items():
             out = folder / f"{book.stem}.{tool}-{ver}.txt"
-            text = run(COMMANDS[tool](book.name), folder)
+            text = run(ALL[tool](book.name), folder)
             print(f"{out.name}: {keep(out, text)}")
             lines = text.strip().splitlines()
             summary = [ln for ln in lines if "Messages:" in ln or "VALID" in ln]

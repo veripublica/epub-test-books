@@ -46,6 +46,7 @@ def text_of(fragment: str) -> str:
 
 
 def split(heading: str) -> dict:
+    heading = re.sub(r"^Success Criterion (?=\d)", "", heading)          # WCAG
     m = NUMBER.match(heading)
     if m and (m.group(1)[0].isdigit() or "." in m.group(1) or heading.startswith("Appendix")
               or re.match(r"[A-Z][.:] ", heading)):

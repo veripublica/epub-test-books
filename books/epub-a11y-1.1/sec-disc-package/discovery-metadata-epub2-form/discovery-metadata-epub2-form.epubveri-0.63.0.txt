@@ -1,0 +1,9 @@
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:17:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:18:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:19:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:20:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:21:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:22:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:23:5]
+— 0 error(s), 0 warning(s): VALID
+[exit 0]

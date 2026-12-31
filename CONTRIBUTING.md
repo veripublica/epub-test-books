@@ -63,6 +63,22 @@ what its question needs.
   epubcheck, both versions recorded. A change to a template is re-verified
   before any book is built from it, and every book built from it is re-run.
 
+### Accessibility sets
+
+Sets under `books/epub-a11y-1.1/` ask what an accessibility check should
+report. They follow EPUB Accessibility 1.1, the current W3C Recommendation,
+and through it WCAG 2.1. Only rules that a program can decide get a set.
+
+- Each has two expected results, settled apart: the EPUB result, as in every
+  other set, and the accessibility result, on the README's
+  `- Accessibility:` line. The EPUB result does not change because of an
+  accessibility finding: EPUB 3.3 says only SHOULD about EPUB Accessibility.
+- The accessibility result is the list of findings to expect, or
+  `no finding`. It is never "conforms" or "accessible": a book with no
+  finding has not been shown to be accessible.
+- A rule that can be reported wrongly also gets its near miss, a book that
+  looks like the defect and is not.
+
 ## 3. Reducing a real book
 
 Whole books are never accepted. A reduced book:
@@ -89,7 +105,9 @@ keep it in its smallest form and say why in the README.
 2. Both verifiers run on it, with every message shown:
    `epubveri -i <book> -u --advisory` and `epubcheck <book> -u`
    (`scripts/check.py`). The library uses epubcheck's latest release and
-   epubveri's latest release.
+   epubveri's latest release. An accessibility set has a third run,
+   `epubveri -i <book> -u --advisory --accessibility`; epubcheck has no such
+   report.
 3. Both outputs are compared with the expected result. The specification
    decides; neither tool does. Every place where a verifier differs from the
    expected result is marked in the README with one of four marks:

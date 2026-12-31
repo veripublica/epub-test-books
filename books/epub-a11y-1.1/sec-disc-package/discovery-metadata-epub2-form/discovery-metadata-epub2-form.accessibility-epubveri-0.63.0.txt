@@ -1,0 +1,21 @@
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:17:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:18:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:19:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:20:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:21:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:22:5]
+USAGE OBS-001: usage of the OPF 2 "meta" element is outdated [OEBPS/package.opf:23:5]
+— 0 error(s), 0 warning(s): VALID
+Accessibility (EPUB Accessibility 1.1, WCAG 2.1 A/AA): 5 problem(s) found; 5 point(s) need a person
+  A11Y-001: the package metadata has no schema:accessMode, which is required; it is there only in the EPUB 2 form (<meta name="…" content="…"/>), which EPUB 3 reading systems do not use (EPUB Accessibility 1.1 § 2.2) [OEBPS/package.opf:3:3]
+  A11Y-002: the package metadata has no schema:accessibilityFeature, which is required; it is there only in the EPUB 2 form (<meta name="…" content="…"/>), which EPUB 3 reading systems do not use (EPUB Accessibility 1.1 § 2.2) [OEBPS/package.opf:3:3]
+  A11Y-003: the package metadata has no schema:accessibilityHazard, which is required; it is there only in the EPUB 2 form (<meta name="…" content="…"/>), which EPUB 3 reading systems do not use (EPUB Accessibility 1.1 § 2.2) [OEBPS/package.opf:3:3]
+  A11Y-004: the package metadata has no schema:accessibilitySummary, which is recommended; it is there only in the EPUB 2 form (<meta name="…" content="…"/>), which EPUB 3 reading systems do not use (EPUB Accessibility 1.1 § 2.2) [OEBPS/package.opf:3:3]
+  A11Y-005: the package metadata has no schema:accessModeSufficient, which is recommended; it is there only in the EPUB 2 form (<meta name="…" content="…"/>), which EPUB 3 reading systems do not use (EPUB Accessibility 1.1 § 2.2) [OEBPS/package.opf:3:3]
+  For a person to check:
+  - Are headings, lists and tables marked up as what they are? (WCAG 2.1, 1.3.1)
+  - Does the reading order make sense, in each file and in the spine? (WCAG 2.1, 1.3.2)
+  - Does each document title say what the document is? (WCAG 2.1, 2.4.2)
+  - Is the purpose of each link clear from its text or context? (WCAG 2.1, 2.4.4)
+  - Are passages in another language marked with their language? (WCAG 2.1, 3.1.2)
+[exit 0]

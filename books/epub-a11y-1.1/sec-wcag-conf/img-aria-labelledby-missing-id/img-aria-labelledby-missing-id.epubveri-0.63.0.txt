@@ -1,0 +1,4 @@
+ERROR RSC-005: the "aria-labelledby" attribute refers to "nope", which is not the id of any element in the document [OEBPS/content.xhtml:11:8]
+ERROR RSC-005: element "img" missing required attribute "alt" [OEBPS/content.xhtml:11:8]
+— 2 error(s), 0 warning(s): INVALID
+[exit 1]

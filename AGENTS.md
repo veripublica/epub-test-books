@@ -60,7 +60,9 @@ Rules every book follows:
 - **No books from pull requests.** A PR that brings a book is turned into an
   issue; the book is rebuilt from a template.
 - **No tool's rule id as a key.** Sets are filed by specification clause;
-  rule ids appear only in the set README.
+  rule ids appear only in the set README. The accessibility sets name their
+  expected findings by epubveri's `A11Y-nnn` ids, because there is no shared
+  list; each README quotes the clause behind the id.
 - **No settling by bundle** (CONTRIBUTING §6).
 - **No set on unsettled specification text.** It waits (CONTRIBUTING §4).
 - **No executable files under `books/`.**
@@ -75,6 +77,7 @@ books/                          CC BY 4.0
   epub-3.3/<area>/<anchor>/<set>/
   epub-3.4/<area>/<anchor>/<set>/   EPUB 3.4 draft, settled rules only
   epub-2.0.1/<area>/<anchor>/<set>/
+  epub-a11y-1.1/<anchor>/<set>/     accessibility, with a second expected result
   css-<module>/<anchor>/<set>/
   bundles/                      generated from verified sets
   INDEX.md, index.json          generated at each release (scripts/release.py)
@@ -92,6 +95,7 @@ scripts/                        AGPL-3.0-only
   lib/epub2variants.py          the EPUB 2 sets' changes to package.opf and toc.ncx
   lib/layoutvariants.py         the fixed-layout form of the EPUB 3 template, and
                                 the layout sets' changes to it
+  lib/a11yvariants.py           the accessibility sets' changes to the EPUB 3 template
   lib/opsvariants.py            the OPS 2.0.1 content document sets' pieces
   lib/minijpeg.py, minimedia.py generated JPEG, BMP, XBM and WAV files
   lib/encodedmedia.py           AVIF, JPEG XL and MP4 audio made once with
@@ -127,7 +131,8 @@ scripts/                        AGPL-3.0-only
 - One output per verifier run: `<book>.epubveri-<version>.txt`,
   `<book>.epubcheck-<version>.txt`. Never edited after they are published;
   replaced only when a correction rebuilds the book at the same verifier
-  version (CONTRIBUTING §5).
+  version (CONTRIBUTING §5). A set under `epub-a11y-1.1` has one more,
+  `<book>.accessibility-epubveri-<version>.txt`.
 
 ### Inside a book (EPUB 3)
 
@@ -225,7 +230,7 @@ and on a tag also checks that the index was made for that tag.
 
 Index fields per book (`index.json`): `path`, `book`, `asset`, `sha256`,
 `title`, `question`, `clause`, `other_clauses`, `epub`, `expected_verdict`, `expected`, `marks`,
-`marked`, `deprecated`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
+`marked`, `deprecated`, `accessibility`, `asked_by`, `issue`, and for `epubveri` and `epubcheck` each:
 `version`, `verdict`, `messages`, `output`, and for `epubveri` also
 `findings`. They come from the set README's
 header lines (`- Expected:`, `- Marks:`, `- Deprecated:`, `- Asked for by:`, `- Issue:`) and
@@ -250,6 +255,11 @@ The fields meant for programs:
   features can leave the books out:
   `jq -r '.books[] | select(.deprecated == []) | .book' books/index.json`.
   The README line is optional; `release.py` holds the allowed names.
+- `accessibility`: `null`, except for a set under `books/epub-a11y-1.1/`.
+  There, `standard`, `expected` (the ids of the findings an accessibility
+  check should give; an empty list is "no finding", which does not mean that
+  the book is accessible), and `epubveri` with its `version`, `findings` and
+  `output`. `expected_verdict` and `marks` are about EPUB only.
 - `clause`: the first specification section the README quotes, as `url` (with
   its anchor), `section` (the specification's own number, a string, or `null`)
   and `title`. The templates have `null`. Many sets need more than one section

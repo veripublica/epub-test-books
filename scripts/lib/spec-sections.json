@@ -191,6 +191,10 @@
   "section": "4.8.4.2.1",
   "title": "srcset attributes"
  },
+ "https://html.spec.whatwg.org/multipage/images.html#unknown-images": {
+  "section": "4.8.4.4.11",
+  "title": "A key part of the content"
+ },
  "https://html.spec.whatwg.org/multipage/input.html#button-state-%28type=button%29": {
   "section": "4.10.5.1.21",
   "title": "Button state (type=button)"
@@ -342,6 +346,10 @@
  "https://html.spec.whatwg.org/multipage/semantics.html#the-style-element": {
   "section": "4.2.6",
   "title": "The style element"
+ },
+ "https://html.spec.whatwg.org/multipage/semantics.html#the-title-element": {
+  "section": "4.2.2",
+  "title": "The title element"
  },
  "https://html.spec.whatwg.org/multipage/tables.html#attributes-common-to-td-and-th-elements": {
   "section": "4.9.11",
@@ -758,6 +766,18 @@
  "https://www.w3.org/TR/SVG2/text.html#TextPathElementHrefAttribute": {
   "section": "11.8.2",
   "title": "Attributes"
+ },
+ "https://www.w3.org/TR/WCAG21/#language-of-page": {
+  "section": "3.1.1",
+  "title": "Language of Page"
+ },
+ "https://www.w3.org/TR/WCAG21/#non-text-content": {
+  "section": "1.1.1",
+  "title": "Non-text Content"
+ },
+ "https://www.w3.org/TR/WCAG21/#page-titled": {
+  "section": "2.4.2",
+  "title": "Page Titled"
  },
  "https://www.w3.org/TR/css-animations-1/#keyframes": {
   "section": "3",
@@ -1487,6 +1507,30 @@
   "section": "7.4.3.2",
   "title": "Syntax"
  },
+ "https://www.w3.org/TR/epub-a11y-11/#other-conformance-claims": {
+  "section": "3.5.2.1",
+  "title": "Other conformance claims"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-conf-reporting-pub": {
+  "section": "3.5.2",
+  "title": "Publication conformance"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-disc-package": {
+  "section": "2.2",
+  "title": "Package metadata"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-evaluator-name": {
+  "section": "3.5.3.1",
+  "title": "Evaluator name"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-wcag-conf": {
+  "section": "3.3.1",
+  "title": "WCAG conformance requirements"
+ },
+ "https://www.w3.org/TR/epub-a11y-11/#wcag-lvl": {
+  "section": "3.5.2",
+  "title": "Publication conformance"
+ },
  "https://www.w3.org/TR/epub-rs-33/#sec-container-metainf-inc": {
   "section": "4.1.3",
   "title": "META-INF directory"
@@ -1498,6 +1542,10 @@
  "https://www.w3.org/TR/filter-effects-1/#elementdef-feimage": {
   "section": "9.15",
   "title": "Filter primitive feImage"
+ },
+ "https://www.w3.org/TR/html-aam-1.0/#img-element-accessible-name-computation": {
+  "section": "4.1.10",
+  "title": "img Element Accessible Name Computation"
  },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",

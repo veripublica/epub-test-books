@@ -1,0 +1,13 @@
+Validating using EPUB version 3.4 rules.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(17,55): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(18,65): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(19,73): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(20,70): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(21,78): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(22,61): Usage of the OPF 2 "meta" element is outdated.
+USAGE(OBS-001): discovery-metadata-epub2-form.epub/OEBPS/package.opf(23,214): Usage of the OPF 2 "meta" element is outdated.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos / 7 usages
+
+EPUBCheck completed
+[exit 0]
