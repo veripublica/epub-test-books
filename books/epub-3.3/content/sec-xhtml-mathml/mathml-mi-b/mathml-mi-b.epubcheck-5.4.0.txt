@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): mathml-mi-b.epub/OEBPS/content.xhtml(11,113): Error while parsing file: element "b" not allowed here; expected the element end-tag, text or element "ns:malignmark" or "ns:mglyph" (with xmlns:ns="http://www.w3.org/1998/Math/MathML")
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

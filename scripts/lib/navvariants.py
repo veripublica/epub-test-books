@@ -88,6 +88,39 @@ def label_svg_no_title(files: Files) -> Files:
     return _content_li(files, f'<li><a href="content.xhtml">{SVG}</a></li>')
 
 
+def label_nested_img_alt(files: Files) -> Files:
+    return _content_li(files, '<li><a href="content.xhtml"><span><img src="image.jpg" alt="Content"/></span></a></li>')
+
+
+def label_nested_img_no_alt(files: Files) -> Files:
+    return _content_li(files, '<li><a href="content.xhtml"><span><img src="image.jpg" alt=""/></span></a></li>')
+
+
+def label_link_title(files: Files) -> Files:
+    return _content_li(files, '<li><a href="content.xhtml" title="Content"><img src="image.jpg" alt=""/></a></li>')
+
+
+def label_empty_inner_span(files: Files) -> Files:
+    return _content_li(files, '<li><a href="content.xhtml"><span class="icon"></span>Content</a></li>')
+
+
+def toc_two_types(files: Files) -> Files:
+    return _replace(files, OPEN, OPEN.replace('epub:type="toc"', 'epub:type="toc backmatter"'))
+
+
+def empty_heading(files: Files) -> Files:
+    return _replace(files, HEADING, "      <h1></h1>\n")
+
+
+def empty_heading_outside(files: Files) -> Files:
+    return _add_nav(files, "    <h2></h2>\n    <p>A paragraph after the navigation.</p>\n")
+
+
+def ol_hidden_until_found(files: Files) -> Files:
+    return _content_li(files, '<li><a href="content.xhtml">Content</a><ol hidden="until-found">'
+                              '<li><a href="content.xhtml#content">The section</a></li></ol></li>')
+
+
 def toc_link_external(files: Files) -> Files:
     return _add_li(files, f'<li><a href="{EXTERNAL}">Elsewhere</a></li>')
 

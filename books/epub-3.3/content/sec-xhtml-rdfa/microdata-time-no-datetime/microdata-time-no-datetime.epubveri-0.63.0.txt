@@ -1,0 +1,3 @@
+ERROR RSC-005: element "time" missing required attribute "datetime" (if the itemprop is specified on this element type, that attribute must also be present) [OEBPS/content.xhtml:11:32]
+— 1 error(s), 0 warning(s): INVALID
+[exit 1]

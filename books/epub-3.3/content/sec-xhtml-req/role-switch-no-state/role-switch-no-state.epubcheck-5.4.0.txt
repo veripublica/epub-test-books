@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): role-switch-no-state.epub/OEBPS/content.xhtml(11,37): Error while parsing file: element "div" missing required attribute "aria-checked"
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]

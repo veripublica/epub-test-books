@@ -39,6 +39,10 @@
   "section": "2.3.4.2",
   "title": "Non-negative integers"
  },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#space-separated-tokens": {
+  "section": "2.3.7",
+  "title": "Space-separated tokens"
+ },
  "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#time-zones": {
   "section": "2.3.5.6",
   "title": "Time zones"
@@ -63,6 +67,10 @@
   "section": "3.2.6",
   "title": "Global attributes"
  },
+ "https://html.spec.whatwg.org/multipage/dom.html#interactive-content": {
+  "section": "3.2.5.2.7",
+  "title": "Interactive content"
+ },
  "https://html.spec.whatwg.org/multipage/dom.html#language": {
   "section": "3.2.6.2",
   "title": "The lang and xml:lang attributes"
@@ -70,6 +78,10 @@
  "https://html.spec.whatwg.org/multipage/dom.html#metadata-content": {
   "section": "3.2.5.2.1",
   "title": "Metadata content"
+ },
+ "https://html.spec.whatwg.org/multipage/dom.html#palpable-content": {
+  "section": "3.2.5.2.8",
+  "title": "Palpable content"
  },
  "https://html.spec.whatwg.org/multipage/dom.html#semantics-2": {
   "section": "3.2.1",
@@ -90,6 +102,10 @@
  "https://html.spec.whatwg.org/multipage/dom.html#wai-aria": {
   "section": "3.2.9",
   "title": "Requirements related to ARIA and to platform accessibility APIs"
+ },
+ "https://html.spec.whatwg.org/multipage/embedded-content-other.html#mathml": {
+  "section": "4.8.15",
+  "title": "MathML"
  },
  "https://html.spec.whatwg.org/multipage/embedded-content-other.html#svg-0": {
   "section": "4.8.16",
@@ -166,6 +182,10 @@
  "https://html.spec.whatwg.org/multipage/grouping-content.html#the-li-element": {
   "section": "4.4.8",
   "title": "The li element"
+ },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-menu-element": {
+  "section": "4.4.7",
+  "title": "The menu element"
  },
  "https://html.spec.whatwg.org/multipage/grouping-content.html#the-ol-element": {
   "section": "4.4.5",
@@ -315,6 +335,10 @@
   "section": "5.2.3",
   "title": "Names: the itemprop attribute"
  },
+ "https://html.spec.whatwg.org/multipage/microdata.html#values": {
+  "section": "5.2.4",
+  "title": "Values"
+ },
  "https://html.spec.whatwg.org/multipage/obsolete.html#non-conforming-features": {
   "section": "16.2",
   "title": "Non-conforming features"
@@ -346,6 +370,10 @@
  "https://html.spec.whatwg.org/multipage/scripting.html#the-template-element": {
   "section": "4.12.3",
   "title": "The template element"
+ },
+ "https://html.spec.whatwg.org/multipage/semantics.html#the-base-element": {
+  "section": "4.2.3",
+  "title": "The base element"
  },
  "https://html.spec.whatwg.org/multipage/semantics.html#the-link-element": {
   "section": "4.2.4",
@@ -742,6 +770,14 @@
  "https://www.w3.org/TR/CSS22/cascade.html#specificity": {
   "section": "6.4.3",
   "title": "Calculating a selector's specificity"
+ },
+ "https://www.w3.org/TR/MathML3/chapter3.html#presm.html.insertion": {
+  "section": "3.2.2.2",
+  "title": "Embedding HTML in MathML"
+ },
+ "https://www.w3.org/TR/MathML3/chapter5.html#mixing.elements.annotation.xml": {
+  "section": "5.2.3",
+  "title": "The <annotation-xml> element"
  },
  "https://www.w3.org/TR/SMIL3/smil-timing.html#Timing-ClockValueSyntax": {
   "section": "5.4.3",
@@ -1287,6 +1323,10 @@
   "section": "7.4.5",
   "title": "Other nav elements"
  },
+ "https://www.w3.org/TR/epub-33/#sec-nav-intro": {
+  "section": "7.1",
+  "title": "Introduction"
+ },
  "https://www.w3.org/TR/epub-33/#sec-nav-landmarks": {
   "section": "7.4.4",
   "title": "The landmarks nav element"
@@ -1294,6 +1334,10 @@
  "https://www.w3.org/TR/epub-33/#sec-nav-pagelist": {
   "section": "7.4.3",
   "title": "The page-list nav element"
+ },
+ "https://www.w3.org/TR/epub-33/#sec-nav-toc": {
+  "section": "7.4.2",
+  "title": "The toc nav element"
  },
  "https://www.w3.org/TR/epub-33/#sec-opf-dcdate": {
   "section": "5.5.3.2.4",
@@ -1607,11 +1651,83 @@
   "section": "4.1.3",
   "title": "input type=\"image\" Element Accessible Name Computation"
  },
+ "https://www.w3.org/TR/html-aria/#conformance-checking-requirements": {
+  "section": "6.1",
+  "title": "Conformance checking requirements"
+ },
+ "https://www.w3.org/TR/html-aria/#docconformance-deprecated": {
+  "section": "4.3",
+  "title": "Requirements for deprecated ARIA role, state and property attributes"
+ },
+ "https://www.w3.org/TR/html-aria/#el-b": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
+ "https://www.w3.org/TR/html-aria/#el-caption": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-datalist": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-embed": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-h1-h6": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-html": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-iframe": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-img": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-input-checkbox": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-input-radio": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-input-range": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-math": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-meter": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-nav": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-object": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-p": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-ul": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1702,6 +1818,26 @@
  "https://www.w3.org/TR/selectors-4/#zero-matches": {
   "section": "4.4",
   "title": "The Specificity-adjustment Pseudo-class: :where()"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#host_general_role": {
+  "section": "8.1",
+  "title": "Role Attribute"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#menuitemradio": {
+  "section": "5.4",
+  "title": "Definition of Roles"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#meter": {
+  "section": "5.4",
+  "title": "Definition of Roles"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#requiredState": {
+  "section": "5.2.2",
+  "title": "Required States and Properties"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#switch": {
+  "section": "5",
+  "title": "The Roles Model"
  },
  "https://www.w3.org/TR/xhtml-modularization/abstract_modules.html#s_appletmodule": {
   "section": "5.3",
