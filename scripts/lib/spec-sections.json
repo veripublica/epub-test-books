@@ -63,6 +63,10 @@
   "section": "3.2.6.2",
   "title": "The lang and xml:lang attributes"
  },
+ "https://html.spec.whatwg.org/multipage/dom.html#element-definitions": {
+  "section": "3.2.4",
+  "title": "Element definitions"
+ },
  "https://html.spec.whatwg.org/multipage/dom.html#global-attributes": {
   "section": "3.2.6",
   "title": "Global attributes"
@@ -170,6 +174,10 @@
  "https://html.spec.whatwg.org/multipage/forms.html#the-form-element": {
   "section": "4.10.3",
   "title": "The form element"
+ },
+ "https://html.spec.whatwg.org/multipage/forms.html#the-label-element": {
+  "section": "4.10.4",
+  "title": "The label element"
  },
  "https://html.spec.whatwg.org/multipage/grouping-content.html#the-dl-element": {
   "section": "4.4.9",
@@ -1011,6 +1019,10 @@
   "section": "2.1",
   "title": "Specifying Directionality: the direction property"
  },
+ "https://www.w3.org/TR/dpub-aria-1.1/#doc-pagebreak": {
+  "section": "3",
+  "title": "Digital Publishing Roles"
+ },
  "https://www.w3.org/TR/epub-33/#align-x-center": {
   "section": "8.3.2",
   "title": "The rendition:align-x-center property"
@@ -1655,11 +1667,35 @@
   "section": "6.1",
   "title": "Conformance checking requirements"
  },
+ "https://www.w3.org/TR/html-aria/#docconformance": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#docconformance-attr": {
+  "section": "4.2",
+  "title": "Requirements for use of ARIA attributes in place of equivalent HTML attributes"
+ },
  "https://www.w3.org/TR/html-aria/#docconformance-deprecated": {
   "section": "4.3",
   "title": "Requirements for deprecated ARIA role, state and property attributes"
  },
+ "https://www.w3.org/TR/html-aria/#docconformance-naming": {
+  "section": "4.1",
+  "title": "Requirements for use of ARIA attributes to name elements"
+ },
+ "https://www.w3.org/TR/html-aria/#el-a": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-area": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-b": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-body": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1671,7 +1707,23 @@
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
+ "https://www.w3.org/TR/html-aria/#el-cite": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-datalist": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-dd": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-div": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-dt": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1679,7 +1731,15 @@
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
+ "https://www.w3.org/TR/html-aria/#el-figure": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-h1-h6": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-header": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1695,7 +1755,15 @@
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
+ "https://www.w3.org/TR/html-aria/#el-img-no-name": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
  "https://www.w3.org/TR/html-aria/#el-input-checkbox": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-input-date": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1704,6 +1772,18 @@
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
  "https://www.w3.org/TR/html-aria/#el-input-range": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-input-text": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-label": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-li": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1724,6 +1804,38 @@
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
  "https://www.w3.org/TR/html-aria/#el-p": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-picture": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-script": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-span": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-strong": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-summary": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-td": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-title": {
+  "section": "4",
+  "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-aria/#el-tr": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
  },
@@ -1830,6 +1942,14 @@
  "https://www.w3.org/TR/wai-aria-1.2/#meter": {
   "section": "5.4",
   "title": "Definition of Roles"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#namefromprohibited": {
+  "section": "5.2.8.6",
+  "title": "Roles which cannot be named (Name prohibited)"
+ },
+ "https://www.w3.org/TR/wai-aria-1.2/#prohibitedattributes": {
+  "section": "5.2.5",
+  "title": "Prohibited States and Properties"
  },
  "https://www.w3.org/TR/wai-aria-1.2/#requiredState": {
   "section": "5.2.2",
