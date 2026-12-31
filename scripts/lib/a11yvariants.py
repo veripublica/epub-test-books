@@ -12,6 +12,7 @@ import re
 
 import navvariants as nv
 import packagevariants as pv
+import resourcevariants as rv
 
 Files = pv.Files
 
@@ -99,15 +100,55 @@ def epub2_image_no_alternative(files: Files) -> Files:
                                         "no audio or video, and no known hazards.")
 
 
-def paged(epub3) -> str:
+def page_break(n: int, attrs: str = 'epub:type="pagebreak" role="doc-pagebreak" id="page{n}"') -> str:
+    return f'<span {attrs.format(n=n)} aria-label="{n}"/>'
+
+
+def paged(epub3, first: str = page_break(1), second: str = page_break(2)) -> str:
     """content.xhtml with page break markers for pages 1 and 2."""
-    return doc(epub3, "\n".join(
-        f'    <p><span epub:type="pagebreak" role="doc-pagebreak" id="page{n}" aria-label="{n}"/>'
-        f"The text of page {n}.</p>" for n in (1, 2)))
+    return doc(epub3, "\n".join(f"    <p>{mark}The text of page {n}.</p>"
+                                for n, mark in ((1, first), (2, second))))
 
 
-def page_list(files: Files, *pages: int) -> Files:
-    """A page list in nav.xhtml that links these page break markers."""
-    items = "".join(f'        <li><a href="content.xhtml#page{n}">{n}</a></li>\n' for n in pages)
+def paged_from_start(epub3) -> str:
+    """The marker of page 1 before everything else in the document."""
+    return rv.swap(paged(epub3, first=""), "<body>\n", f"<body>\n    {page_break(1)}\n")
+
+
+def page_list(files: Files, *pages: int, targets: dict[int, str] | None = None) -> Files:
+    """A page list in nav.xhtml that links these page break markers. `targets`
+    gives a page another link than its marker's id."""
+    targets = targets or {}
+    items = "".join(f'        <li><a href="{targets.get(n, f"content.xhtml#page{n}")}">{n}</a></li>\n' for n in pages)
     return nv._add_nav(files, '    <nav epub:type="page-list" role="doc-pagelist">\n      <h2>Pages</h2>\n'
                               f"      <ol>\n{items}      </ol>\n    </nav>\n")
+
+
+def page_features(files: Files, *names: str) -> Files:
+    """The metadata of a book with page break markers or a page list."""
+    line = '<meta property="schema:accessibilityFeature">%s</meta>'
+    if line % "readingOrder" not in dict(files)[pv.OPF]:
+        line = '<meta name="schema:accessibilityFeature" content="%s"/>'
+    return pv._replace(files, line % "readingOrder", "\n    ".join(line % n for n in ("readingOrder", *names)))
+
+
+def epub2_paged(epub2) -> str:
+    """content.xhtml of an EPUB 2 book with link targets for pages 1 and 2."""
+    return rv.swap(epub2.content_doc(), "    </div>", "".join(
+        f'    <p><span id="page{n}"></span>The text of page {n}.</p>\n' for n in (1, 2)) + "    </div>")
+
+
+def epub2_page_list(files: Files) -> Files:
+    """A pageList in toc.ncx for the two pages of epub2_paged()."""
+    targets = "".join(
+        f'    <pageTarget id="pt{n}" type="normal" value="{n}" playOrder="{n + 2}">\n'
+        f"      <navLabel><text>{n}</text></navLabel>\n"
+        f'      <content src="content.xhtml#page{n}"/>\n    </pageTarget>\n' for n in (1, 2))
+    out = []
+    for name, data in files:
+        if name.endswith("toc.ncx"):
+            data = rv.swap(data, "  </navMap>\n", f"  </navMap>\n  <pageList>\n{targets}  </pageList>\n")
+            for meta in ("totalPageCount", "maxPageNumber"):
+                data = rv.swap(data, f'"dtb:{meta}" content="0"', f'"dtb:{meta}" content="2"')
+        out.append((name, data))
+    return out

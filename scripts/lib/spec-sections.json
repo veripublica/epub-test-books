@@ -795,6 +795,10 @@
   "section": "4.3.2",
   "title": "Computation steps"
  },
+ "https://www.w3.org/TR/accname-1.2/#comp_tooltip": {
+  "section": "4.3.2",
+  "title": "Computation steps"
+ },
  "https://www.w3.org/TR/css-animations-1/#keyframes": {
   "section": "3",
   "title": "Keyframes"
@@ -1574,6 +1578,14 @@
  "https://www.w3.org/TR/epub-a11y-11/#wcag-ver": {
   "section": "3.5.2",
   "title": "Publication conformance"
+ },
+ "https://www.w3.org/TR/epub-a11y-tech-11/#pageBreakMarkers": {
+  "section": "5.1.1",
+  "title": "Provide page break markers"
+ },
+ "https://www.w3.org/TR/epub-a11y-tech-11/#pageList": {
+  "section": "5.1.3",
+  "title": "Provide a page list"
  },
  "https://www.w3.org/TR/epub-rs-33/#sec-container-metainf-inc": {
   "section": "4.1.3",

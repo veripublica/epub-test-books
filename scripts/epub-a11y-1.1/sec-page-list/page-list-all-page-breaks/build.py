@@ -25,6 +25,7 @@ def main() -> None:
         description='content.xhtml has page break markers for pages 1 and 2, and the page list links both. The metadata names no source of the pagination. Does an accessibility check accept the book?',
         subject="EPUB Accessibility 1.1")
     files = av.page_list(epub3.package(info, content=av.paged(epub3)), 1, 2)
+    files = av.page_features(files, "pageBreakMarkers", "pageNavigation")
     out = eb.write_epub(info.book_dir / "page-list-all-page-breaks.epub", files)
     print(out.relative_to(eb.ROOT))
 

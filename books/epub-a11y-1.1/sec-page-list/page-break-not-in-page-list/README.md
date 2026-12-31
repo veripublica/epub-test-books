@@ -59,7 +59,7 @@ epubcheck has no accessibility report.
 
 ## Build
 
-`content.xhtml` gets two page break markers, and `nav.xhtml` a `page-list` with a link to the first.
+`content.xhtml` gets two page break markers, and `nav.xhtml` a `page-list` with a link to the first. The accessibility metadata names the markers and the page list.
 
 ## History
 

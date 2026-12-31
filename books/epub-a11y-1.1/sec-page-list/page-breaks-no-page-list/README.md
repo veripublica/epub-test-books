@@ -61,7 +61,7 @@ epubcheck has no accessibility report.
 
 ## Build
 
-`content.xhtml` gets two paragraphs, each with a `span` that has `epub:type="pagebreak"` and `role="doc-pagebreak"`.
+`content.xhtml` gets two paragraphs, each with a `span` that has `epub:type="pagebreak"` and `role="doc-pagebreak"`. The accessibility metadata names the markers.
 
 ## History
 

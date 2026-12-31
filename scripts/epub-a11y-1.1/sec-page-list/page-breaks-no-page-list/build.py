@@ -25,6 +25,7 @@ def main() -> None:
         description='content.xhtml has page break markers for pages 1 and 2, and the navigation document has no page list. Does an accessibility check report that the page list is missing?',
         subject="EPUB Accessibility 1.1")
     files = epub3.package(info, content=av.paged(epub3))
+    files = av.page_features(files, "pageBreakMarkers")
     out = eb.write_epub(info.book_dir / "page-breaks-no-page-list.epub", files)
     print(out.relative_to(eb.ROOT))
 
