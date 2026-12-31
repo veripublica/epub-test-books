@@ -195,6 +195,10 @@
   "section": "4.8.4.4.11",
   "title": "A key part of the content"
  },
+ "https://html.spec.whatwg.org/multipage/input.html#attr-input-alt": {
+  "section": "4.10.5.1.19",
+  "title": "Image Button state (type=image)"
+ },
  "https://html.spec.whatwg.org/multipage/input.html#button-state-%28type=button%29": {
   "section": "4.10.5.1.21",
   "title": "Button state (type=button)"
@@ -1511,6 +1515,10 @@
   "section": "3.5.2.1",
   "title": "Other conformance claims"
  },
+ "https://www.w3.org/TR/epub-a11y-11/#sec-application": {
+  "section": "1.3",
+  "title": "Application to older versions"
+ },
  "https://www.w3.org/TR/epub-a11y-11/#sec-conf-reporting-pub": {
   "section": "3.5.2",
   "title": "Publication conformance"
@@ -1546,6 +1554,10 @@
  "https://www.w3.org/TR/html-aam-1.0/#img-element-accessible-name-computation": {
   "section": "4.1.10",
   "title": "img Element Accessible Name Computation"
+ },
+ "https://www.w3.org/TR/html-aam-1.0/#input-type-image-element-accessible-name-computation": {
+  "section": "4.1.3",
+  "title": "input type=\"image\" Element Accessible Name Computation"
  },
  "https://www.w3.org/TR/html-aria/#el-br": {
   "section": "4",
@@ -1782,5 +1794,21 @@
  "https://www.w3.org/TR/xmlenc-core1/#sec-CipherData": {
   "section": "3.3",
   "title": "The CipherData Element"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#feature-none": {
+  "section": "4.2.8",
+  "title": "none"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#flashing": {
+  "section": "5.2.1.1",
+  "title": "flashing"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#hazard-none": {
+  "section": "5.2.2.1",
+  "title": "none"
+ },
+ "https://www.w3.org/community/reports/a11y-discov-vocab/CG-FINAL-vocabulary-20261210/#noFlashingHazard": {
+  "section": "5.2.2.2",
+  "title": "noFlashingHazard"
  }
 }

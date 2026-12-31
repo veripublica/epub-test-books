@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Copyright (c) 2026 Barış Kayadelen (veripublica) and contributors
-"""The accessibility sets' changes to the EPUB 3 template.
+"""The accessibility sets' changes to the two templates.
 
 Every change asserts that it found what it expected.
 """
@@ -39,6 +39,25 @@ def claim(files: Files, value: str, *, certified: bool = True, refines: bool = F
     files = pv._add_metadata(files, f'<meta property="dcterms:conformsTo"{' id="conf"' if refines else ""}>{value}</meta>')
     if certified:
         files = pv._add_metadata(files, f'<meta property="a11y:certifiedBy"{' refines="#conf"' if refines else ""}>veripublica</meta>')
+    return files
+
+
+def hazards(files: Files, *values: str) -> Files:
+    """These schema:accessibilityHazard values in place of the template's none."""
+    line = '<meta property="schema:accessibilityHazard">%s</meta>'
+    return pv._replace(files, line % "none", "\n    ".join(line % v for v in values))
+
+
+def epub2_without_all(files: Files) -> Files:
+    """No schema: property in an EPUB 2 package document."""
+    return pv._edit(files, lambda s: re.sub(r' *<meta name="schema:[^>]*/>\n', "", s))
+
+
+def epub2_claim(files: Files, value: str, *, certified: bool = True) -> Files:
+    """The claim, and the evaluator's name unless certified is False, as EPUB 2 metas."""
+    files = pv._add_metadata(files, f'<meta name="dcterms:conformsTo" content="{value}"/>')
+    if certified:
+        files = pv._add_metadata(files, '<meta name="a11y:certifiedBy" content="veripublica"/>')
     return files
 
 

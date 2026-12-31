@@ -95,7 +95,7 @@ scripts/                        AGPL-3.0-only
   lib/epub2variants.py          the EPUB 2 sets' changes to package.opf and toc.ncx
   lib/layoutvariants.py         the fixed-layout form of the EPUB 3 template, and
                                 the layout sets' changes to it
-  lib/a11yvariants.py           the accessibility sets' changes to the EPUB 3 template
+  lib/a11yvariants.py           the accessibility sets' changes to the two templates
   lib/opsvariants.py            the OPS 2.0.1 content document sets' pieces
   lib/minijpeg.py, minimedia.py generated JPEG, BMP, XBM and WAV files
   lib/encodedmedia.py           AVIF, JPEG XL and MP4 audio made once with

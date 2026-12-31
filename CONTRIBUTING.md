@@ -67,7 +67,8 @@ what its question needs.
 
 Sets under `books/epub-a11y-1.1/` ask what an accessibility check should
 report. They follow EPUB Accessibility 1.1, the current W3C Recommendation,
-and through it WCAG 2.1. Only rules that a program can decide get a set.
+and through it WCAG 2.1 and the vocabulary of accessibility metadata values
+(a Community Group report). Only rules that a program can decide get a set.
 
 - Each has two expected results, settled apart: the EPUB result, as in every
   other set, and the accessibility result, on the README's

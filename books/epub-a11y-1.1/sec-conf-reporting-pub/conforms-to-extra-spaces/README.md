@@ -8,7 +8,6 @@
 - Marks: none
 - Asked for by: the maintainer, to start the accessibility sets
 - Issue: [#1135](https://github.com/veripublica/epub-test-books/issues/1135)
-- Other clauses: 
 
 ## About this book
 
