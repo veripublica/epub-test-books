@@ -43,6 +43,10 @@
   "section": "2.3.7",
   "title": "Space-separated tokens"
  },
+ "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#syntax-references": {
+  "section": "2.3.9",
+  "title": "References"
+ },
  "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#time-zones": {
   "section": "2.3.5.6",
   "title": "Time zones"
@@ -163,6 +167,10 @@
   "section": "4.10.10",
   "title": "The option element"
  },
+ "https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element": {
+  "section": "4.10.13",
+  "title": "The progress element"
+ },
  "https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element": {
   "section": "4.10.7",
   "title": "The select element"
@@ -191,6 +199,10 @@
   "section": "4.4.8",
   "title": "The li element"
  },
+ "https://html.spec.whatwg.org/multipage/grouping-content.html#the-main-element": {
+  "section": "4.4.14",
+  "title": "The main element"
+ },
  "https://html.spec.whatwg.org/multipage/grouping-content.html#the-menu-element": {
   "section": "4.4.7",
   "title": "The menu element"
@@ -211,9 +223,17 @@
   "section": "4.8.5",
   "title": "The iframe element"
  },
+ "https://html.spec.whatwg.org/multipage/image-maps.html#authoring": {
+  "section": "4.8.14.1",
+  "title": "Authoring"
+ },
  "https://html.spec.whatwg.org/multipage/image-maps.html#the-area-element": {
   "section": "4.8.13",
   "title": "The area element"
+ },
+ "https://html.spec.whatwg.org/multipage/image-maps.html#the-map-element": {
+  "section": "4.8.12",
+  "title": "The map element"
  },
  "https://html.spec.whatwg.org/multipage/images.html#alt": {
   "section": "4.8.4.4",
@@ -279,6 +299,10 @@
   "section": "4.10.5.1.9",
   "title": "Week state (type=week)"
  },
+ "https://html.spec.whatwg.org/multipage/interaction.html#the-accesskey-attribute": {
+  "section": "6.7.2",
+  "title": "The accesskey attribute"
+ },
  "https://html.spec.whatwg.org/multipage/interaction.html#the-autofocus-attribute": {
   "section": "6.6.7",
   "title": "The autofocus attribute"
@@ -314,6 +338,10 @@
  "https://html.spec.whatwg.org/multipage/links.html#rel-icon": {
   "section": "4.6.8.9",
   "title": "Link type \"icon\""
+ },
+ "https://html.spec.whatwg.org/multipage/media.html#attr-track-default": {
+  "section": "4.8.10",
+  "title": "The track element"
  },
  "https://html.spec.whatwg.org/multipage/media.html#loading-the-media-resource": {
   "section": "4.8.11.5",
@@ -1842,6 +1870,10 @@
  "https://www.w3.org/TR/html-aria/#el-ul": {
   "section": "4",
   "title": "Document conformance requirements for use of ARIA attributes in HTML"
+ },
+ "https://www.w3.org/TR/html-rdfa/#document-conformance": {
+  "section": "2.1",
+  "title": "Document Conformance"
  },
  "https://www.w3.org/TR/html-rdfa/#extensions-to-the-html5-syntax": {
   "section": "4",

@@ -6,7 +6,7 @@ kept true at every release. The rules for adding a set are in
 
 ## Status
 
-Latest release: v0.19.0 (2026-12-31). It holds the two templates and 1185
+Latest release: v0.20.0 (2027-01-01). It holds the two templates and 1294
 sets under `books/epub-3.3/<area>/<anchor>/<set>/`,
 `books/epub-3.4/<area>/<anchor>/<set>/`,
 `books/epub-2.0.1/<area>/<anchor>/<set>/` and `books/<css-spec>/<anchor>/<set>/`:
@@ -194,7 +194,7 @@ are hidden by both.
 Read them in place; do not copy them into your repository.
 
 - **In CI:** check out a release tag (`repository: veripublica/epub-test-books`,
-  `ref: v0.19.0`). Pin a tag, never `main`: a new set changes what your tests
+  `ref: v0.20.0`). Pin a tag, never `main`: a new set changes what your tests
   see.
 - **Locally:** one clone, read-only. Write your tool's outputs into your own
   project.
