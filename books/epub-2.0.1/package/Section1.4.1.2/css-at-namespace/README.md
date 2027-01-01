@@ -7,7 +7,7 @@
 - Marks: epubcheck: missed
 - Asked for by: epubveri, in its review of the EPUB 2 Appendix D sets ([#928](https://github.com/veripublica/epub-test-books/issues/928)–[#930](https://github.com/veripublica/epub-test-books/issues/930))
 - Issue: [#947](https://github.com/veripublica/epub-test-books/issues/947)
-- Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `q1`
+- Other clauses: OPS 2.0.1 `Section1.3.7`; CSS2 `valid-style-sheet`; CSS2 `q1`; OPS 2.0.1 `Section1.3.5`
 
 ## About this book
 
@@ -39,9 +39,15 @@ CSS2, [`q1`](https://www.w3.org/TR/1998/REC-CSS2-19980512/grammar.html#q1) (D.1 
 
 > stylesheet : [ CHARSET_SYM S* STRING S* ';' ]? [S|CDO|CDC]* [ import [S|CDO|CDC]* ]* [ [ ruleset | media | page | font_face ] [S|CDO|CDC]* ]* ;
 
+OPS 2.0.1, [`Section1.3.5`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Section1.3.5):
+
+> Reading Systems must perform XML-namespace handling while processing style sheets.
+
 ## Expected result
 
 Invalid. A `text/css` file must conform to CSS 2.0, and a valid CSS2 style sheet follows the grammar of CSS2 and holds only at-rules that CSS2 defines. The grammar's style sheet holds rule sets and the at-rules `@charset`, `@import`, `@media`, `@page` and `@font-face`. `@namespace` came later, in CSS Namespaces 3, and is not one of them. That the prefix is never used does not matter: the rule itself is outside the grammar. CSS2's rules for parsing errors do not make the style sheet valid. They tell a user agent what to ignore in an illegal style sheet, so that a reader written for CSS2 can skip what later CSS adds. In EPUB 3, `@namespace` is part of CSS and the book would be valid.
+
+OPS 2.0.1 also says that reading systems "must perform XML-namespace handling while processing style sheets". That sentence tells a reading system what to do. It does not add `@namespace` to the CSS an author may write, and it names no syntax for namespaces.
 
 ## Verifier results
 

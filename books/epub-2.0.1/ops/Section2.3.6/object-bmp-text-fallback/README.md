@@ -7,6 +7,7 @@
 - Marks: epubcheck: wrong error
 - Asked for by: the maintainer, for the OPS 2.0.1 content document sets
 - Issue: [#316](https://github.com/veripublica/epub-test-books/issues/316)
+- Other clauses: OPF 2.0.1 `Section2.3.1.1`
 
 ## About this book
 
@@ -26,9 +27,15 @@ OPS 2.0.1, [`Section2.3.6`](https://idpf.org/epub/20/spec/OPS_2.0.1_draft.htm#Se
 
 > When adding objects whose data media type is not drawn from the OPS Core Media Type list or which reference an object implementation using the classid attribute, the object element must specify fallback information for the object, such as another object, an img element, or descriptive text.
 
+OPF 2.0.1, [`Section2.3.1.1`](https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.3.1.1):
+
+> In the absence of element-specific (i.e. img and object) fallback information, every item in a publication that does not have one of the OPS Core Media Types must, directly or indirectly, specify a fallback to an item that does have one of the OPS Core Media Types
+
 ## Expected result
 
 Valid. BMP is not a core media type, but the object gives descriptive text as its fallback.
+
+The manifest item of the BMP has no `fallback` attribute. OPF 2.0.1 asks for one only "in the absence of element-specific (i.e. img and object) fallback information", and here the `object` gives that information.
 
 ## Verifier results
 

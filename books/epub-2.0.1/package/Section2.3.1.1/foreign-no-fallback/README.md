@@ -24,11 +24,13 @@ A plain text file is in the manifest with no `fallback`. Does a validator reject
 
 OPF 2.0.1, [`Section2.3.1.1`](https://idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.3.1.1):
 
-> An item that specifies a resource that is not an OPS Core Media Type (e.g. a non-core image type, a text file, a PDF file) must have a fallback specified
+> An item that specifies a resource that is not an OPS Core Media Type (e.g. a non-core image type, a text file, a PDF file) must have a fallback specified (excepting those with inherent or exempted fallbacks as detailed above in Section 2.3.1).
 
 ## Expected result
 
 Invalid. A resource that is not a core media type needs a fallback.
+
+The exceptions do not cover this file. Section 2.3.1 names resources with a fallback of their own in a content document (`object`, `img`, an inline XML island in a switch) or in CSS (embedded fonts), and files that count as core media types (the NCX, OpenType fonts, schema definition files). This is a plain text file that no content document uses.
 
 ## Verifier results
 
