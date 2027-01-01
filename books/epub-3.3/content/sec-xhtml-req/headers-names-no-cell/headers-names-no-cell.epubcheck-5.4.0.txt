@@ -1,0 +1,8 @@
+Validating using EPUB version 3.4 rules.
+ERROR(RSC-005): headers-names-no-cell.epub/OEBPS/content.xhtml(11,68): Error while parsing file: The headers attribute must refer to th elements in the same table.
+
+Check finished with errors
+Messages: 0 fatals / 1 error / 0 warnings / 0 infos / 0 usages
+
+EPUBCheck completed
+[exit 1]
